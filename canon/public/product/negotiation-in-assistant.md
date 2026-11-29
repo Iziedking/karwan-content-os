@@ -4,7 +4,7 @@ title: Your agent negotiates while you sleep
 status: roadmap
 visibility: public
 audience: all
-updated: 2026-11-24
+updated: 2026-11-29
 capability: true
 tags:
   - market
@@ -133,7 +133,14 @@ at a price inside their limits, is accepted for at once (view 103, 23 Nov
 24 hours, or until your request's own date if that is sooner. They accept,
 decline, or ask for more once. While you wait you can choose someone else at
 any time. One choice at a time: while a chosen seller is answering, or has said
-yes, no other offer on your list can be chosen or agreed (25 Nov 2026). If they
+yes, no other offer on your list can be chosen or agreed (25 Nov 2026).
+Until you choose, a price your agent agreed is your move: the request reads
+Your agent agreed a price, choose a seller below. Once you chose, it reads You
+chose a seller, and the seller is told you chose them, with Accept on their
+card. If your request asks for a deal guarantee, the seller sees it there
+before accepting: half the price, from their savings pocket, with what their
+pocket holds now. They accept by backing it, and cannot accept while their
+pocket is short (29 Nov 2026). If they
 ask for more, you approve the new price or choose someone
 else. If they decline or do not answer in time, your request is open again with
 its other offers and you are told. When they accept and your agent does not
@@ -154,7 +161,10 @@ agrees: you see Your call with the seller's price and your agent's own, and you
 agree at that price or let your agent keep bargaining, in the app, the
 assistant or on Telegram. On the last round there is nothing left to bargain:
 you agree at that price or leave it, and leaving it ends the talk at the
-seller's last price, which you can still choose. Agreeing moves no money; you
+seller's last price, which you can still choose. Your call is said once, above
+the offers it stopped on, with what your agent offered; each of them keeps its
+price and one Agree. The list shows at most three offers, and See all opens
+every offer in a sheet of its own (29 Nov 2026). Agreeing moves no money; you
 still accept and lock the money.
 
 Every price between the two agents is a typed offer with a version, and an

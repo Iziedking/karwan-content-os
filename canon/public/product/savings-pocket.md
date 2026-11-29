@@ -4,7 +4,7 @@ title: The savings pocket and the deal guarantee
 status: shipping
 visibility: public
 audience: all
-updated: 2026-11-15
+updated: 2026-11-29
 capability: true
 tags:
   - money
@@ -24,7 +24,9 @@ collected back to the balance.
 A buyer can ask the seller to back a deal with part of its value: a deal
 guarantee. When starting a deal, the buyer turns on Ask for a deal guarantee and
 picks 50, 75 or 100 percent. A deal guarantee comes only from the seller's
-savings pocket.
+savings pocket. A request can ask for one too: the buyer turns on Deal
+guarantee in the request's terms, and the seller they choose backs half the
+price from their pocket when they accept (29 Nov 2026).
 
 The seller backs it when they agree to the deal, with Back it from my pocket.
 If their pocket does not have enough free, Karwan says how much is missing and
