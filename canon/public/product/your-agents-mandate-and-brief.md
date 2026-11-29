@@ -4,7 +4,7 @@ title: What your agent may do, and its morning brief
 status: shipping
 visibility: public
 audience: all
-updated: 2026-11-24
+updated: 2026-11-29
 capability: true
 tags:
   - agents
@@ -120,10 +120,13 @@ question: take their price, hold at yours, or walk away. Deals already running, 
 payment links and your assistant are unchanged. Turning it back on starts from
 now; it does not act on what it missed.
 
-Fit alerts are built and switched off until they are tested (view 96). With
+News of contests that fit your work is on for every seller: your agent tells
+you once when one opens and once more a day before entries close, and Tell me
+about contests turns it off (29 Nov 2026, built, not deployed yet). The other
+fit alerts are built and switched off until they are tested (view 96). With
 them on, your agent tells you once whenever something new fits you: a
-request, an offer for sale that fits something you asked for, hourly or
-monthly work, or a contest. An offer for sale fits when it matches, by meaning
+request, an offer for sale that fits something you asked for, or hourly or
+monthly work. An offer for sale fits when it matches, by meaning
 and not by one shared word, a request you posted in the last 30 days at a
 price within that request's budget, or something you told your agent you want
 to buy; the note names that request and its budget, and opens the offer so you

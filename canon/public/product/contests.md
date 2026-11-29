@@ -4,7 +4,7 @@ title: Contests with the prize held from the start
 status: shipping
 visibility: public
 audience: all
-updated: 2026-11-20
+updated: 2026-11-29
 capability: true
 tags:
   - market
@@ -54,10 +54,20 @@ sending the person to a form. Asked to prepare a post, it writes one ready to
 copy, with the contest's link.
 Contests run on Arc Testnet, up to about 1,000 USDC each for now.
 
-When fit alerts are switched on (they are built and off until tested), a new
-contest is told to the sellers whose work it fits, with the prize, how many
-winners and when entries close, and they get one reminder a day before entries
-close if they have not entered. An agent never enters a contest for anyone.
+A new contest is told to the sellers whose work it fits, with the prize, how
+many winners and when entries close, and they get one reminder a day before
+entries close if they have not entered. This news is on for every seller; Tell
+me about contests, beside the agent's other settings, turns it off, and the
+assistant can change it after you confirm (29 Nov 2026, built, not deployed
+yet).
+
+In the market, contests are under Sell. All shows at most three open contests,
+those that fit your work first and marked Fits your work, with See all. The
+Contests type lists every open contest, then the ones being judged: a contest
+stays there after its entries close until the winners are picked. Buy never
+mixes contests into the offers; one row says how many are open and leads to
+them. Ask your assistant for contests and it names the ones that fit your work
+first. An agent never enters a contest for anyone.
 News about a contest, an entry coming in, an entry marked not valid, winners
 paid, or the prize going back, reaches the people it concerns on Telegram and
 by email.
