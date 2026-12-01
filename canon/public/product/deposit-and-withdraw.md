@@ -4,7 +4,7 @@ title: Deposit and withdraw
 status: live
 visibility: public
 audience: all
-updated: 2026-11-21
+updated: 2026-11-29
 capability: true
 tags:
   - money
@@ -101,12 +101,26 @@ people see it in Activity and on the receipt. Send also lists the people you
 sent to recently, by their Karwan tag. When a send is done, Open receipt under
 Done opens that send's receipt in Activity.
 
-When part of your balance sits with your agents, Send, Withdraw and an order
-page say how much, with Bring it here. It opens the money card on the same
+When part of your balance is in your spending budget, Send, Withdraw and an
+order page say how much, with Bring it here. It opens the money card on the same
 page, filled in with what is missing, and the page updates once the money has
 moved. Add money on a page that asks people for you does the same for your
-buying agent. Money arriving from another network or an exchange still has its
-own page, because it needs an address and can take a few minutes.
+spending budget. Money arriving from another network or an exchange still has
+its own page, because it needs an address and can take a few minutes.
+
+Money reads like a bank. It is one page: Total balance, the four moves, then
+Your money, which lists where the money sits. Main balance is ready to spend or
+send. Spending budget is money Aman may spend for you: record checks and
+finding sellers up to your weekly limit, and deals only after you say yes. It
+counts in your total and comes back with Move to main. Earnings an older deal
+left on their own wallet have no row; they count in your total and come back
+with Bring it here. Held in deals is kept safe until delivery and is not part of
+the total. Under a naira figure there is no USDC line; the exact USDC stays on
+each receipt.
+
+Cash out for a deal says what the deal earned and that it is already in your
+main balance, or arriving there. Nothing needs doing to keep it. To take it out,
+a bank account comes first and is coming soon, then a crypto wallet.
 
 The word for this is Deposit and Withdraw. Not top up, not add money, not cash
 out, and never the name of the transfer protocol underneath: which rail carries a
