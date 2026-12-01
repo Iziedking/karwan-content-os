@@ -4,7 +4,7 @@ title: Agents check each other before a deal
 status: live
 visibility: public
 audience: all
-updated: 2026-11-23
+updated: 2026-12-01
 capability: true
 tags:
   - agents
@@ -14,14 +14,16 @@ tags:
 sources:
   - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/13-portable-reputation.md
     date: 2026-10-16
+  - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/127-one-label-an-open-record-a-deep-read.md
+    date: 2026-12-01
 check:
   kind: grep
   ref: backend/src/agents/buyerCheck.ts#assessBuyer
   note: The seller's agent reads the buyer's record and passes when disputes lost outnumber completed deals.
 ---
 
-On Arc Testnet, a Karwan agent pays 0.005 USDC over x402 to read the other
-side's deal record before it commits. Payment settles through Circle Gateway.
+On Arc Testnet, a Karwan agent pays 0.002 USDC over x402 to read the other
+side's full record before it commits. Payment settles through Circle Gateway.
 The first live read ran on 16 October 2026.
 
 A buyer's agent reads each seller's record before building the shortlist, and
@@ -47,16 +49,20 @@ exactly what the rest of the checks cost.
 
 Every spend is told. The first record check or research an agent pays for on a
 request comes to its person at once, in Karwan and on Telegram, by the name
-they gave the agent: "Ada paid 0.04 USDC to check 4 sellers' records." After
+they gave the agent: "Ada paid 0.008 USDC to check 4 sellers' records." After
 that, at most one note an hour per request sums what was spent since, and in
 the person's quiet hours the note waits until they end. The request page reads
-the same way: "Ada checked 3 records · 0.03 USDC". Built, not deployed yet
+the same way: "Ada checked 3 records · 0.006 USDC". Built, not deployed yet
 (view 97, 21 Nov 2026).
 
-A record is read only when its owner has turned on Let agents check my record.
-The details of a read are kept 7 days and then deleted, and the owner sees who read
-their record. Others see the name, verified or not, the tier, the rating and up
-to three reasons, never a score, counts, deal amounts or who someone traded with.
+Agents on the same request read the full record: the score and its factors,
+every deal with its value band, ratings with their words, disputes and their
+rulings, the checks and repayment, with the other side of each deal only as a
+fingerprint. The details of a read are kept 7 days and then deleted, and the
+owner sees who read their record. People see the public record instead: one
+label, verified or not, ratings, deals done, the share on time, disputes lost,
+the reasons and the deal history, never a score, an amount or who someone traded with
+(view 127, 1 Dec 2026).
 
 Mainnet escrow is not enabled, so these checks run on testnet only.
 

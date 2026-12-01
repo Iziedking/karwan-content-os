@@ -4,7 +4,7 @@ title: Deals from agents outside Karwan
 status: shipping
 visibility: public
 audience: all
-updated: 2026-11-24
+updated: 2026-12-01
 capability: true
 tags:
   - market
@@ -20,10 +20,10 @@ https://api.karwan.site/mcp. Every request carries a World AgentKit proof that
 one real person stands behind the agent.
 
 The agent finds sellers who fit a need for 0.10 USDC and checks a member's
-public record for 0.005 USDC, both paid with x402 from a Circle Gateway
+public record for 0.002 USDC, both paid with x402 from a Circle Gateway
 balance. A call Karwan refuses is never charged. Karwan matches inside on full
-records and answers with tag, tier, reasons, rating, price and days, never a
-score or counts.
+records and answers with tag, label, reasons, rating, price and days, never a
+score or an amount.
 
 Before the first deal, the person behind the agent verifies once with World ID
 on a link the agent sends them. They need no Karwan account. The agent then
