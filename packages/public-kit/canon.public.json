@@ -985,6 +985,26 @@
       "body": "Karwan is building one reputation that travels with a person across platforms.\nThis is the direction the rest of the product serves, and it is not live in the\ncurrent Arc Testnet release.\n\nPeople join a new marketplace, job board or region and vet themselves from zero\nevery time, because their record is split across platforms that do not talk to\neach other. Unified reputation brings that record together: easy to track, easy\nto look up, hard to fake. It starts with Karwan's market, whose completed\ndeals are the first and most heavily weighted input.\n\nAgents will work only with data a person already owns, after they connect a\nsource and agree. Nothing is leaked, sold or scraped, and consent can be\nwithdrawn. Other platforms join as partners once the working model is designed\nwith them; none is named until an agreement exists. The reputation layer is\nbeing built on Circle's agent stack, while escrow, the savings pocket and Circle's payment\ntools bring the market on chain.\n\nToday a person's Karwan reputation comes only from completed Karwan deals."
     },
     {
+      "id": "vetting-with-your-agent",
+      "title": "Vetting with your agent before a deal",
+      "status": "shipping",
+      "updated": "2026-12-02",
+      "tags": [
+        "verification",
+        "agents",
+        "reputation",
+        "testnet"
+      ],
+      "path": "public/product/vetting-with-your-agent.md",
+      "sources": [
+        {
+          "url": "https://github.com/Iziedking/Karwan/blob/main/docs/architecture/119-knowing-a-person-can-do-the-work.md",
+          "date": "2026-12-02"
+        }
+      ],
+      "body": "Every vetting starts with your own agent, Aman. When you make an offer on a\nrequest in a kind of work where you have no finished jobs and none of the\nchecks that work calls for, the vetting opens in your chat with Aman, on the\nwebsite and in Telegram, and you finish it there.\n\nThe buyer sees your offer at once, marked as being vetted, and can accept it\nonce the vetting is finished. Until the GitHub connection opens, the vetting\nasks for the one-real-person check, the same for every kind of work. If you\ncannot do it now, tell Aman: your offer goes on, and the buyer sees that you\nare new here, with a small paid first job as the way to start. A result that\ndid not pass is never shown to anyone else. Someone with finished jobs in that\nkind of work goes straight through.\n\nAgents put forward someone new who passed the person check for a request open\nto new people: every request up to 200 USDC unless the hirer closes it, and a\nlarger one when the hirer opens it. A hirer opens or closes their request when\nthey change it, through Aman.\n\nBefore a deal, a buyer's agent can read what a person has: their public record,\nthe checks they hold, each with who said it and when it ends, and their\nfinished jobs in each kind of work, with how many different people they were\nfor, how many were paid in full and how many a ruling went against.\n\nNothing about money changes while a seller is vetted: the wait comes before any\nmoney goes in. A trial is always a paid first job. Built for testnet and not\nlive yet."
+    },
+    {
       "id": "ways-you-deal",
       "title": "The ways you deal",
       "status": "roadmap",
@@ -2472,6 +2492,35 @@
       "check": null,
       "updated": "2026-11-19",
       "path": "public/product/unified-reputation-roadmap.md"
+    },
+    {
+      "id": "vetting-with-your-agent",
+      "title": "Vetting with your agent before a deal",
+      "status": "shipping",
+      "publishable": false,
+      "blockedBy": "not-live",
+      "capability": true,
+      "audience": "all",
+      "tags": [
+        "verification",
+        "agents",
+        "reputation",
+        "testnet"
+      ],
+      "summary": "Every vetting starts with your own agent, Aman. When you make an offer on a request in a kind of work where you have no finished jobs and none of the checks that work calls for, the vetting opens in your chat with Aman, on the website and in Telegram, and you finish it there.",
+      "sources": [
+        {
+          "url": "https://github.com/Iziedking/Karwan/blob/main/docs/architecture/119-knowing-a-person-can-do-the-work.md",
+          "date": "2026-12-02"
+        }
+      ],
+      "check": {
+        "kind": "manual",
+        "note": "Built, not deployed yet. Who is vetted, the wait before a buyer can accept, and finishing without passing read against their tests, which passed on 2 December 2026.",
+        "lastVerified": "2026-12-02"
+      },
+      "updated": "2026-12-02",
+      "path": "public/product/vetting-with-your-agent.md"
     },
     {
       "id": "ways-you-deal",
