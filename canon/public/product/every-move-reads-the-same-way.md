@@ -35,3 +35,10 @@ person. When an older agreement names another proof, Details says so.
 
 Home lists up to three deals that need you, each with its own button. The
 assistant and Telegram use the same words.
+
+Money moves read the same words. A send, a top-up, adding money, a withdrawal
+or a move between networks reads On its way while it moves, also when it is
+taking long. It reads Paused when the safety checks stop it, with their own
+reason, or when it failed before anything left, with Nothing moved and Try
+again. A withdrawal to another network shows what you send, the fee and what
+arrives. Your history and receipts use the same words.
