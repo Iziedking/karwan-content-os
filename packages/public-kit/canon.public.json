@@ -38,7 +38,7 @@
           "date": "2026-12-02"
         }
       ],
-      "body": "Every deal has its own link from the moment you make it. Most deals are agreed\nby talking, in WhatsApp, on a call or in person, so the deal page gives you the\nlink to send back: copy it, share it with a ready message, or show a QR code\nwhen you are together. In any chat, ask Aman for the link to a deal you made\nand it gives you the same one.\n\nWhoever opens the link reads the deal and your record without an account: what\nit is for, how much, by when and how it is paid. They sign in only to say yes,\nask for a change or turn it down.\n\nOnce the two of you have agreed, the deal is private. The link then says only\nthat, and the two people in it are taken to the deal. A cancelled deal, or one\nnobody agreed to in time, shows as closed. Only the person who made a deal is\ngiven its link. Built for testnet and not live yet."
+      "body": "Every deal has its own link from the moment you make it, whichever side you\nare on. Most deals are agreed by talking, in WhatsApp, on a call or in person,\nso you make the deal on one short sheet (what it is, how much, by when and how\nit is paid) and get the link to send back: copy it, share it with a ready\nmessage, or show a QR code when you are together. In any chat, Aman makes the\nsame deal from the conversation you paste, and gives you the link.\n\nYou can be the one who pays or the one who is paid. A tailor, a carpenter or\na designer sends a \"Pay me\" link: the customer opens it, says yes and pays in,\nand Karwan holds the money until they accept the work.\n\nLeave the deal open and the first person who opens the link and says yes takes\nit. Name the person, by their Karwan tag or wallet, and only the two of you can\nread it: anyone else who opens the link sees only that it was sent to someone.\nReading a deal sent to anyone needs no account; saying yes does.\n\nOnce someone has taken the deal or the two of you have agreed, it is private.\nThe link then says only that, and the two people in it are taken to the deal.\nA cancelled deal, or one nobody agreed to in time, shows as closed. Built for\ntestnet and not live yet."
     },
     {
       "id": "agent-record-checks",
@@ -1296,7 +1296,7 @@
         "agents",
         "testnet"
       ],
-      "summary": "Every deal has its own link from the moment you make it. Most deals are agreed by talking, in WhatsApp, on a call or in person, so the deal page gives you the link to send back: copy it, share it with a ready message, or show a QR code when you are together. In any chat, ask Aman for the link to a deal you made and it gives you the same one.",
+      "summary": "Every deal has its own link from the moment you make it, whichever side you are on. Most deals are agreed by talking, in WhatsApp, on a call or in person, so you make the deal on one short sheet (what it is, how much, by when and how it is paid) and get the link to send back: copy it, share it with a ready message, or show a QR code when you are together. In any chat, Aman makes the same deal from the conversation you paste, and gives you the link.",
       "sources": [
         {
           "url": "https://github.com/Iziedking/Karwan/blob/main/docs/architecture/135-one-way-to-a-deal.md",
@@ -1305,7 +1305,7 @@
       ],
       "check": {
         "kind": "manual",
-        "note": "Built, not deployed yet. The link, who can read it and when it turns private read against their tests, which passed on 2 December 2026.",
+        "note": "Built, not deployed yet. Making a deal as either side, a link for anyone or a named person, who can read it and when it turns private read against their tests, which passed on 2 December 2026.",
         "lastVerified": "2026-12-02"
       },
       "updated": "2026-12-02",

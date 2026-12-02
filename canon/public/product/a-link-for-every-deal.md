@@ -15,21 +15,27 @@ sources:
     date: 2026-12-02
 check:
   kind: manual
-  note: Built, not deployed yet. The link, who can read it and when it turns private read against their tests, which passed on 2 December 2026.
+  note: Built, not deployed yet. Making a deal as either side, a link for anyone or a named person, who can read it and when it turns private read against their tests, which passed on 2 December 2026.
   lastVerified: 2026-12-02
 ---
 
-Every deal has its own link from the moment you make it. Most deals are agreed
-by talking, in WhatsApp, on a call or in person, so the deal page gives you the
-link to send back: copy it, share it with a ready message, or show a QR code
-when you are together. In any chat, ask Aman for the link to a deal you made
-and it gives you the same one.
+Every deal has its own link from the moment you make it, whichever side you
+are on. Most deals are agreed by talking, in WhatsApp, on a call or in person,
+so you make the deal on one short sheet (what it is, how much, by when and how
+it is paid) and get the link to send back: copy it, share it with a ready
+message, or show a QR code when you are together. In any chat, Aman makes the
+same deal from the conversation you paste, and gives you the link.
 
-Whoever opens the link reads the deal and your record without an account: what
-it is for, how much, by when and how it is paid. They sign in only to say yes,
-ask for a change or turn it down.
+You can be the one who pays or the one who is paid. A tailor, a carpenter or
+a designer sends a "Pay me" link: the customer opens it, says yes and pays in,
+and Karwan holds the money until they accept the work.
 
-Once the two of you have agreed, the deal is private. The link then says only
-that, and the two people in it are taken to the deal. A cancelled deal, or one
-nobody agreed to in time, shows as closed. Only the person who made a deal is
-given its link. Built for testnet and not live yet.
+Leave the deal open and the first person who opens the link and says yes takes
+it. Name the person, by their Karwan tag or wallet, and only the two of you can
+read it: anyone else who opens the link sees only that it was sent to someone.
+Reading a deal sent to anyone needs no account; saying yes does.
+
+Once someone has taken the deal or the two of you have agreed, it is private.
+The link then says only that, and the two people in it are taken to the deal.
+A cancelled deal, or one nobody agreed to in time, shows as closed. Built for
+testnet and not live yet.
