@@ -172,6 +172,35 @@ test('serves the canon to a valid key, and never before verifying it', async (t)
   assert.equal(body.includes('decisions-log'), false, 'dev-only canon reached a marketing key');
 });
 
+test('the brand tool gives the team the trader review beside the public brand files', async (t) => {
+  const backend = await stubBackend(VALID);
+  const { child, client } = await start({
+    KARWAN_TEAM_KEY: 'karwan_id_secret',
+    KARWAN_BACKEND_URL: backend.url,
+  });
+  t.after(async () => {
+    child.kill();
+    await backend.close();
+  });
+
+  await client.send('initialize', {
+    protocolVersion: '2024-11-05',
+    capabilities: {},
+    clientInfo: { name: 'test', version: '1' },
+  });
+  client.notify('notifications/initialized');
+
+  const res = (await client.send('tools/call', {
+    name: 'karwan_brand',
+    arguments: {},
+  })) as { result?: { content: Array<{ text: string }> } };
+
+  const body = res.result?.content?.[0]?.text ?? '';
+  assert.ok(body.includes('brand-quality-standard'), 'the public brand files went missing');
+  assert.ok(body.includes('brand-trader-product-review'), 'the team-only trader review is not served');
+  assert.ok(body.includes('Waiting for {name}'), 'the review lost its status words');
+});
+
 test('a draft review reports real findings against the real canon', async (t) => {
   const backend = await stubBackend(VALID);
   const { child, client } = await start({

@@ -166,11 +166,16 @@ export function buildServer(verifier: Verifier): McpServer {
     {
       title: 'Karwan brand',
       description:
-        'Colour tokens, typography, logo usage, the brand principles and the design quality standard. Use before producing anything visual or anything that names the product.',
+        'Colour tokens, typography, logo usage, the brand principles, the design quality standard and, for the team, the trader product review: one page shape and seven status words for every move, learned from the money apps traders trust. Use before producing anything visual, reviewing a screen, or anything that names the product.',
       inputSchema: {},
     },
+    // The team's own brand files (canon/team/brand) follow the public ones. The
+    // public kit reads public/brand only, so nothing here reaches it.
     tool<Record<string, never>>((_args, s) =>
-      asDocs(underDir(s.role, 'public/brand/'), 'The canon has no brand files yet.'),
+      asDocs(
+        [...underDir(s.role, 'public/brand/'), ...underDir(s.role, 'team/brand/')],
+        'The canon has no brand files yet.',
+      ),
     ),
   );
 
