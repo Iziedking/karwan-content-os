@@ -51,3 +51,11 @@ has, and a cancelled one says nothing was paid. Its page shows the steps from
 posting to paying in, with Get help and Report a problem at the foot. Home
 lists the requests that need you beside your deals. An offer for sale has no
 word; the orders on it are deals.
+
+Posted hourly and monthly work reads the same words. With offers to choose
+from it reads Needs you; your offer on someone's work reads Waiting for the
+hirer. The button that pays the seller names them, as Pay Ada 120 USDC. A
+Telegram message about a deal or a request starts with the same word, in
+your language, and names the other person. Adding money, the bridge and pay
+links show what is sent and what arrives, with a fee only when one was
+quoted.
