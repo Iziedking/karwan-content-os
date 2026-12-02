@@ -4,7 +4,7 @@ title: Confirming it is you, with a passkey or a Karwan PIN
 status: roadmap
 visibility: public
 audience: all
-updated: 2026-11-19
+updated: 2026-12-01
 capability: true
 tags:
   - money
@@ -15,27 +15,45 @@ sources:
     date: 2026-10-27
 ---
 
-A person's agents run their deals for them: they pay into a deal, accept,
-deliver and release inside the limits the person set, so a deal keeps moving
-while the person is away. Karwan asks the person to be present for three
-things only, and then they confirm with a passkey, which is their phone's
+A person's agents run their deals for them: they accept, deliver and
+release inside the limits the person set, so a deal keeps moving while the
+person is away. Karwan asks the person to be present for four things only, and then they confirm with a passkey, which is their phone's
 face or fingerprint check, or with a 6-digit Karwan PIN.
 
 The three things: setting up their Karwan record and their buying agent's
 limits (on Arc Testnet Karwan does this itself for accounts whose wallets
 it holds, and someone with their own wallet signs it along with their next
-transaction, with no separate step), adding to their savings pocket, and money leaving Karwan for an address
-that is not one of their own Karwan wallets. Adding to the savings pocket is
+transaction, with no separate step), adding to their savings pocket, putting money into a deal, and money
+leaving Karwan for an address that is not one of their own Karwan wallets.
+
+Putting money into a deal covers funding a deal, choosing or accepting an
+offer, putting the money in after a seller said yes, paying hired work in,
+posting a contest prize, and a financier's advance from a wallet Karwan
+holds. A seller's yes never moves the buyer's money: the seller agrees, and
+the buyer then confirms and puts the money in. The one exception is a
+person's agent locking money alone with Lock money on, inside the limits
+they confirmed with a passkey or PIN when they turned it on. Adding to the savings pocket is
 the consent for it to protect their buyers and back advances from
 financiers on their deals, so taking an advance later is one tap.
 
 Five wrong PINs lock the PIN for 15 minutes, and a passkey still works in
 the meantime. A forgotten PIN is reset with a code sent to the person's
-email. A PIN is never typed into a chat: the agent sends a one-time Karwan
+email, and the new PIN works at once. For 48 hours after a reset no money
+leaves the account and none goes into a new deal, and the email and the chat
+say so; the PIN or a passkey from before the reset cancels it. Your email is
+your account: Karwan holds the wallet for you, with no key or phrase to keep. A PIN is never typed into a chat: the agent sends a one-time Karwan
 link and the person confirms on that page. Someone who signs in with their
 own wallet confirms by signing in that wallet.
 
 Each confirmation fits one action and one amount, and works once.
+
+An account whose wallet Karwan holds, whether it was opened with an email
+or in a chat, is held to the same money-out rules: money leaves only to an
+address the person saved with their World ID, a new address opens 24 hours
+later, and at most 500 USDC leaves or goes into deals in 24 hours, unless
+the network sets another limit. An account that signs with its own wallet
+pays out only to that wallet. On testnet these rules are on wherever World ID
+is set up, so testers meet them before mainnet does.
 
 Sign-in and security, on Profile, shows how the account signs in, with the
 passkey, and lists every browser and phone the account is signed in on, with

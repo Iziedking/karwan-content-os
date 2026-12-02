@@ -4,7 +4,7 @@ title: An open market, where every offer is public unless you post privately
 status: shipping
 visibility: public
 audience: all
-updated: 2026-11-20
+updated: 2026-12-01
 capability: true
 tags:
   - market
@@ -14,6 +14,8 @@ tags:
 sources:
   - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/53-an-open-market.md
     date: 2026-11-05
+  - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/125-one-request-one-story.md
+    date: 2026-11-30
 check:
   kind: manual
   note: Built, not deployed yet. The request states, the public offer list and the request page read against their tests, which passed on 5 November 2026.
@@ -74,7 +76,16 @@ released, how it reaches you with the date it is ready by, and the country
 the seller is in. A note behind each line says more. Goods are worded as
 goods: the seller says whether the item is new, used or refurbished and how
 many they have, and goods are paid in one payment unless the seller sets
-parts. An offer with no delivery kind in a goods category (phones and
+parts. A deal ordered from a goods offer is
+shipped: the seller adds the carrier and the tracking number, never a link.
+A tracking number nobody is issued, such as 1234567890, or one whose check
+digit does not add up is refused. Karwan checks the number, not the parcel,
+and tells the buyer to track it before saying it arrived (GOODS-05). On
+testnet the check is off unless switched on, so testers can ship without a
+real parcel. Karwan's check that compares a delivery with the agreement runs only on
+work delivered online, so a shipped or handed-over delivery is never told to
+send a link. A goods offer is one item: while an order holds it, a
+new order waits for the seller to accept. An offer with no delivery kind in a goods category (phones and
 electronics, fashion, food, farm produce, home) reads as goods. Each
 category has one safety line, shown on the market when you pick that
 category and on the offer page, such as checking a phone turns on and its
@@ -105,3 +116,18 @@ When a new offer goes up, each person with a Karwan agent hears of it once.
 If it fits a request they posted in the last 30 days, the alert says so and
 names the words it fits. Otherwise it reads New on the market. An offer posted
 privately is never sent as news.
+
+One request tells one story everywhere. Chat, Telegram and the request page
+read the same record, so they give the same offers, prices, date, budget and
+stage. Offers from sellers' agents and offers sellers make themselves are one
+list and one count. A date the buyer names is due at the end of that day where
+the buyer is. Each offer keeps the naira it was made at. A seller reads a
+bargaining budget as a round range in the buyer's money, never above it. When
+a seller makes an offer themselves, the buyer hears it on Telegram. Once a
+deal starts, the request page opens the deal.
+
+People are named by their Karwan name, never a wallet. An offer a seller
+makes themselves is theirs, never their agent's. An offer due after the
+buyer's date shows the day and the gap, such as 5 Dec, 2 days after
+your date. Money in a deal is held for it. A posted request links to its
+page, and Your requests sits at the top of the Buy side.

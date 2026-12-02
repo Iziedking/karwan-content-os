@@ -70,10 +70,11 @@ reason; that pays nothing, and the buyer's review starts then. Either way it
 counts for that one delivery, and a new delivery is checked again.
 
 Separately from links, the security agent screens each match when it is funded.
-A match it holds shows Held for a look on the deal, with one shared line and
-only the lines meant for that side. A past delivery link flagged as unsafe
-stays on the team's record for any later problem and is never shown to either
-side, not even the person it is about. The money stays in escrow and release
+A match it holds shows Held for a look inside the deal card, and one it only
+flags shows Worth a look. Each side reads in plain words only what is meant for
+it, such as that the price is far under what the work usually goes for. A past
+delivery link flagged as unsafe stays on the team's record for any later problem
+and is never shown to either side, not even the person it is about. The money stays in escrow and release
 follows the deal’s own rules; nothing is blocked. Either person can ask a
 person at Karwan to check from that card, and a person at Karwan clears the
 hold with a reason, after which both see one line in the deal chat. A person
@@ -93,7 +94,11 @@ and shows a six-digit code only once they hold the item, and the seller enters
 it. The code works once, counts as the item arriving, and starts the buyer's
 review, so the buyer can still raise a problem they find later. Five wrong
 tries lock the code for 15 minutes, and asking for a new code cancels the old
-one.
+one. While the seller still has to deliver, the deal page opens the buyer's
+code by itself. The code appears only once the money is in. An order from a
+goods offer reads as goods: the code speaks of the item, the seller is asked to
+send the order and add the tracking like any shipped goods, and a shipped order handed over with the code shows In person
+under the price.
 
 Work done in person, such as tailoring, cleaning, repairs or lessons, ends
 with the same handover code, never a link. The buyer shows the code only once
