@@ -1,0 +1,37 @@
+---
+id: every-move-reads-the-same-way
+title: Every deal reads the same way
+status: shipping
+visibility: public
+audience: all
+updated: 2026-12-02
+capability: true
+tags:
+  - escrow
+  - testnet
+sources:
+  - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/133-every-move-reads-the-same-way.md
+    date: 2026-12-01
+---
+
+Every deal says where it stands in one of seven words: Needs you, Waiting for
+and a name, On its way, Paused, Returned, Being sorted and Done. Needs you is
+the only one with a filled green button. Waiting for names who has to act next,
+the other person or Karwan. Paused means a check holds the money, and the page
+says why and the one thing to do. Being sorted means a problem is open and the
+money stays held. A deal that simply finished shows a tick and what happened,
+and Done in lists. A deal cancelled before anyone paid says nothing was paid.
+
+Every deal page has the same shape. The word sits above the amount. When
+something needs you, one card says what and has one button. Updates shows each
+step with a title, one plain sentence and its time. Details shows the proof of
+delivery, the agreement, the receipts and the record. The money reads in three
+lines: what is paid in, the fee once the escrow has it, and what the seller
+gets. Get help and Report a problem are quiet links at the foot of the page.
+
+Proof of delivery follows how the deal reaches the buyer: a link for work done
+online, the tracking number for goods sent, the buyer's handover code in
+person. When an older agreement names another proof, Details says so.
+
+Home lists up to three deals that need you, each with its own button. The
+assistant and Telegram use the same words.
