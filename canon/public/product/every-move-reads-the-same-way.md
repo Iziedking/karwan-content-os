@@ -33,8 +33,10 @@ Proof of delivery follows how the deal reaches the buyer: a link for work done
 online, the tracking number for goods sent, the buyer's handover code in
 person. When an older agreement names another proof, Details says so.
 
-Home lists up to three deals that need you, each with its own button. The
-assistant and Telegram use the same words.
+On Home, Your deals sits right under Updates and slides through every open
+deal: what needs you first, then what is paused or being sorted, then the
+rest. One small dot by the title says how many need you, and each deal's
+move is a link. The assistant and Telegram use the same words.
 
 Money moves read the same words. A send, a top-up, adding money, a withdrawal
 or a move between networks reads On its way while it moves, also when it is
@@ -49,12 +51,13 @@ the other side reads Waiting for and their name, or the buyer when the
 request does not name them. A request still looking shows how many offers it
 has, and a cancelled one says nothing was paid. Its page shows the steps from
 posting to paying in, with Get help and Report a problem at the foot. Home
-lists the requests that need you beside your deals. An offer for sale has no
-word; the orders on it are deals.
+shows the requests, posted work and contests that need you among your deals.
+An offer for sale has no word; the orders on it are deals.
 
 Posted hourly and monthly work reads the same words. With offers to choose
 from it reads Needs you; your offer on someone's work reads Waiting for the
-hirer. The button that pays the seller names them, as Pay Ada 120 USDC. A
+hirer. The button that pays the seller names them, as Pay Ada 120 USDC, and
+so do your emails and notifications. A
 Telegram message about a deal or a request starts with the same word, in
 your language, and names the other person. Adding money, the bridge and pay
 links show what is sent and what arrives, with a fee only when one was
