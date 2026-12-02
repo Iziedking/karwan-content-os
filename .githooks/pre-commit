@@ -1,0 +1,10 @@
+#!/bin/sh
+# Refuses a commit whose public snapshot does not match its staged canon
+# (ops/stagedSnapshotCli.ts). Turn on once per clone:
+#   git config core.hooksPath .githooks
+tsx="node_modules/.bin/tsx"
+if [ ! -x "$tsx" ] && [ ! -f "$tsx.cmd" ]; then
+  echo "pre-commit: run pnpm install first, the snapshot check needs it" >&2
+  exit 1
+fi
+exec "$tsx" ops/stagedSnapshotCli.ts

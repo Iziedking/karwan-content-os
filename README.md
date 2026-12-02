@@ -68,6 +68,17 @@ ship and a change to it belongs in a diff somebody reads.
 CI runs all of it on every push and every release tag, and fails if the
 committed snapshot differs from a fresh cut.
 
+A pre-commit hook catches that before the push. Turn it on once per clone:
+
+```
+git config core.hooksPath .githooks
+```
+
+A commit that touches `canon/` is refused when its staged snapshot is not the
+one built from the staged canon. `pnpm snapshot:staged --stage` puts the right
+one in the commit. It reads only what is staged, so a canon page that is not
+part of the commit stays out, and the working copy is left alone.
+
 ## Using the team MCP
 
 Get a key from an admin at `/admin/team-keys` in the Karwan admin panel. It is
