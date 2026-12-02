@@ -42,3 +42,12 @@ taking long. It reads Paused when the safety checks stop it, with their own
 reason, or when it failed before anything left, with Nothing moved and Try
 again. A withdrawal to another network shows what you send, the fee and what
 arrives. Your history and receipts use the same words.
+
+Requests read the same words. A request with offers you can choose from
+reads Needs you, also while your agent still bargains. A request waiting on
+the other side reads Waiting for and their name, or the buyer when the
+request does not name them. A request still looking shows how many offers it
+has, and a cancelled one says nothing was paid. Its page shows the steps from
+posting to paying in, with Get help and Report a problem at the foot. Home
+lists the requests that need you beside your deals. An offer for sale has no
+word; the orders on it are deals.
