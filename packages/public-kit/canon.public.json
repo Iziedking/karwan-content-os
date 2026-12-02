@@ -1,7 +1,26 @@
 {
   "canonVersion": "0.4.0",
-  "canonUpdated": "2026-12-01",
+  "canonUpdated": "2026-12-02",
   "docs": [
+    {
+      "id": "a-held-account",
+      "title": "When money out is held on your account",
+      "status": "shipping",
+      "updated": "2026-12-02",
+      "tags": [
+        "money",
+        "safety",
+        "testnet"
+      ],
+      "path": "public/product/a-held-account.md",
+      "sources": [
+        {
+          "url": "https://github.com/Iziedking/Karwan/blob/main/docs/architecture/130-switches-holds-and-a-safety-desk.md",
+          "date": "2026-12-01"
+        }
+      ],
+      "body": "Sometimes the Karwan team has to hold money leaving an account, for example\nwhile a person finishes verifying who they are, or while a review runs. Your\nmoney stays in your account. You hear one of two sentences, the same on the\nwebsite and from your agent in Telegram, and nothing more about why:\n\"Finish verifying your account to send money out. Write to support to see what\nis missing.\" or \"Sending money out is paused on your account while we complete\na review. Your money is safe. Write to support if you have questions.\"\n\nWhile a hold is on, money cannot leave for another wallet or go into a new\ndeal. Moving money between your own Karwan wallets still works, and deals\nalready running are not cancelled. Some holds also stop new requests, offers\nand deals for a while; those answer with the same review sentence.\n\nYour agent cannot lift a hold or tell you more than the sentence. Write to\nsupport. Two people on the Karwan team lift a hold, one of them the compliance\nlead or the owner, and every step is written down.\n\nOn the main network, if Karwan's safety checks are starting up, sending to\nanother wallet can wait a few minutes: \"Sending to other wallets is not\navailable right now. Your money is safe. Try again in a few minutes.\""
+    },
     {
       "id": "agent-record-checks",
       "title": "Agents check each other before a deal",
@@ -1160,6 +1179,30 @@
     }
   ],
   "facts": [
+    {
+      "id": "a-held-account",
+      "title": "When money out is held on your account",
+      "status": "shipping",
+      "publishable": false,
+      "blockedBy": "not-live",
+      "capability": true,
+      "audience": "all",
+      "tags": [
+        "money",
+        "safety",
+        "testnet"
+      ],
+      "summary": "Sometimes the Karwan team has to hold money leaving an account, for example while a person finishes verifying who they are, or while a review runs. Your money stays in your account. You hear one of two sentences, the same on the website and from your agent in Telegram, and nothing more about why: \"Finish verifying your account to send money out. Write to support to see what is missing.\" or \"Sending money out is paused on your account while we complete a review. Your money is safe. Write to support if you have questions.\"",
+      "sources": [
+        {
+          "url": "https://github.com/Iziedking/Karwan/blob/main/docs/architecture/130-switches-holds-and-a-safety-desk.md",
+          "date": "2026-12-01"
+        }
+      ],
+      "check": null,
+      "updated": "2026-12-02",
+      "path": "public/product/a-held-account.md"
+    },
     {
       "id": "agent-record-checks",
       "title": "Agents check each other before a deal",
