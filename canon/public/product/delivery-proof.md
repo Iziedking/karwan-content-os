@@ -71,7 +71,9 @@ counts for that one delivery, and a new delivery is checked again.
 
 Separately from links, the security agent screens each match when it is funded.
 A match it holds shows Held for a look on the deal, with one shared line and
-only the lines meant for that side. The money stays in escrow and release
+only the lines meant for that side. A past delivery link flagged as unsafe
+stays on the team's record for any later problem and is never shown to either
+side, not even the person it is about. The money stays in escrow and release
 follows the deal’s own rules; nothing is blocked. Either person can ask a
 person at Karwan to check from that card, and a person at Karwan clears the
 hold with a reason, after which both see one line in the deal chat. A person
