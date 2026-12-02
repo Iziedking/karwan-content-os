@@ -4,7 +4,7 @@ title: Deposit and withdraw
 status: live
 visibility: public
 audience: all
-updated: 2026-11-29
+updated: 2026-12-02
 capability: true
 tags:
   - money
@@ -41,14 +41,15 @@ the Withdraw screen and cannot be picked yet.
 Adding money lists a bank transfer and a card first, then crypto. Bank and
 card are coming soon and cannot be picked yet; the crypto steps name USDC and
 the network, because that is what you pick on the exchange or wallet you send from.
-The Transfer balance holds your USDC from every network together, ready to
-move to Arc in one step.
+Karwan keeps one balance. There is no separate Transfer balance to add to or
+spend from. If a wallet account still has USDC there from before, Money shows
+it as To bring back, not counted in the balance, and Move to balance brings it
+all in with one confirmation.
 
 Adding money and withdrawing each have their own page, the same from Home
 and from Money, on a phone and on a computer. A withdrawal starts with where it
-goes, then the amount: only money that is ready leaves, and money in the
-Transfer balance or with your agent is shown beside it with a way to bring it
-here. When money lands or a withdrawal arrives, a card stays on the page with
+goes, then the amount: only money that is ready leaves, and money with your
+agent is shown beside it with a way to bring it here. When money lands or a withdrawal arrives, a card stays on the page with
 the amount, where it came from or went, and how long it took, until you press
 Done. Money set aside in the savings pocket has its own page, opened from
 Profile, with Add to pocket and Take out.
