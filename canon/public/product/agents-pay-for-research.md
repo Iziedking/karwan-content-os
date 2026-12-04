@@ -61,7 +61,7 @@ off, you get one line in the app and on Telegram on what your agents spent and
 what for, the price of each record check and what is left for checks and research.
 
 Money is one page with two parts: Balance and Agent, each with a short tip
-that says what it is. The savings pocket has its own page, opened from Profile. The Agent part shows the money with your
+that says what it is. The savings pocket has its own page, opened from its row in Your money on Money. The Agent part shows the money with your
 agent, which still counts in your one balance, and the weekly limit for checks.
 Top up adds to it from your balance, Withdraw moves it back to your wallet in
 seconds, and Change limit sets the week's limit (0.50, 1 or 5 USDC). This week
