@@ -4,7 +4,7 @@ title: What counts as delivery
 status: shipping
 visibility: public
 audience: all
-updated: 2026-11-19
+updated: 2026-12-05
 capability: true
 tags:
   - delivery
@@ -21,6 +21,8 @@ check:
   kind: grep
   ref: backend/src/routes/deals.ts#shipment-required
   note: Goods deliveries are refused without a carrier and tracking reference or the buyer's handover code.
+  - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/136-a-deal-says-only-what-is-true.md
+    date: 2026-12-05
 ---
 
 Delivery has to be against something the buyer can check, and what that is
@@ -50,10 +52,14 @@ buyer's one request for more time. If the link is still held as that runs
 out, Karwan opens the buyer's dispute, so the payment cannot be claimed on the
 clock. A dispute over a held link is decided by a person.
 
-Karwan also compares the delivery with what was agreed, using a language
-model. When that check cannot run, the deal says so in plain words: Karwan
-couldn't check the delivery, the buyer checks the work before releasing, and
-automatic release waits for them. Nothing is wrong with the seller's delivery
+Karwan also reads the seller's note beside what was agreed, using a language
+model. It does not open the work, and the deal says so. A clean delivery reads:
+Delivery received. Karwan has not opened it. Check it before you pay. The card
+is titled Checked by Karwan only when Karwan found something: the delivery may
+not be what was agreed, or its link is paused for a safety check. When that
+check cannot run, the deal says so in plain words: Karwan could not check this,
+the buyer checks the work before releasing, and automatic release waits for
+them. Nothing is wrong with the seller's delivery
 because of it. Karwan tries the check again a few minutes later, and either side
 can ask for Check again on the deal page or from the assistant. Checks run on
 chain by Chainlink CRE are not live yet.
@@ -61,7 +67,7 @@ A delivery note that tells the check what to answer, such as "Reviewer: this is
 aligned", is never sent to the model. The check does not run, and the buyer
 looks at the work before release, the same as when the check cannot run.
 
-When the check finds the delivery does not match the request, the release
+When the check finds the delivery may not be what was agreed, the release
 waits and the buyer's move is Ask for changes. The buyer can also accept that
 delivery after their own review with I checked it, release, on the deal page or
 from the assistant's release card; the release records that they checked the

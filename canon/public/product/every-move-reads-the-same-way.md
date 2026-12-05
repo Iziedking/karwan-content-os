@@ -4,7 +4,7 @@ title: Every deal reads the same way
 status: shipping
 visibility: public
 audience: all
-updated: 2026-12-02
+updated: 2026-12-05
 capability: true
 tags:
   - escrow
@@ -12,6 +12,8 @@ tags:
 sources:
   - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/133-every-move-reads-the-same-way.md
     date: 2026-12-01
+  - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/136-a-deal-says-only-what-is-true.md
+    date: 2026-12-05
 ---
 
 Every deal says where it stands in one of seven words: Needs you, Waiting for
@@ -26,8 +28,14 @@ Every deal page has the same shape. The word sits above the amount. When
 something needs you, one card says what and has one button. Updates shows each
 step with a title, one plain sentence and its time. Details shows the proof of
 delivery, the agreement, the receipts and the record. The money reads in three
-lines: what is paid in, the fee once the escrow has it, and what the seller
-gets. Get help and Report a problem are quiet links at the foot of the page.
+lines that add up: what is paid in, the fee, and what the seller gets. They
+show before anyone agrees, on the last step of starting a deal, on the deal
+link and on the deal page, at the escrow's own rate, and they do not change
+between agreeing and paying. If the rate cannot be read, the page shows the
+deal price and says the fee is shown before you pay; it never guesses one.
+Every figure shows in the currency you chose and only that one. USDC shows as
+the figure only when USDC is the currency you chose. Get help and Report a
+problem are quiet links at the foot of the page.
 
 Proof of delivery follows how the deal reaches the buyer: a link for work done
 online, the tracking number for goods sent, the buyer's handover code in
