@@ -4,7 +4,7 @@ title: Setting up Karwan the way you use it
 status: roadmap
 visibility: public
 audience: all
-updated: 2026-11-19
+updated: 2026-12-06
 capability: true
 tags:
   - agents
@@ -21,11 +21,13 @@ sources:
     date: 2026-11-01
   - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/39-start-to-home.md
     date: 2026-11-19
+  - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/139-colour-on-the-labels.md
+    date: 2026-12-06
 ---
 
-Signing up is one page in three parts: your account (an email and a code,
-or a wallet), your Karwan tag, and a few questions about you. Nothing else is
-asked to open an account: no name, address or ID. On mainnet, a licensed
+Signing up is one page in three parts: your account (an email and a code, Google, or a
+wallet), your Karwan tag, and a few questions about you. An email and its Google login are
+one account. Nothing else is asked to open an account: no name, address or ID. On mainnet, a licensed
 partner runs an identity check once, and only when a feature needs it.
 
 Karwan sets up your agents on its own when you create your account, so
