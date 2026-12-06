@@ -4,7 +4,7 @@ title: A link for every deal
 status: shipping
 visibility: public
 audience: all
-updated: 2026-12-02
+updated: 2026-12-06
 capability: true
 tags:
   - escrow
@@ -13,6 +13,8 @@ tags:
 sources:
   - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/135-one-way-to-a-deal.md
     date: 2026-12-02
+  - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/138-what-stopped-the-first-testers.md
+    date: 2026-12-06
 check:
   kind: manual
   note: Built, not deployed yet. Making a deal as either side, a link for anyone or a named person, who can read it and when it turns private read against their tests, which passed on 2 December 2026.
@@ -34,6 +36,12 @@ Leave the deal open and the first person who opens the link and says yes takes
 it. Name the person, by their Karwan tag or wallet, and only the two of you can
 read it: anyone else who opens the link sees only that it was sent to someone.
 Reading a deal sent to anyone needs no account; saying yes does.
+
+Saying yes is the agreement. On a deal a buyer sent you, Say yes opens one
+sheet, and Agree takes the deal and records that you agree, so the deal page
+has nothing more to press and waits for the buyer to pay in. Until someone
+takes a link sent to anyone, the deal shows no name and no wallet in its
+place: it reads Open to whoever takes the link.
 
 Once someone has taken the deal or the two of you have agreed, it is private.
 The link then says only that, and the two people in it are taken to the deal.

@@ -1,6 +1,6 @@
 {
-  "canonVersion": "0.4.6",
-  "canonUpdated": "2026-12-05",
+  "canonVersion": "0.4.7",
+  "canonUpdated": "2026-12-06",
   "docs": [
     {
       "id": "a-held-account",
@@ -25,7 +25,7 @@
       "id": "a-link-for-every-deal",
       "title": "A link for every deal",
       "status": "shipping",
-      "updated": "2026-12-02",
+      "updated": "2026-12-06",
       "tags": [
         "escrow",
         "agents",
@@ -36,9 +36,13 @@
         {
           "url": "https://github.com/Iziedking/Karwan/blob/main/docs/architecture/135-one-way-to-a-deal.md",
           "date": "2026-12-02"
+        },
+        {
+          "url": "https://github.com/Iziedking/Karwan/blob/main/docs/architecture/138-what-stopped-the-first-testers.md",
+          "date": "2026-12-06"
         }
       ],
-      "body": "Every deal has its own link from the moment you make it, whichever side you\nare on. Most deals are agreed by talking, in WhatsApp, on a call or in person,\nso you make the deal on one short sheet (what it is, how much, by when and how\nit is paid) and get the link to send back: copy it, share it with a ready\nmessage, or show a QR code when you are together. In any chat, Aman makes the\nsame deal from the conversation you paste, and gives you the link.\n\nYou can be the one who pays or the one who is paid. A tailor, a carpenter or\na designer sends a \"Pay me\" link: the customer opens it, says yes and pays in,\nand Karwan holds the money until they accept the work.\n\nLeave the deal open and the first person who opens the link and says yes takes\nit. Name the person, by their Karwan tag or wallet, and only the two of you can\nread it: anyone else who opens the link sees only that it was sent to someone.\nReading a deal sent to anyone needs no account; saying yes does.\n\nOnce someone has taken the deal or the two of you have agreed, it is private.\nThe link then says only that, and the two people in it are taken to the deal.\nA cancelled deal, or one nobody agreed to in time, shows as closed. Built for\ntestnet and not live yet."
+      "body": "Every deal has its own link from the moment you make it, whichever side you\nare on. Most deals are agreed by talking, in WhatsApp, on a call or in person,\nso you make the deal on one short sheet (what it is, how much, by when and how\nit is paid) and get the link to send back: copy it, share it with a ready\nmessage, or show a QR code when you are together. In any chat, Aman makes the\nsame deal from the conversation you paste, and gives you the link.\n\nYou can be the one who pays or the one who is paid. A tailor, a carpenter or\na designer sends a \"Pay me\" link: the customer opens it, says yes and pays in,\nand Karwan holds the money until they accept the work.\n\nLeave the deal open and the first person who opens the link and says yes takes\nit. Name the person, by their Karwan tag or wallet, and only the two of you can\nread it: anyone else who opens the link sees only that it was sent to someone.\nReading a deal sent to anyone needs no account; saying yes does.\n\nSaying yes is the agreement. On a deal a buyer sent you, Say yes opens one\nsheet, and Agree takes the deal and records that you agree, so the deal page\nhas nothing more to press and waits for the buyer to pay in. Until someone\ntakes a link sent to anyone, the deal shows no name and no wallet in its\nplace: it reads Open to whoever takes the link.\n\nOnce someone has taken the deal or the two of you have agreed, it is private.\nThe link then says only that, and the two people in it are taken to the deal.\nA cancelled deal, or one nobody agreed to in time, shows as closed. Built for\ntestnet and not live yet."
     },
     {
       "id": "agent-record-checks",
@@ -428,7 +432,7 @@
       "id": "every-move-reads-the-same-way",
       "title": "Every deal reads the same way",
       "status": "shipping",
-      "updated": "2026-12-05",
+      "updated": "2026-12-06",
       "tags": [
         "escrow",
         "testnet"
@@ -442,9 +446,13 @@
         {
           "url": "https://github.com/Iziedking/Karwan/blob/main/docs/architecture/136-a-deal-says-only-what-is-true.md",
           "date": "2026-12-05"
+        },
+        {
+          "url": "https://github.com/Iziedking/Karwan/blob/main/docs/architecture/138-what-stopped-the-first-testers.md",
+          "date": "2026-12-06"
         }
       ],
-      "body": "Every deal says where it stands in one of seven words: Needs you, Waiting for\nand a name, On its way, Paused, Returned, Being sorted and Done. Needs you is\nthe only one with a filled green button. Waiting for names who has to act next,\nthe other person or Karwan. Paused means a check holds the money, and the page\nsays why and the one thing to do. Being sorted means a problem is open and the\nmoney stays held. A deal that simply finished shows a tick and what happened,\nand Done in lists. A deal cancelled before anyone paid says nothing was paid.\n\nEvery deal page has the same shape. The word sits above the amount. When\nsomething needs you, one card says what and has one button. Updates shows each\nstep with a title, one plain sentence and its time. Details shows the proof of\ndelivery, the agreement, the receipts and the record. The money reads in three\nlines that add up: what is paid in, the fee, and what the seller gets. They\nshow before anyone agrees, on the last step of starting a deal, on the deal\nlink and on the deal page, at the escrow's own rate, and they do not change\nbetween agreeing and paying. If the rate cannot be read, the page shows the\ndeal price and says the fee is shown before you pay; it never guesses one.\nEvery figure shows in the currency you chose and only that one. USDC shows as\nthe figure only when USDC is the currency you chose. Get help and Report a\nproblem are quiet links at the foot of the page.\n\nProof of delivery follows how the deal reaches the buyer: a link for work done\nonline, the tracking number for goods sent, the buyer's handover code in\nperson. When an older agreement names another proof, Details says so.\n\nOn Home, Your deals sits right under Updates and slides through every open\ndeal: what needs you first, then what is paused or being sorted, then the\nrest. One small dot by the title says how many need you, and each deal's\nmove is a link. The assistant and Telegram use the same words.\n\nMoney moves read the same words. A send, a top-up, adding money, a withdrawal\nor a move between networks reads On its way while it moves, also when it is\ntaking long. It reads Paused when the safety checks stop it, with their own\nreason, or when it failed before anything left, with Nothing moved and Try\nagain. A withdrawal to another network shows what you send, the fee and what\narrives. Your history and receipts use the same words.\n\nRequests read the same words. A request with offers you can choose from\nreads Needs you, also while your agent still bargains. A request waiting on\nthe other side reads Waiting for and their name, or the buyer when the\nrequest does not name them. A request still looking shows how many offers it\nhas, and a cancelled one says nothing was paid. Its page shows the steps from\nposting to paying in, with Get help and Report a problem at the foot. Home\nshows the requests, posted work and contests that need you among your deals.\nAn offer for sale has no word; the orders on it are deals.\n\nPosted hourly and monthly work reads the same words. With offers to choose\nfrom it reads Needs you; your offer on someone's work reads Waiting for the\nhirer. The button that pays the seller names them, as Pay Ada 120 USDC, and\nso do your emails and notifications. A\nTelegram message about a deal or a request starts with the same word, in\nyour language, and names the other person. Adding money, the bridge and pay\nlinks show what is sent and what arrives, with a fee only when one was\nquoted."
+      "body": "Every deal says where it stands in one of seven words: Needs you, Waiting for\nand a name, On its way, Paused, Returned, Being sorted and Done. Needs you is\nthe only one with a filled green button. Waiting for names who has to act next,\nthe other person or Karwan. Paused means a check holds the money, and the page\nsays why and the one thing to do. Being sorted means a problem is open and the\nmoney stays held. A deal that simply finished shows a tick and what happened,\nand Done in lists. A deal cancelled before anyone paid says nothing was paid.\n\nEvery deal page has the same shape. The word sits above the amount. When\nsomething needs you, one card says what and has one button. Updates shows each\nstep with a title, one plain sentence and its time. Details shows the proof of\ndelivery, the agreement, the receipts and the record. The money reads in three\nlines that add up: what is paid in, the fee, and what the seller gets. They\nshow before anyone agrees, on the last step of starting a deal, on the deal\nlink and on the deal page, at the escrow's own rate, and they do not change\nbetween agreeing and paying. If the rate cannot be read, the page shows the\ndeal price and says the fee is shown before you pay; it never guesses one.\nEvery figure shows in the currency you chose and only that one. USDC shows as\nthe figure only when USDC is the currency you chose. The button that pays in\nshows what leaves your balance, the same figure as the first line. A step\nsays what is true for where it stands: before both sides agree, the first\nstep says who it waits for, and a finished step says what happened. Get help\nand Report a problem are quiet links at the foot of the page.\n\nProof of delivery follows how the deal reaches the buyer: a link for work done\nonline, the tracking number for goods sent, the buyer's handover code in\nperson. When an older agreement names another proof, Details says so.\n\nOn Home, Your deals sits right under Updates and slides through every open\ndeal: what needs you first, then what is paused or being sorted, then the\nrest. One small dot by the title says how many need you, and each deal's\nmove is a link. The assistant and Telegram use the same words.\n\nMoney moves read the same words. A send, a top-up, adding money, a withdrawal\nor a move between networks reads On its way while it moves, also when it is\ntaking long. It reads Paused when the safety checks stop it, with their own\nreason, or when it failed before anything left, with Nothing moved and Try\nagain. A withdrawal to another network shows what you send, the fee and what\narrives. Your history and receipts use the same words.\n\nRequests read the same words. A request with offers you can choose from\nreads Needs you, also while your agent still bargains. A request waiting on\nthe other side reads Waiting for and their name, or the buyer when the\nrequest does not name them. A request still looking shows how many offers it\nhas, and a cancelled one says nothing was paid. Its page shows the steps from\nposting to paying in, with Get help and Report a problem at the foot. Home\nshows the requests, posted work and contests that need you among your deals.\nAn offer for sale has no word; the orders on it are deals.\n\nPosted hourly and monthly work reads the same words. With offers to choose\nfrom it reads Needs you; your offer on someone's work reads Waiting for the\nhirer. The button that pays the seller names them, as Pay Ada 120 USDC, and\nso do your emails and notifications. A\nTelegram message about a deal or a request starts with the same word, in\nyour language, and names the other person. Adding money, the bridge and pay\nlinks show what is sent and what arrives, with a fee only when one was\nquoted."
     },
     {
       "id": "faq-money-safe",
@@ -1324,6 +1332,10 @@
         {
           "url": "https://github.com/Iziedking/Karwan/blob/main/docs/architecture/135-one-way-to-a-deal.md",
           "date": "2026-12-02"
+        },
+        {
+          "url": "https://github.com/Iziedking/Karwan/blob/main/docs/architecture/138-what-stopped-the-first-testers.md",
+          "date": "2026-12-06"
         }
       ],
       "check": {
@@ -1331,7 +1343,7 @@
         "note": "Built, not deployed yet. Making a deal as either side, a link for anyone or a named person, who can read it and when it turns private read against their tests, which passed on 2 December 2026.",
         "lastVerified": "2026-12-02"
       },
-      "updated": "2026-12-02",
+      "updated": "2026-12-06",
       "path": "public/product/a-link-for-every-deal.md"
     },
     {
@@ -1848,10 +1860,14 @@
         {
           "url": "https://github.com/Iziedking/Karwan/blob/main/docs/architecture/136-a-deal-says-only-what-is-true.md",
           "date": "2026-12-05"
+        },
+        {
+          "url": "https://github.com/Iziedking/Karwan/blob/main/docs/architecture/138-what-stopped-the-first-testers.md",
+          "date": "2026-12-06"
         }
       ],
       "check": null,
-      "updated": "2026-12-05",
+      "updated": "2026-12-06",
       "path": "public/product/every-move-reads-the-same-way.md"
     },
     {

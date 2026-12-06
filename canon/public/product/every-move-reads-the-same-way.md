@@ -4,7 +4,7 @@ title: Every deal reads the same way
 status: shipping
 visibility: public
 audience: all
-updated: 2026-12-05
+updated: 2026-12-06
 capability: true
 tags:
   - escrow
@@ -14,6 +14,8 @@ sources:
     date: 2026-12-01
   - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/136-a-deal-says-only-what-is-true.md
     date: 2026-12-05
+  - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/138-what-stopped-the-first-testers.md
+    date: 2026-12-06
 ---
 
 Every deal says where it stands in one of seven words: Needs you, Waiting for
@@ -34,8 +36,11 @@ link and on the deal page, at the escrow's own rate, and they do not change
 between agreeing and paying. If the rate cannot be read, the page shows the
 deal price and says the fee is shown before you pay; it never guesses one.
 Every figure shows in the currency you chose and only that one. USDC shows as
-the figure only when USDC is the currency you chose. Get help and Report a
-problem are quiet links at the foot of the page.
+the figure only when USDC is the currency you chose. The button that pays in
+shows what leaves your balance, the same figure as the first line. A step
+says what is true for where it stands: before both sides agree, the first
+step says who it waits for, and a finished step says what happened. Get help
+and Report a problem are quiet links at the foot of the page.
 
 Proof of delivery follows how the deal reaches the buyer: a link for work done
 online, the tracking number for goods sent, the buyer's handover code in
