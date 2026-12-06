@@ -4,7 +4,7 @@ title: Assistant mode and Help
 status: roadmap
 visibility: public
 audience: all
-updated: 2026-11-25
+updated: 2026-12-06
 capability: true
 tags:
   - agents
@@ -138,7 +138,7 @@ leaving your account, and remove a saved payout address. With your own
 wallet, you can also add to your savings pocket from the assistant; your
 wallet asks you to sign. The same goes for the deposit a financier's offer
 may need before you get paid now. Resuming money out and adding a payout address stay
-on the page, because they need your World ID.
+on the page, because they need your PIN or passkey.
 
 Your account works the same way. You can change your settings, your name,
 bio and skills, your X handle, how Karwan reaches you, whether your assistant

@@ -4,7 +4,7 @@ title: Confirming it is you, with a passkey or a Karwan PIN
 status: roadmap
 visibility: public
 audience: all
-updated: 2026-12-01
+updated: 2026-12-06
 capability: true
 tags:
   - money
@@ -49,11 +49,11 @@ Each confirmation fits one action and one amount, and works once.
 
 An account whose wallet Karwan holds, whether it was opened with an email
 or in a chat, is held to the same money-out rules: money leaves only to an
-address the person saved with their World ID, a new address opens 24 hours
+address the person added with their PIN or passkey, a new address opens 24 hours
 later, and at most 500 USDC leaves or goes into deals in 24 hours, unless
 the network sets another limit. An account that signs with its own wallet
-pays out only to that wallet. On testnet these rules are on wherever World ID
-is set up, so testers meet them before mainnet does.
+pays out only to that wallet. On testnet these rules are on by default, so
+testers meet them before mainnet does. Cash-out never asks for World ID.
 
 Sign-in and security, on Profile, shows how the account signs in, with the
 passkey, and lists every browser and phone the account is signed in on, with

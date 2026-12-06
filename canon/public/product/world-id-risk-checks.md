@@ -1,10 +1,10 @@
 ---
 id: world-id-risk-checks
-title: World ID only when the risk calls for it
-status: live
+title: World ID on a first deal, and once above 500 USDC
+status: shipping
 visibility: public
 audience: all
-updated: 2026-11-23
+updated: 2026-12-06
 capability: true
 tags:
   - verification
@@ -14,26 +14,26 @@ tags:
 sources:
   - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/13-portable-reputation.md
     date: 2026-10-16
-check:
-  kind: grep
-  ref: backend/src/trust/riskEngine.ts#partyReasons
-  note: The four reasons that ask for World ID, and the pass that stops a busy new account being asked twice in a day.
+  - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/143-world-id-only-where-it-matters.md
+    date: 2026-12-06
 ---
 
-On an agent deal on Arc Testnet, Karwan's trust rules ask a person to confirm
-with World ID only for one of four reasons: their first deal, a deal of 1,000
-USDC or more, many deals from a new account in one day, or a link they sent
-earlier that was judged malicious.
+On a deal on Arc Testnet, Karwan asks a person to verify with World ID at two
+moments only: their first deal, and once more their first deal above 500 USDC.
+It asks the buyer and the seller alike. Never on any other deal. When the
+first deal is itself above 500 USDC, one check covers both. A person who
+already passed World ID on Karwan is not asked again for a first deal.
 
-The buyer confirms when choosing an offer. The seller confirms before escrow
-funds, and escrow funds as soon as they pass. A seller who reviews the order
-before accepting does the check from Accept on the same card: passing it is
-their yes (view 103, 23 Nov 2026). A person who already passed World ID
-anywhere on Karwan is not asked again for a first deal.
+Nothing else asks for it: not the price, a score, a busy new account, a link
+someone sent, or cash-out, which is confirmed with the PIN or passkey. Each
+side sees only their own reason.
 
-A price far from the market, a low score or a link judged only suspicious never
-asks for World ID. Replayed over 197 testnet deals, these rules asked on 55
-deals, down from 97 under the earlier rules.
+The check is one step on the deal page, Verify with World ID, with a small
+note that says when it is asked and that Karwan never sees your name or face.
+The seller verifies before they agree, the buyer before they pay in. A seller
+who reviews the order does the check from Accept on the same card: passing it
+is their yes (view 103).
 
-On testnet the check can be skipped so testing is never blocked. World ID is
-not configured on mainnet, where escrow is not enabled yet.
+On testnet a small Skip while testing sits beside the step, so testing is never
+blocked. World ID is not configured on mainnet, where escrow is not enabled
+yet, and mainnet has no skip.
