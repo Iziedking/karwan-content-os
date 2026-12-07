@@ -4,7 +4,7 @@ title: A link for every deal
 status: shipping
 visibility: public
 audience: all
-updated: 2026-12-06
+updated: 2026-12-07
 capability: true
 tags:
   - escrow
@@ -35,9 +35,9 @@ and Karwan holds the money until they accept the work.
 Leave the deal open and the first person who opens the link and says yes takes
 it. Name the person, by their Karwan tag or wallet, and only the two of you can
 read it: anyone else who opens the link sees only that it was sent to someone.
-Reading a deal sent to anyone needs no account; saying yes does.
+Reading a deal sent to anyone needs no account; accepting it does.
 
-Saying yes is the agreement. On a deal a buyer sent you, Say yes opens one
+Accepting is the agreement. On a deal a buyer sent you, Accept opens one
 sheet, and Agree takes the deal and records that you agree, so the deal page
 has nothing more to press and waits for the buyer to pay in. Until someone
 takes a link sent to anyone, the deal shows no name and no wallet in its

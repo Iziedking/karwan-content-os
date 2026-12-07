@@ -1,5 +1,5 @@
 {
-  "canonVersion": "0.4.10",
+  "canonVersion": "0.4.11",
   "canonUpdated": "2026-12-07",
   "docs": [
     {
@@ -25,7 +25,7 @@
       "id": "a-link-for-every-deal",
       "title": "A link for every deal",
       "status": "shipping",
-      "updated": "2026-12-06",
+      "updated": "2026-12-07",
       "tags": [
         "escrow",
         "agents",
@@ -42,7 +42,7 @@
           "date": "2026-12-06"
         }
       ],
-      "body": "Every deal has its own link from the moment you make it, whichever side you\nare on. Most deals are agreed by talking, in WhatsApp, on a call or in person,\nso you make the deal on one short sheet (what it is, how much, by when and how\nit is paid) and get the link to send back: copy it, share it with a ready\nmessage, or show a QR code when you are together. In any chat, Aman makes the\nsame deal from the conversation you paste, and gives you the link.\n\nYou can be the one who pays or the one who is paid. A tailor, a carpenter or\na designer sends a \"Pay me\" link: the customer opens it, says yes and pays in,\nand Karwan holds the money until they accept the work.\n\nLeave the deal open and the first person who opens the link and says yes takes\nit. Name the person, by their Karwan tag or wallet, and only the two of you can\nread it: anyone else who opens the link sees only that it was sent to someone.\nReading a deal sent to anyone needs no account; saying yes does.\n\nSaying yes is the agreement. On a deal a buyer sent you, Say yes opens one\nsheet, and Agree takes the deal and records that you agree, so the deal page\nhas nothing more to press and waits for the buyer to pay in. Until someone\ntakes a link sent to anyone, the deal shows no name and no wallet in its\nplace: it reads Open to whoever takes the link.\n\nOnce someone has taken the deal or the two of you have agreed, it is private.\nThe link then says only that, and the two people in it are taken to the deal.\nA cancelled deal, or one nobody agreed to in time, shows as closed. Built for\ntestnet and not live yet."
+      "body": "Every deal has its own link from the moment you make it, whichever side you\nare on. Most deals are agreed by talking, in WhatsApp, on a call or in person,\nso you make the deal on one short sheet (what it is, how much, by when and how\nit is paid) and get the link to send back: copy it, share it with a ready\nmessage, or show a QR code when you are together. In any chat, Aman makes the\nsame deal from the conversation you paste, and gives you the link.\n\nYou can be the one who pays or the one who is paid. A tailor, a carpenter or\na designer sends a \"Pay me\" link: the customer opens it, says yes and pays in,\nand Karwan holds the money until they accept the work.\n\nLeave the deal open and the first person who opens the link and says yes takes\nit. Name the person, by their Karwan tag or wallet, and only the two of you can\nread it: anyone else who opens the link sees only that it was sent to someone.\nReading a deal sent to anyone needs no account; accepting it does.\n\nAccepting is the agreement. On a deal a buyer sent you, Accept opens one\nsheet, and Agree takes the deal and records that you agree, so the deal page\nhas nothing more to press and waits for the buyer to pay in. Until someone\ntakes a link sent to anyone, the deal shows no name and no wallet in its\nplace: it reads Open to whoever takes the link.\n\nOnce someone has taken the deal or the two of you have agreed, it is private.\nThe link then says only that, and the two people in it are taken to the deal.\nA cancelled deal, or one nobody agreed to in time, shows as closed. Built for\ntestnet and not live yet."
     },
     {
       "id": "agent-record-checks",
@@ -1363,7 +1363,7 @@
         "note": "Built, not deployed yet. Making a deal as either side, a link for anyone or a named person, who can read it and when it turns private read against their tests, which passed on 2 December 2026.",
         "lastVerified": "2026-12-02"
       },
-      "updated": "2026-12-06",
+      "updated": "2026-12-07",
       "path": "public/product/a-link-for-every-deal.md"
     },
     {
