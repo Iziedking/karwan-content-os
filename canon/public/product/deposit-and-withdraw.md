@@ -4,7 +4,7 @@ title: Deposit and withdraw
 status: live
 visibility: public
 audience: all
-updated: 2026-12-02
+updated: 2026-12-07
 capability: true
 tags:
   - money
@@ -46,6 +46,11 @@ address takes, send it to that address, and Karwan says when it lands. The QR
 code and the full address sit above the steps, and tapping the address copies it.
 Sending and withdrawing both end on one check sheet. Its lines scroll and its
 button stays on screen, so the last tap is always in reach.
+Every amount reads in the currency you picked under Show amounts in, all
+through: a withdrawal, a send, its fee, its total and your balance. USDC is
+named only where you have to pick it somewhere else, on the exchange or wallet
+you add money from, and in one line under the address when you withdraw: the
+wallet must take USDC on that network, or the money is lost.
 Karwan keeps one balance. There is no separate Transfer balance to add to or
 spend from. If a wallet account still has USDC there from before, Money shows
 it as To bring back, not counted in the balance, and Move to balance brings it
