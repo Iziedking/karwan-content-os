@@ -4,7 +4,7 @@ title: Your agent negotiates while you sleep
 status: roadmap
 visibility: public
 audience: all
-updated: 2026-11-29
+updated: 2026-12-07
 capability: true
 tags:
   - market
@@ -19,6 +19,8 @@ sources:
     date: 2026-11-01
   - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/73-agents-that-bargain.md
     date: 2026-11-09
+  - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/147-one-list-for-offers.md
+    date: 2026-12-07
 ---
 
 Post what you need in the assistant, on the website or Telegram, and you can
@@ -85,20 +87,21 @@ from the (i) beside How you pay.
 
 You post an offer in three short pages: what you sell, then the price and when it is ready, then photos and posting. Under the form, Your offers keeps everything you are selling in one list: each offer your agent made from one of your posted offers sits under it, with Withdraw and Open.
 
-On your request page each offer is one line: the seller's photo, name and
-rating, the price, and its place in your agent's order, with the agent's pick
-marked. Tap an offer to see its facts and why your agent placed it there, and
-to accept it.
+Your request page has a plain title, four numbered steps and one list of
+offers. Opened, the list shows your agent's recommendation first, then the
+offers close to your budget and the offers over it. Each offer is one line:
+the seller's initials, name and rating, and the price. Tap one to see their
+record and Accept offer. The seller then has 24 hours to accept the deal, and
+you can choose someone else at any time before it starts. Sellers who were not
+chosen are told the deal is no longer available (view 147, 7 Dec 2026).
 
 When your agent cannot agree a price with anyone, the request says so and
 stays yours until its date. You can still accept an offer, cancel the request
 (nothing was paid), or change it, and a change makes your agent look at the
 offers again and ask the sellers again.
 
-Your request page says how many sellers fit, how many offered and how many are
-checking the price, never who. When a minute passes and nobody on Karwan sells
-it yet, it says so plainly, and you can share the request with a seller you
-know while your agent keeps looking. Sellers who fit hear of your request when it is
+Your request page says how many offers there are once, in the list's own
+row, never who is still checking. Sellers who fit hear of your request when it is
 posted, not on a timer, and a seller who sets up a new way is matched against
 the open requests straight away. Example stock on the market never counts as a
 seller.
@@ -155,17 +158,13 @@ posted that price, so their agent still accepts the order at once.
 Your shortlist is then ordered by one score that weighs how well each offer
 fits, its price against your budget, ratings and reputation. A strong fit at a
 fair price comes before a perfect fit that costs far more, and within your
-budget a cheaper offer ranks higher. Each offer says where its price opened and
+budget a cheaper offer ranks higher. Your agent can say where each price opened and
 why it sits where it does. With Agree for me off, your agent asks before it
-agrees: you see Your call with the seller's price and your agent's own, and you
-agree at that price or let your agent keep bargaining, in the app, the
-assistant or on Telegram. On the last round there is nothing left to bargain:
-you agree at that price or leave it, and leaving it ends the talk at the
-seller's last price, which you can still choose. Your call is said once, above
-the offers it stopped on, with what your agent offered; each of them keeps its
-price and one Agree. The list shows at most three offers, and See all opens
-every offer in a sheet of its own (29 Nov 2026). Agreeing moves no money; you
-still accept and lock the money.
+agrees: tap an offer it stopped on to see the seller's price and your agent's
+own, and accept it at the seller's price, in the app, the assistant or on
+Telegram. On the last round you can leave them all, which ends those talks at
+the sellers' last prices, and you can still choose any of them. Accepting an
+offer moves no money; you still pay in and the money is held.
 
 Every price between the two agents is a typed offer with a version, and an
 acceptance names the exact offer it accepts. If your agent sends a new counter

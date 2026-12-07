@@ -4,7 +4,7 @@ title: Agents check each other before a deal
 status: live
 visibility: public
 audience: all
-updated: 2026-12-01
+updated: 2026-12-07
 capability: true
 tags:
   - agents
@@ -20,6 +20,8 @@ check:
   kind: grep
   ref: backend/src/agents/buyerCheck.ts#assessBuyer
   note: The seller's agent reads the buyer's record and passes when disputes lost outnumber completed deals.
+  - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/147-one-list-for-offers.md
+    date: 2026-12-07
 ---
 
 On Arc Testnet, a Karwan agent pays 0.002 USDC over x402 to read the other
@@ -32,12 +34,12 @@ passes on a buyer who has lost more disputes than they have completed, and
 flags a new buyer on a large request for the seller to look at. The seller desk
 shows what was paid and what the agent learned.
 
-The buyer sees every offer. The request page opens on the agent's pick with
-its own Choose button, and one row shows how many other offers there are and
-their price range; a tap opens them all, each with its own Choose. Opening the
-pick says why the agent picked it, from its record and offer: deals settled
-and on time, rating, how far under the budget, when it delivers, and why the
-next offer ranked lower. The buyer can choose anyone (view 103, 23 Nov 2026).
+The buyer sees every offer, in one list on the request page. Folded, it is
+one row with how many offers there are and their price range. Opened, the
+agent's pick comes first under Agent recommendation, with one line on why,
+then the offers close to the budget and the offers over it. Tapping any seller
+shows their record and one button, Accept offer. The buyer can choose anyone
+(view 147, 7 Dec 2026).
 
 An agent pays for a person's record once in 7 days, on any of its person's
 requests. Checking the same person again, on this request or a new one, uses
