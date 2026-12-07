@@ -41,6 +41,11 @@ the Withdraw screen and cannot be picked yet.
 Adding money lists a bank transfer and a card first, then crypto. Bank and
 card are coming soon and cannot be picked yet; the crypto steps name USDC and
 the network, because that is what you pick on the exchange or wallet you send from.
+Adding from an exchange is three numbered steps: pick USDC on a network the
+address takes, send it to that address, and Karwan says when it lands. The QR
+code and the full address sit above the steps, and tapping the address copies it.
+Sending and withdrawing both end on one check sheet. Its lines scroll and its
+button stays on screen, so the last tap is always in reach.
 Karwan keeps one balance. There is no separate Transfer balance to add to or
 spend from. If a wallet account still has USDC there from before, Money shows
 it as To bring back, not counted in the balance, and Move to balance brings it
