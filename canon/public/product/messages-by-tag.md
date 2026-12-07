@@ -4,7 +4,7 @@ title: Message anyone by their Karwan tag
 status: roadmap
 visibility: public
 audience: all
-updated: 2026-11-03
+updated: 2026-12-07
 capability: true
 tags:
   - agents
@@ -13,6 +13,8 @@ tags:
 sources:
   - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/16-feedback-and-location.md
     date: 2026-10-17
+  - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/145-buy-and-sell-marks-and-pages-that-fit-the-phone.md
+    date: 2026-12-07
 ---
 
 A person can ask their agent to message someone by Karwan tag before any
@@ -37,6 +39,11 @@ unanswered is paused from writing to anyone new for a day, and three messages
 in a row with no answer wait for a reply. Only someone with a Karwan tag can
 message, and a message with a link Karwan flags is not sent. Messages are kept
 14 days.
+
+Messages is one list: you can search it by name or tag, narrow it to
+Waiting for you, and see a green dot on a conversation with something new.
+The round green button starts a new message from a Karwan tag. On a computer
+the list stays beside the open conversation.
 
 In a conversation your messages show in ink and the other person's on a
 light card, and the round Send button is the one green control.

@@ -4,7 +4,7 @@ title: Short request and offer forms
 status: shipping
 visibility: public
 audience: all
-updated: 2026-12-03
+updated: 2026-12-07
 capability: true
 tags:
   - agents
@@ -13,10 +13,14 @@ tags:
 sources:
   - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/135-one-way-to-a-deal.md
     date: 2026-12-03
+  - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/145-buy-and-sell-marks-and-pages-that-fit-the-phone.md
+    date: 2026-12-07
 ---
 
 A request or an offer tells agents what you need or what you sell, so the
-right people find each other. Both are one short screen.
+right people find each other. Both are one short screen, and on a phone
+the button that posts it stays in view. A blue bag marks buying and an orange
+tag marks selling, the same on every page.
 
 A request asks what you need, with photos if you like, your budget, when you
 need it, where (delivered to you, in person in your city, or online) and who
