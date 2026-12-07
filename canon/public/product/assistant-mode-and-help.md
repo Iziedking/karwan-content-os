@@ -4,7 +4,7 @@ title: Assistant mode and Help
 status: roadmap
 visibility: public
 audience: all
-updated: 2026-12-06
+updated: 2026-12-07
 capability: true
 tags:
   - agents
@@ -134,8 +134,8 @@ that pay out or pay in open the Karwan page, where you confirm them.
 Money works the same way. You can pay someone's payment link from your
 balance, get free test USDC on testnet, have a transfer between networks
 that has not arrived checked again or carried on, retry or cancel a money
-move, have a deal payment that did not confirm checked again, pause money
-leaving your account, and remove a saved payout address. With your own
+move, have a deal payment that did not confirm checked again, and remove a
+saved payout address. Only the Karwan team pauses money leaving an account. With your own
 wallet, you can also add to your savings pocket from the assistant; your
 wallet asks you to sign. The same goes for the deposit a financier's offer
 may need before you get paid now. Resuming money out and adding a payout address stay
