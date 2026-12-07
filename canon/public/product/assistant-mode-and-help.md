@@ -34,9 +34,10 @@ sources:
 ---
 
 Karwan's assistant is called Aman, on the website and in Telegram. Aman
-means safety and protection. On the website Aman has a face: a round face of
-small green dots, small in the top bar, and larger beside the page when it has
-something to say. Tap it, press Ctrl+K (Cmd+K on a Mac), or tap Ask Aman in
+means safety and protection. On the website Aman is a green pouch with an ink
+clasp, a small picture on a light round disc, small in the top bar, and larger
+beside the page when it has something to say. It also greets you when you sign
+up and sign in. Tap it, press Ctrl+K (Cmd+K on a Mac), or tap Ask Aman in
 Profile, and the assistant page opens; Back takes you to the page you came from. Type in the Ask Aman box on Home, or tap one of its
 suggestions, and the assistant page opens with your message already sent. On a
 new conversation Aman offers three questions for the page you came from, such
@@ -214,9 +215,8 @@ an answer against your account before you see it, then the answer appears word
 by word in under a second, with its cards after the words. In Telegram, Aman
 shows typing while it works and, on a longer turn, sends one short tip first.
 
-Aman is alive. Every face of Aman blinks, looks toward the pointer on a
-computer and breathes slowly, and holds still with reduced motion or on a slow
-phone. It reacts once to what happens on your account: glad when you are paid
+Aman is alive. It breathes slowly wherever it shows, and holds still with
+reduced motion or on a slow phone. It reacts once to what happens on your account: glad when you are paid
 or your record moves up, sad when a deal falls through or a deadline passes,
 and hurt when a ruling pays a buyer from the savings pocket that backed your
 deal. It is glad when a new offer comes in on your request or someone enters
