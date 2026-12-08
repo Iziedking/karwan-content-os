@@ -4,7 +4,7 @@ title: Assistant mode and Help
 status: roadmap
 visibility: public
 audience: all
-updated: 2026-12-07
+updated: 2026-12-08
 capability: true
 tags:
   - agents
@@ -176,7 +176,10 @@ it cannot answer, it asks what you expected and what happened, then opens a
 case with the Karwan team, with a reference such as KS-1042. Your assistant
 does the same on Telegram. Your cases are listed there with where each one
 stands. A reply from the team comes back where you last wrote, Telegram or
-email, and is always on the case page. People reply from 8am to 10pm Lagos
+email, and is always on the case page. On Telegram an open case does not
+stop Aman: it answers everything as usual and adds a line to your case only
+when you ask. To write to the team directly, reply on Telegram to the team's
+message; your reply goes to that case. People reply from 8am to 10pm Lagos
 time, the first reply within 2 hours. The help bot cannot move money or change
 anything; a fix that moves money is done by the team with a second teammate.
 The team answers from its own desk, on testnet and on mainnet, and signs in to
