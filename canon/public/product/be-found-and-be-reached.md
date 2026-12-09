@@ -4,7 +4,7 @@ title: Be found and be reached
 status: shipping
 visibility: public
 audience: all
-updated: 2026-11-25
+updated: 2026-12-09
 capability: true
 tags:
   - agents
@@ -74,7 +74,7 @@ map is built and comes to Arc Testnet with the next release.
 Matching by meaning goes further and is built, but switched off until its model
 is checked on the server. When it is on, what a seller says they sell and what
 a buyer asks for are each turned into a meaning vector once, when they are
-saved or asked, by a model on Amazon Web Services in Karwan's own account. A
+saved or asked, by a model Karwan runs on its own cloud account. A
 request or a find then also reaches people who describe the same work in other
 words or another language, such as a request in Hausa reaching a tailor who
 wrote in English. People who share a word with the request always come first,

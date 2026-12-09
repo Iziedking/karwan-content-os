@@ -4,7 +4,7 @@ title: What Karwan keeps about you
 status: roadmap
 visibility: public
 audience: all
-updated: 2026-11-20
+updated: 2026-12-09
 capability: false
 tags:
   - privacy
@@ -31,8 +31,8 @@ visits in a row Karwan asks once whether you have moved; only your answer
 changes the place (view 108, 25 Nov 2026). If you tell your agent your city or area in words, Karwan may look that
 place up on OpenStreetMap's public map service (Nominatim) to work out
 distance; only the typed place and your country leave Karwan's server, never
-your name, your account or your phone's position. The notice lists the
-OpenStreetMap Foundation among the providers that help run Karwan. Karwan
+your name, your account or your phone's position. The notice lists that
+public map service among the providers that help run Karwan. Karwan
 keeps your deals and your
 record, your conversations with the assistant and your agent, and a sign-in
 cookie and a language cookie. A third cookie keeps the country you are
@@ -41,9 +41,8 @@ holds the country only and is not tied to your account. It uses no advertising t
 keeps wallet keys or card and bank details.
 
 When matching by meaning is switched on, what you say you sell and what you
-ask for are also turned into a meaning vector, a list of numbers, by a model on
-Amazon Web Services in Karwan's own account, so that people find you by what
-you mean. Karwan keeps the vector and a fingerprint of the text, not the text
+ask for are also turned into a meaning vector, a list of numbers, by a model in
+Karwan's own cloud account, so that people find you by what you mean. Karwan keeps the vector and a fingerprint of the text, not the text
 again, and deletes them with your account.
 
 Deals settle on Arc, a public blockchain. What is written there cannot be
@@ -54,5 +53,11 @@ and Karwan keeps the result. You can ask for a copy of what Karwan holds,
 ask for a correction, or delete your account. A deletion runs 7 days after
 you confirm, and it waits while you have an open deal, a live offer or
 request, or money in your balance.
+
+The notice names the providers that handle data for Karwan by what they do: a
+wallet provider, a cloud host, AI model providers, an email service, a website
+host and a public map service, with Telegram, X and World only when you use
+them. Some are outside Nigeria, so your data may be handled there. Karwan names
+the company behind each part when you ask.
 
 The notice is published with this build and is not live yet.

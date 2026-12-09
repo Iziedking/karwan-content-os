@@ -4,7 +4,7 @@ title: Assistant mode and Help
 status: roadmap
 visibility: public
 audience: all
-updated: 2026-12-08
+updated: 2026-12-09
 capability: true
 tags:
   - agents
@@ -202,9 +202,8 @@ On the landing page, the example questions open the assistant with the
 question already asked, whether they are tapped, thrown into the chat bar or
 typed. Talk to our team writes to admin@karwan.site.
 
-The assistant runs on more than one model. Claude answers first; when Claude
-is not available, DeepSeek answers, running on Amazon Web Services in Karwan's
-own account. A signed-in chat never goes through an outside proxy. A model
+The assistant runs on more than one model. When one is not available,
+another answers, so the assistant keeps answering. A signed-in chat never goes through an outside proxy. A model
 that cannot answer at all, for want of access or credit, is skipped for ten
 minutes, and the assistant gives each question up to 45 seconds, so a slower
 model still answers with the whole conversation in view.
