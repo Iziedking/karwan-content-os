@@ -4,7 +4,7 @@ title: What Karwan keeps about you
 status: roadmap
 visibility: public
 audience: all
-updated: 2026-12-09
+updated: 2026-12-10
 capability: false
 tags:
   - privacy
@@ -12,6 +12,8 @@ tags:
 sources:
   - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/39-start-to-home.md
     date: 2026-10-29
+  - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/157-found-where-you-really-are.md
+    date: 2026-12-09
 ---
 
 Karwan has a privacy notice at /privacy. It is in English, and that text is
@@ -25,10 +27,10 @@ which finds the nearest town from its own town list (GeoNames, CC BY 4.0); it
 is kept to about a kilometre, used only to find people near you, and never
 shown. Once allowed, Karwan reads it again at most once a day while you use
 Karwan; it never asks the phone on its own. Each visit, the host of the website
-also tells Karwan the city and country the connection comes from: it fills in
-where you are when you have not said, and when it shows another city two
-visits in a row Karwan asks once whether you have moved; only your answer
-changes the place (view 108, 25 Nov 2026). If you tell your agent your city or area in words, Karwan may look that
+also tells Karwan the country the connection comes from, used to fill in your
+country when you have not said. Karwan never uses the connection for your town,
+because mobile data often comes out in another city, and never asks whether
+you have moved (view 157, 10 Dec 2026). If you tell your agent your city or area in words, Karwan may look that
 place up on OpenStreetMap's public map service (Nominatim) to work out
 distance; only the typed place and your country leave Karwan's server, never
 your name, your account or your phone's position. The notice lists that

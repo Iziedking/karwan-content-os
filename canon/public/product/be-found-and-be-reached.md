@@ -4,7 +4,7 @@ title: Be found and be reached
 status: shipping
 visibility: public
 audience: all
-updated: 2026-12-09
+updated: 2026-12-10
 capability: true
 tags:
   - agents
@@ -18,6 +18,8 @@ sources:
     date: 2026-11-20
   - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/108-where-you-are-and-what-you-can-do.md
     date: 2026-11-25
+  - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/157-found-where-you-really-are.md
+    date: 2026-12-09
 ---
 
 Someone new to a city who needs a tailor, a mechanic or a supplier should not
@@ -88,9 +90,11 @@ or your budget first. Work done face to face, such as make-up, hair,
 tailoring, repairs, cleaning or catering, is always searched near you and
 never offered online.
 
-Karwan keeps where you are fresh. When nothing is saved, it fills in the city
-your connection comes from. If you once allowed Use my location, it refreshes
-from the phone at most once a day without asking. When your connection shows
-another city two visits in a row, the assistant asks once whether you have
-moved; only your answer changes the place. You can change it any time in
-Profile, Where you are. Only your country is ever shown to others.
+Where you are is the town you type or the one your phone gives when you tap
+Use my location. Your connection gives only your country, never your town,
+because mobile data often comes out in another city. If you once allowed Use
+my location, it refreshes from the phone at most once a day without asking. A
+town saved before 10 Dec 2026 may have come from the connection, so the
+assistant checks it once, the first time you ask for people near you. You can
+change it any time in Profile, Where you are. Only your country is ever shown
+to others.
