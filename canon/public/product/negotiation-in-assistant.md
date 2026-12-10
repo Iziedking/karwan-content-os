@@ -134,7 +134,8 @@ whose agent is on autopilot (it may agree a price and lock money on its own),
 at a price inside their limits, is accepted for at once (view 103, 23 Nov
 2026). Every other seller is asked in the app, on Telegram and by email, and has
 24 hours, or until your request's own date if that is sooner. They accept,
-decline, or ask for more once. While you wait you can choose someone else at
+decline, or ask for changes once: a new price, a new ready-by date, a note
+for you, or any of them (7 Dec 2026). While you wait you can choose someone else at
 any time. One choice at a time: while a chosen seller is answering, or has said
 yes, no other offer on your list can be chosen or agreed (25 Nov 2026).
 Until you choose, a price your agent agreed is your move: the request reads
@@ -144,8 +145,11 @@ card. If your request asks for a deal guarantee, the seller sees it there
 before accepting: half the price, from their savings pocket, with what their
 pocket holds now. They accept by backing it, and cannot accept while their
 pocket is short (29 Nov 2026). If they
-ask for more, you approve the new price or choose someone
-else. If they decline or do not answer in time, your request is open again with
+ask for changes, you see each one beside what it was and agree to the
+changes or choose someone else; the date you agree becomes the deal's
+delivery date. Each step reaches the person it is for, in the app, on
+Telegram and by email: the seller hears they were chosen or that you chose
+someone else, and you hear their answer and when to pay in. If they decline or do not answer in time, your request is open again with
 its other offers and you are told. When they accept and your agent does not
 hold the price and deal fee yet, their yes stands for a day: you are told to
 fund the deal, and the request page shows the total, what your agent holds and

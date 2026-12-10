@@ -4,7 +4,7 @@ title: Message anyone by their Karwan tag
 status: roadmap
 visibility: public
 audience: all
-updated: 2026-12-07
+updated: 2026-12-09
 capability: true
 tags:
   - agents
@@ -15,6 +15,8 @@ sources:
     date: 2026-10-17
   - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/145-buy-and-sell-marks-and-pages-that-fit-the-phone.md
     date: 2026-12-07
+  - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/156-notifications-and-messages-on-the-phone.md
+    date: 2026-12-09
 ---
 
 A person can ask their agent to message someone by Karwan tag before any
@@ -29,12 +31,14 @@ A public record also has Ask them for an offer, which starts a protected
 deal with that person.
 
 When they agree, either agent starts the protected deal. Money never moves
-from a message. A message with a phone number, an email or a link, sent
-before any deal between the two, carries a warning to keep payment in Karwan
+from a message. A message with a phone number, an email or a link to another
+site, sent before any deal between the two, carries a warning to keep payment in Karwan
 escrow. So does any message, before a deal or in a deal's chat, that asks to
 be paid outside Karwan, such as "send it to my account" or a bank account
 number. It still goes through, both sides see the warning, and the Karwan team
-is told. Someone whose first messages to five people in a day all go
+is told. A Karwan link, to a deal, a payment link or a profile, keeps the
+trade on Karwan and carries no warning, and every link in a message can be
+tapped. Someone whose first messages to five people in a day all go
 unanswered is paused from writing to anyone new for a day, and three messages
 in a row with no answer wait for a reply. Only someone with a Karwan tag can
 message, and a message with a link Karwan flags is not sent. Messages are kept
@@ -47,5 +51,11 @@ the list stays beside the open conversation.
 
 In a conversation your messages show in ink and the other person's on a
 light card, and the round Send button is the one green control.
+
+On a phone or tablet the bell’s count adds the people who wrote something
+new, and its page opens with Messages; on a computer Messages is in the side
+rail. Each conversation shows the person’s name and photo, the same in the
+list and in the chat, and a notification read on one device is read on every
+device. A new message shows a banner at the top of the page with Reply.
 
 This is built for testnet and not live.

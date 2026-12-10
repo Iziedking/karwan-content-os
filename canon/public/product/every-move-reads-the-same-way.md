@@ -4,7 +4,7 @@ title: Every deal reads the same way
 status: shipping
 visibility: public
 audience: all
-updated: 2026-12-06
+updated: 2026-12-07
 capability: true
 tags:
   - escrow
@@ -63,7 +63,7 @@ reads Needs you, also while your agent still bargains. A request waiting on
 the other side reads Waiting for and their name, or the buyer when the
 request does not name them. A request still looking shows how many offers it
 has, and a cancelled one says nothing was paid. Its page shows the steps from
-posting to paying in, with Get help and Report a problem at the foot. Home
+posting to paying in, with Get help at the foot. Home
 shows the requests, posted work and contests that need you among your deals.
 An offer for sale has no word; the orders on it are deals.
 

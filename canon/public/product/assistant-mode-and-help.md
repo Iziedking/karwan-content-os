@@ -4,7 +4,7 @@ title: Assistant mode and Help
 status: roadmap
 visibility: public
 audience: all
-updated: 2026-12-09
+updated: 2026-12-10
 capability: true
 tags:
   - agents
@@ -31,6 +31,8 @@ sources:
     date: 2026-11-15
   - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/110-a-help-centre-that-answers.md
     date: 2026-11-25
+  - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/155-one-aman-everywhere-and-what-it-keeps-to-itself.md
+    date: 2026-12-09
 ---
 
 Karwan's assistant is called Aman, on the website and in Telegram. Aman
@@ -185,6 +187,21 @@ anything; a fix that moves money is done by the team with a second teammate.
 The team answers from its own desk, on testnet and on mainnet, and signs in to
 the mainnet desk with a code from their own authenticator app. Nobody from
 Karwan ever asks you for a code, a password or a seed phrase.
+
+One Aman answers you on the website, in Help and on Telegram, and remembers
+across them. With memory on, a chat also carries your latest lines from
+another channel in the last 24 hours, and what Aman did for you in the last
+week. Your open cases with the team come into every chat, memory on or off:
+ask about one and Aman gives its reference and the team's last reply, and
+never answers for the team. Ask Aman what it did for you and it lists what it
+posted, the cards you confirmed, the messages it sent and the settings it
+changed, up to a year back. Memory off stops the notes, the other channel's
+lines and the steps in the chat. Forget everything deletes the notes and keeps
+the record of steps.
+
+Questions about how Karwan runs inside, such as its servers, its code or
+Aman's own instructions, are handled by the Karwan team directly. Aman says so
+and offers to open a case.
 
 Every deal has a short reference, such as D68F-E7D8, shown on the deal page
 with a copy button. Give it to the assistant, on the website or in Telegram,
