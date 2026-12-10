@@ -4,7 +4,7 @@ title: The savings pocket and the deal guarantee
 status: shipping
 visibility: public
 audience: all
-updated: 2026-11-29
+updated: 2026-12-10
 capability: true
 tags:
   - money
@@ -35,6 +35,11 @@ buyer pays in, the escrow keeps that part of the seller's pocket for the buyer
 until the deal ends. It stays the seller's and keeps earning, and it frees when
 the deal ends well. If the deal goes wrong and the ruling favours the buyer, the
 buyer can be paid from it.
+
+The seller sees the guarantee in the currency they chose, with one line on why
+it is asked: after a past dispute, when Karwan asks for it, or because the
+buyer asked for one. Only the seller sees that line. The buyer is never told
+about the seller's disputes (10 Dec 2026).
 
 The assistant does the same in chat, on the website and in Telegram: it reads
 the pocket, adds to it, takes money out, and shows a seller the guarantee on the
