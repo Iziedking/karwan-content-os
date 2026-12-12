@@ -4,7 +4,7 @@ title: Confirming it is you, with a passkey or a Karwan PIN
 status: roadmap
 visibility: public
 audience: all
-updated: 2026-12-08
+updated: 2026-12-12
 capability: true
 tags:
   - money
@@ -48,8 +48,8 @@ own wallet confirms by signing in that wallet.
 Each confirmation fits one action and one amount, and works once.
 
 An account whose wallet Karwan holds, whether it was opened with an email
-or in a chat, is held to the same money-out rules: at most 500 USDC leaves
-or goes into deals in 24 hours, unless the network sets another limit. The
+or in a chat, is held to the same money-out rules. There is no daily limit
+on money leaving, sending to Karwan accounts or paying into deals. The
 person can turn on a 24-hour wait for new wallets under Security. It is off
 by default. With it on, a new wallet is saved with the PIN or passkey and can
 receive money 24 hours later. Turning the wait off takes the PIN or passkey
