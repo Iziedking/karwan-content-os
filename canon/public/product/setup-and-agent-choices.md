@@ -25,12 +25,18 @@ sources:
     date: 2026-12-06
   - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/158-setup-that-knows-your-trade.md
     date: 2026-12-10
+  - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/165-a-welcome-email-that-says-what-karwan-is.md
+    date: 2026-12-13
 ---
 
 Signing up is one page in three parts: your account (an email and a code, Google, or a
 wallet), your Karwan tag, and a few questions about you. An email and its Google login are
 one account. Nothing else is asked to open an account: no name, address or ID. On mainnet, a licensed
 partner runs an identity check once, and only when a feature needs it.
+
+A new account gets one welcome email with its Karwan link: when it is created
+with an email, or when a wallet account first verifies one. It comes from a
+no-reply address; questions go to support@karwan.site.
 
 Karwan sets up your agents on its own when you create your account, so
 there is nothing to activate. Setup takes about two minutes, one question a
