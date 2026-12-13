@@ -110,6 +110,16 @@ found asks once for the phone. The assistant can list your places and pick
 the one people find you at. Others still see only your area and how far you
 are.
 
+A request done in person, and a search on Someone near me, start from the place
+people find you at, shown with Change. Change picks another of your places, or
+where you are right now, for that one request or search; the place people find
+you at stays the same. People near that place are asked first, and they see
+only its area and how far it is, never the spot or the landmark. With no place
+saved, a request can still be posted and is matched on your country, while
+Near me asks for your area first. The assistant can post a request met at
+another of your places, or search near one, and names only the place and its
+area.
+
 For work done face to face, how far someone is now reads by road when it can:
 "About 15 min away · 4 km", minutes rounded to five and kilometres to one.
 Karwan asks Google Maps from its own server, with both positions kept to about

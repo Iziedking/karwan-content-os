@@ -46,7 +46,9 @@ When you type an area, Karwan keeps the area's name and Google's reference for
 it, never a point from Google. Google Maps names the area under a pin, suggests
 areas as you type, shows the map and works out distance by road. It receives a
 position kept to about 400 m, or the words you typed with your country, from
-Karwan's server, and Google is outside Nigeria (view 157, 13 Dec 2026).
+Karwan's server, and Google is outside Nigeria (view 157, 13 Dec 2026). A
+request done in person keeps a copy of the place it starts from: its area,
+town and a point kept to about 400 m, never the landmark. Only you see it.
 
 When you tap I'm on my way on an in-person deal, your phone's position is
 shared, as it is, with the other side of that deal until you arrive, stop, or
