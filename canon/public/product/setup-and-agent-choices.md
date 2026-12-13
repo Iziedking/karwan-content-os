@@ -4,7 +4,7 @@ title: Setting up Karwan the way you use it
 status: roadmap
 visibility: public
 audience: all
-updated: 2026-12-12
+updated: 2026-12-13
 capability: true
 tags:
   - agents
@@ -47,13 +47,16 @@ country: someone in Nigeria answers in naira, and Karwan keeps it in USDC at
 today's rate.
 
 The examples under each question follow the trades you pick and are priced
-for your country. Where at least three people in your country have saved a
-price for a trade, the example is the middle of their prices, marked as usual
-prices on Karwan in your country. Otherwise it is one usual price for that
-kind of trade, scaled to your country by World Bank price levels, and marked
-as usual prices in your country. The examples under What will you buy on
-Karwan? are what people in your country sell. Example stock on the market,
-and your own price, never count.
+for your country, always as a range, never one price.
+Where at least three people in your country have saved a
+price for a trade, the range is the middle half of their prices, marked as
+usual prices on Karwan in your country. Otherwise it runs from half to one
+and a half times one usual price for that kind of trade, scaled to your
+country by World Bank price levels, and marked as usual prices in your
+country. The examples under What will you buy on Karwan? are ranges for what
+people in your country sell. Example stock on the market, and your own price,
+never count. You set your own usual price and can change it any time under
+Your trades, and your agent researches prices and bargains toward a fair one.
 
 Next it asks where you are and how to reach you, on one screen. Your country
 starts from the one you picked under your tag. Your city is one tap from a
