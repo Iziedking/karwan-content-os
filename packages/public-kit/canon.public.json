@@ -1,12 +1,12 @@
 {
-  "canonVersion": "0.4.27",
+  "canonVersion": "0.4.28",
   "canonUpdated": "2026-12-13",
   "docs": [
     {
       "id": "a-held-account",
       "title": "When money out is held on your account",
       "status": "shipping",
-      "updated": "2026-12-02",
+      "updated": "2026-12-13",
       "tags": [
         "money",
         "safety",
@@ -17,9 +17,13 @@
         {
           "url": "https://github.com/Iziedking/Karwan/blob/main/docs/architecture/130-switches-holds-and-a-safety-desk.md",
           "date": "2026-12-01"
+        },
+        {
+          "url": "https://github.com/Iziedking/Karwan/blob/main/docs/architecture/164-a-pause-only-when-something-is-wrong.md",
+          "date": "2026-12-13"
         }
       ],
-      "body": "Sometimes the Karwan team has to hold money leaving an account, for example\nwhile a person finishes verifying who they are, or while a review runs. Your\nmoney stays in your account. You hear one of two sentences, the same on the\nwebsite and from your agent in Telegram, and nothing more about why:\n\"Finish verifying your account to send money out. Write to support to see what\nis missing.\" or \"Sending money out is paused on your account while we complete\na review. Your money is safe. Write to support if you have questions.\"\n\nWhile a hold is on, money cannot leave for another wallet or go into a new\ndeal. Moving money between your own Karwan wallets still works, and deals\nalready running are not cancelled. Some holds also stop new requests, offers\nand deals for a while; those answer with the same review sentence.\n\nYour agent cannot lift a hold or tell you more than the sentence. Write to\nsupport. Two people on the Karwan team lift a hold, one of them the compliance\nlead or the owner, and every step is written down.\n\nOn the main network, if Karwan's safety checks are starting up, sending to\nanother wallet can wait a few minutes: \"Sending to other wallets is not\navailable right now. Your money is safe. Try again in a few minutes.\""
+      "body": "Karwan pauses money on an account only when something looks wrong: an\nautomatic check flags it, or the team sees something wrong. Until then there\nare no limits on sending, receiving or deals. Your money stays in your\naccount. You see nothing until you try to move money, then one of two\nsentences, the same on the website and from your agent in Telegram, and\nnothing more about why:\n\"Finish verifying your account to send money out. Write to support to see what\nis missing.\" or \"Moving money is paused on your account while we complete a\nreview. Your money is safe. Write to support if you have questions.\"\n\nWhile a pause is on, money cannot leave for another wallet, go to another\nKarwan account or go into a new deal. Moving money between your own Karwan\nwallets still works. Deals already paid in still finish: releases and refunds\ngo through. Money that arrives on another network waits where it landed and\nmoves into your account when the pause is lifted. Some holds also stop new\nrequests, offers and deals for a while; those answer with the same review\nsentence.\n\nYour agent cannot lift a pause or tell you more than the sentence. Write to\nsupport. The team looks within 24 hours of an automatic pause. Two people on\nthe Karwan team lift a hold, one of them the compliance lead or the owner, and\nevery step is written down.\n\nOn the main network, if Karwan's safety checks are starting up, sending to\nanother wallet can wait a few minutes: \"Sending to other wallets is not\navailable right now. Your money is safe. Try again in a few minutes.\""
     },
     {
       "id": "a-link-for-every-deal",
@@ -205,7 +209,7 @@
           "date": "2026-12-09"
         }
       ],
-      "body": "Someone new to a city who needs a tailor, a mechanic or a supplier should not\nhave to walk the streets asking around. On Karwan their agent finds people\nwhose record checks out, near them or online, and every deal is settled through\nKarwan escrow, whether the work happens face to face or online. It runs both\nways: a seller's agent finds the customers who need what they sell.\n\nIt starts with choice. Nobody is found unless they turn on Let agents find me,\nand a seller says how they meet people: at their shop or place, going to\npeople up to a distance they choose, or online. A buyer can turn on Let\nsellers reach me and list what they regularly need, such as fresh tomatoes\nevery week for a restaurant, with a rough budget in their own currency. Each\nneed can be paused. Nothing is paid until the buyer says yes.\n\nWhere someone is stays private. Their agent turns it into a point on a map,\nkept inside Karwan and never shown, even to them. Others see only how far\naway someone is, rounded: nearby, about 3 km, in Abuja. Addresses are shared\nin the chat once two people agree to meet.\n\nAnyone can block a person. Neither then gets alerts or offers from the other,\nand the person blocked is not told. Contact is limited so nobody is flooded.\n\nWhat runs on Arc Testnet today is being found and reached, the settings, needs\nand blocks, and finding people. A buyer tells their agent what they need, their\nbudget and whether it happens in person, online or by delivery, and gets up to\nfive people who chose to be found: best skill fit first, then verified, tier\nand rating, then distance, with one recommended. Each shows how far away they\nare, how they work, and a price inside the budget or \"Asks for a quote\". A\nsearch costs nothing and contacts nobody. The buyer then picks one to three of\nthem and asks: the need is posted privately, seen only by the buyer and the\npeople asked, and each gets one deal alert, reminded at most three times and\nnever at night. They answer with their price or say no thanks, and the buyer\npicks an offer as usual.\n\nA seller's agent finds buyers the same way: open requests that fit what they\nsell, and the regular needs of buyers who let sellers reach them, without\nnaming the buyer. For a need the seller sends one offer with a price and the\ndays it takes; the buyer is told once and reminded once, the next morning. Not\ninterested stops that seller for that need for good, not now for 30 days.\nInterested posts the need privately to that seller with their offer on it, and\nthe buyer accepts it as any offer. Verification is not required on testnet; on\nmainnet both sides must be verified, checked automatically through identity\nand business verification partners.\n\nPeople are found by the work they do, whatever words they use for it. Most\npeople who make clothes in Nigeria call themselves tailors, while a buyer may\nask for a fashion designer. Karwan keeps a word map of names for the same work,\nsuch as tailor, fashion designer, dressmaker and seamstress, and every match\nuses it without an AI model, so that request reaches the tailors. Work that is\nrelated but different stays apart: a tailor is not a fabric seller. The word\nmap is built and comes to Arc Testnet with the next release.\n\nMatching by meaning goes further and is built, but switched off until its model\nis checked on the server. When it is on, what a seller says they sell and what\na buyer asks for are each turned into a meaning vector once, when they are\nsaved or asked, by a model Karwan runs on its own cloud account. A\nrequest or a find then also reaches people who describe the same work in other\nwords or another language, such as a request in Hausa reaching a tailor who\nwrote in English. People who share a word with the request always come first,\nand the agent still checks each one.\n\nSomeone near me is the first way to start a deal (25 Nov 2026). Say what you\nneed, choose near you, in your country or anywhere, and the people found open\nat once. The assistant already knows the place you saved, so asking for \"a\nmake-up artist near me\" searches straight away without asking where you are\nor your budget first. Work done face to face, such as make-up, hair,\ntailoring, repairs, cleaning or catering, is always searched near you and\nnever offered online.\n\nWhere you are is the town you type or the one your phone gives when you tap\nUse my location. Your connection gives only your country, never your town,\nbecause mobile data often comes out in another city. If you once allowed Use\nmy location, it refreshes from the phone at most once a day without asking. A\ntown saved before 10 Dec 2026 may have come from the connection, so the\nassistant checks it once, the first time you ask for people near you. You can\nchange it any time in Profile, Where you are. Only your country is ever shown\nto others.\n\nYou can keep up to five places, such as your shop and your home, in Profile,\nWhere you are. Type your area and pick it, then drag the map so the pin sits on\nyour door, or tap Use my location. A place with a pin or a phone position is\nmarked Exact spot; a typed area is marked Area only until you add a pin. Each\nplace can have a landmark, such as \"opposite the gate, beside the blue kiosk\",\nseen only by someone you agreed to meet in person. One place is the one people\nfind you at, shown on Be found as Found at; while it has no exact spot, Be\nfound asks once for the phone. The assistant can list your places and pick\nthe one people find you at. Others still see only your area and how far you\nare.\n\nFor work done face to face, how far someone is now reads by road when it can:\n\"About 15 min away · 4 km\", minutes rounded to five and kilometres to one.\nKarwan asks Google Maps from its own server, with both positions kept to about\n400 m, and keeps each answer for 7 days. When the road answer is not\navailable, the straight distance is used, as before."
+      "body": "Someone new to a city who needs a tailor, a mechanic or a supplier should not\nhave to walk the streets asking around. On Karwan their agent finds people\nwhose record checks out, near them or online, and every deal is settled through\nKarwan escrow, whether the work happens face to face or online. It runs both\nways: a seller's agent finds the customers who need what they sell.\n\nIt starts with choice. Nobody is found unless they turn on Let agents find me,\nand a seller says how they meet people: at their shop or place, going to\npeople up to a distance they choose, or online. A buyer can turn on Let\nsellers reach me and list what they regularly need, such as fresh tomatoes\nevery week for a restaurant, with a rough budget in their own currency. Each\nneed can be paused. Nothing is paid until the buyer says yes.\n\nWhere someone is stays private. Their agent turns it into a point on a map,\nkept inside Karwan and never shown, even to them. Others see only how far\naway someone is, rounded: nearby, about 3 km, in Abuja. Addresses are shared\nin the chat once two people agree to meet.\n\nAnyone can block a person. Neither then gets alerts or offers from the other,\nand the person blocked is not told. Contact is limited so nobody is flooded.\n\nWhat runs on Arc Testnet today is being found and reached, the settings, needs\nand blocks, and finding people. A buyer tells their agent what they need, their\nbudget and whether it happens in person, online or by delivery, and gets up to\nfive people who chose to be found: best skill fit first, then verified, tier\nand rating, then distance, with one recommended. Each shows how far away they\nare, how they work, and a price inside the budget or \"Asks for a quote\". A\nsearch costs nothing and contacts nobody. The buyer then picks one to three of\nthem and asks: the need is posted privately, seen only by the buyer and the\npeople asked, and each gets one deal alert, reminded at most three times and\nnever at night. They answer with their price or say no thanks, and the buyer\npicks an offer as usual.\n\nA seller's agent finds buyers the same way: open requests that fit what they\nsell, and the regular needs of buyers who let sellers reach them, without\nnaming the buyer. For a need the seller sends one offer with a price and the\ndays it takes; the buyer is told once and reminded once, the next morning. Not\ninterested stops that seller for that need for good, not now for 30 days.\nInterested posts the need privately to that seller with their offer on it, and\nthe buyer accepts it as any offer. Verification is not required on testnet; on\nmainnet both sides must be verified, checked automatically through identity\nand business verification partners.\n\nPeople are found by the work they do, whatever words they use for it. Most\npeople who make clothes in Nigeria call themselves tailors, while a buyer may\nask for a fashion designer. Karwan keeps a word map of names for the same work,\nsuch as tailor, fashion designer, dressmaker and seamstress, and every match\nuses it without an AI model, so that request reaches the tailors. Work that is\nrelated but different stays apart: a tailor is not a fabric seller. The word\nmap is built and comes to Arc Testnet with the next release.\n\nMatching by meaning goes further and is built, but switched off until its model\nis checked on the server. When it is on, what a seller says they sell and what\na buyer asks for are each turned into a meaning vector once, when they are\nsaved or asked, by a model Karwan runs on its own cloud account. A\nrequest or a find then also reaches people who describe the same work in other\nwords or another language, such as a request in Hausa reaching a tailor who\nwrote in English. People who share a word with the request always come first,\nand the agent still checks each one.\n\nSomeone near me is the first way to start a deal (25 Nov 2026). Say what you\nneed, choose near you, in your country or anywhere, and the people found open\nat once. The assistant already knows the place you saved, so asking for \"a\nmake-up artist near me\" searches straight away without asking where you are\nor your budget first. Work done face to face, such as make-up, hair,\ntailoring, repairs, cleaning or catering, is always searched near you and\nnever offered online.\n\nWhere you are is the town you type or the one your phone gives when you tap\nUse my location. Your connection gives only your country, never your town,\nbecause mobile data often comes out in another city. If you once allowed Use\nmy location, it refreshes from the phone at most once a day without asking. A\ntown saved before 10 Dec 2026 may have come from the connection, so the\nassistant checks it once, the first time you ask for people near you. You can\nchange it any time in Profile, Where you are. Only your country is ever shown\nto others.\n\nYou can keep up to five places, such as your shop and your home, in Profile,\nWhere you are. Type your area and pick it, then drag the map so the pin sits on\nyour door, or tap Use my location. A place with a pin or a phone position is\nmarked Exact spot; a typed area is marked Area only until you add a pin. Each\nplace can have a landmark, such as \"opposite the gate, beside the blue kiosk\",\nseen only by someone you agreed to meet in person. One place is the one people\nfind you at, shown on Be found as Found at; while it has no exact spot, Be\nfound asks once for the phone. The assistant can list your places and pick\nthe one people find you at. Others still see only your area and how far you\nare.\n\nFor work done face to face, how far someone is now reads by road when it can:\n\"About 15 min away · 4 km\", minutes rounded to five and kilometres to one.\nKarwan asks Google Maps from its own server, with both positions kept to about\n400 m, and keeps each answer for 7 days. When the road answer is not\navailable, the straight distance is used, as before.\n\nOnce an in-person deal is agreed, both people see Where you meet on the deal\npage: the other person's place, its landmark, about how long it takes by road\nand a button that opens Google Maps for directions. It shows only to the two of\nthem, from the moment the seller accepts until the deal is finished or\ncancelled. In Telegram, sending your location after setup moves the place\npeople find you at to that spot, and the reply names the area."
     },
     {
       "id": "brand-colour",
@@ -665,9 +669,9 @@
     },
     {
       "id": "money-out-paused-for-everyone",
-      "title": "When sending money out is paused for everyone",
+      "title": "When moving money is paused for everyone",
       "status": "shipping",
-      "updated": "2026-12-02",
+      "updated": "2026-12-13",
       "tags": [
         "money",
         "safety",
@@ -678,9 +682,13 @@
         {
           "url": "https://github.com/Iziedking/Karwan/blob/main/docs/architecture/130-switches-holds-and-a-safety-desk.md",
           "date": "2026-12-02"
+        },
+        {
+          "url": "https://github.com/Iziedking/Karwan/blob/main/docs/architecture/164-a-pause-only-when-something-is-wrong.md",
+          "date": "2026-12-13"
         }
       ],
-      "body": "If something looks wrong with money leaving Karwan, the team can pause it for\neveryone at once while two of them check. Nothing about your account changes.\nYou hear one sentence, the same on the website and from your agent in\nTelegram: \"Sending money out of Karwan is paused for everyone for now. Your\nmoney is safe, and sending to Karwan accounts still works.\"\n\nWhile it is paused, sending to an outside wallet and cashing out to a bank\nwait. Adding money, paying into a deal, deals already running and sending to\nother Karwan accounts keep working. A send that was refused is not queued: try\nagain once it is back, and your agent tells you when it is.\n\nYour agent cannot lift the pause or say why or for how long. Two people on the\nKarwan team release it."
+      "body": "If Karwan is under attack or something looks wrong, the team can pause moving\nmoney for everyone at once while two of them check. You see nothing until you\ntry to move money, then one sentence, the same on the website and from your\nagent in Telegram: \"Moving money on Karwan is paused for everyone for now. Your\nmoney is safe, and deals already paid in still finish.\"\n\nWhile it is paused, sending to an outside wallet or another Karwan account,\ncashing out to a bank and paying into a new deal wait. Moving money between\nyour own Karwan wallets still works, and releases and refunds of deals already\npaid in go through. Money that arrives on another network waits where it\nlanded and moves into your account when the pause is released. A send that\nwas refused is not queued: try again once it is back, and your agent tells you\nwhen it is.\n\nYour agent cannot lift the pause or say why or for how long. Two people on the\nKarwan team release it."
     },
     {
       "id": "negotiation-in-assistant",
@@ -1359,15 +1367,19 @@
         "safety",
         "testnet"
       ],
-      "summary": "Sometimes the Karwan team has to hold money leaving an account, for example while a person finishes verifying who they are, or while a review runs. Your money stays in your account. You hear one of two sentences, the same on the website and from your agent in Telegram, and nothing more about why: \"Finish verifying your account to send money out. Write to support to see what is missing.\" or \"Sending money out is paused on your account while we complete a review. Your money is safe. Write to support if you have questions.\"",
+      "summary": "Karwan pauses money on an account only when something looks wrong: an automatic check flags it, or the team sees something wrong. Until then there are no limits on sending, receiving or deals. Your money stays in your account. You see nothing until you try to move money, then one of two sentences, the same on the website and from your agent in Telegram, and nothing more about why: \"Finish verifying your account to send money out. Write to support to see what is missing.\" or \"Moving money is paused on your account while we complete a review. Your money is safe. Write to support if you have questions.\"",
       "sources": [
         {
           "url": "https://github.com/Iziedking/Karwan/blob/main/docs/architecture/130-switches-holds-and-a-safety-desk.md",
           "date": "2026-12-01"
+        },
+        {
+          "url": "https://github.com/Iziedking/Karwan/blob/main/docs/architecture/164-a-pause-only-when-something-is-wrong.md",
+          "date": "2026-12-13"
         }
       ],
       "check": null,
-      "updated": "2026-12-02",
+      "updated": "2026-12-13",
       "path": "public/product/a-held-account.md"
     },
     {
@@ -2207,7 +2219,7 @@
     },
     {
       "id": "money-out-paused-for-everyone",
-      "title": "When sending money out is paused for everyone",
+      "title": "When moving money is paused for everyone",
       "status": "shipping",
       "publishable": false,
       "blockedBy": "not-live",
@@ -2218,15 +2230,19 @@
         "safety",
         "testnet"
       ],
-      "summary": "If something looks wrong with money leaving Karwan, the team can pause it for everyone at once while two of them check. Nothing about your account changes. You hear one sentence, the same on the website and from your agent in Telegram: \"Sending money out of Karwan is paused for everyone for now. Your money is safe, and sending to Karwan accounts still works.\"",
+      "summary": "If Karwan is under attack or something looks wrong, the team can pause moving money for everyone at once while two of them check. You see nothing until you try to move money, then one sentence, the same on the website and from your agent in Telegram: \"Moving money on Karwan is paused for everyone for now. Your money is safe, and deals already paid in still finish.\"",
       "sources": [
         {
           "url": "https://github.com/Iziedking/Karwan/blob/main/docs/architecture/130-switches-holds-and-a-safety-desk.md",
           "date": "2026-12-02"
+        },
+        {
+          "url": "https://github.com/Iziedking/Karwan/blob/main/docs/architecture/164-a-pause-only-when-something-is-wrong.md",
+          "date": "2026-12-13"
         }
       ],
       "check": null,
-      "updated": "2026-12-02",
+      "updated": "2026-12-13",
       "path": "public/product/money-out-paused-for-everyone.md"
     },
     {
