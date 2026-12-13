@@ -4,7 +4,7 @@ title: What Karwan keeps about you
 status: roadmap
 visibility: public
 audience: all
-updated: 2026-12-10
+updated: 2026-12-13
 capability: false
 tags:
   - privacy
@@ -24,8 +24,10 @@ tell your agent about your work sets up your agent and your public profile,
 and only your country is shown to others. If you tap Use my location at setup
 (Share my location in Telegram), your phone's position goes to Karwan only,
 which finds the nearest town from its own town list (GeoNames, CC BY 4.0); it
-is kept to about a kilometre, used only to find people near you, and never
-shown. Once allowed, Karwan reads it again at most once a day while you use
+is kept to about 400 m, used only to find people near you, and never shown.
+Karwan asks the phone only after a tap, when the position matters, and says
+first: "So people near you can find you. Others see only your area and how far
+you are." Saying no is fine: you type your area and search still runs. Once allowed, Karwan reads it again at most once a day while you use
 Karwan; it never asks the phone on its own. Each visit, the host of the website
 also tells Karwan the country the connection comes from, used to fill in your
 country when you have not said. Karwan never uses the connection for your town,
@@ -34,8 +36,19 @@ you have moved (view 157, 10 Dec 2026). If you tell your agent your city or area
 place up on OpenStreetMap's public map service (Nominatim) to work out
 distance; only the typed place and your country leave Karwan's server, never
 your name, your account or your phone's position. The notice lists that
-public map service among the providers that help run Karwan. Karwan
-keeps your deals and your
+public map service among the providers that help run Karwan.
+
+You can keep up to five places, such as your shop and your home, each with a
+name and, if you add one, a landmark such as a gate or a shop beside you. Only
+you see your places; a landmark is shown only to the other side of a deal you
+agreed to meet in person, and removing a place deletes it with its landmark.
+When you type an area, Karwan keeps the area's name and Google's reference for
+it, never a point from Google. Google Maps names the area under a pin, suggests
+areas as you type, shows the map and works out distance by road. It receives a
+position kept to about 400 m, or the words you typed with your country, from
+Karwan's server, and Google is outside Nigeria (view 157, 13 Dec 2026).
+
+Karwan keeps your deals and your
 record, your conversations with the assistant and your agent, and a sign-in
 cookie and a language cookie. A third cookie keeps the country you are
 browsing from for a day, so prices read in local money before you sign in; it
@@ -58,8 +71,8 @@ request, or money in your balance.
 
 The notice names the providers that handle data for Karwan by what they do: a
 wallet provider, a cloud host, AI model providers, an email service, a website
-host and a public map service, with Telegram, X and World only when you use
-them. Some are outside Nigeria, so your data may be handled there. Karwan names
+host, a public map service and a map service, with Telegram, X and World only
+when you use them. Some are outside Nigeria, so your data may be handled there. Karwan names
 the company behind each part when you ask.
 
 The notice is published with this build and is not live yet.
