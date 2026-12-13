@@ -122,3 +122,12 @@ and a button that opens Google Maps for directions. It shows only to the two of
 them, from the moment the seller accepts until the deal is finished or
 cancelled. In Telegram, sending your location after setup moves the place
 people find you at to that spot, and the reply names the area.
+
+When they set off to meet, the person going can tap I'm on my way. The other person
+then sees them on a map, with about how many minutes are left, until they
+arrive, stop sharing, or two hours pass. Only the latest position is kept, and
+it is cleared when the trip ends. The person going can send one view-only link
+to someone they trust; it shows the map and the minutes, never names, phone
+numbers, the deal or the amount, and stops with the trip. Report a problem
+reaches Karwan's team with the deal and, while the trip is on, the last
+position. In Telegram, a live location shared with the bot moves the trip.

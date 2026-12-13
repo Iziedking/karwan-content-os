@@ -48,6 +48,15 @@ areas as you type, shows the map and works out distance by road. It receives a
 position kept to about 400 m, or the words you typed with your country, from
 Karwan's server, and Google is outside Nigeria (view 157, 13 Dec 2026).
 
+When you tap I'm on my way on an in-person deal, your phone's position is
+shared, as it is, with the other side of that deal until you arrive, stop, or
+two hours pass, and with the one person you send the trip link to, if you do.
+Karwan keeps only your latest position while the trip is on and deletes it when
+the trip ends. To show the minutes left, your position and the place you are
+going go to Google Maps at most once a minute. If you report a problem during
+the trip, Karwan's team sees your last position with your report. Deleting your
+account deletes your trips (view 157, 13 Dec 2026).
+
 Karwan keeps your deals and your
 record, your conversations with the assistant and your agent, and a sign-in
 cookie and a language cookie. A third cookie keeps the country you are
