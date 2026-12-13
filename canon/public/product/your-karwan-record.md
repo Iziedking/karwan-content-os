@@ -4,7 +4,7 @@ title: Your Karwan record, set up on the way
 status: roadmap
 visibility: public
 audience: all
-updated: 2026-11-19
+updated: 2026-12-13
 capability: true
 tags:
   - reputation
@@ -14,6 +14,8 @@ tags:
 sources:
   - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/27-deals-on-the-escrow-family.md
     date: 2026-10-27
+  - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/114-limits-that-rise-with-verification.md
+    date: 2026-12-13
 ---
 
 Deals held by Karwan's escrow family count on each side's Karwan record. The
@@ -44,8 +46,9 @@ side's record. When that happens to someone with their own wallet, the
 settled deal's receipt offers to count their next deals, with one signature.
 It shows at most once a month and can be ignored.
 
-The buying agent can pay up to 1,005 USDC at a time and 10,000 USDC in total
-for one year. When it reaches its year or its total, it steps aside so a
+The buying agent can pay up to what your deal limit allows at a time (1,005
+USDC until World ID on Profile lifts it) and 10,000 USDC in total for one
+year. When it reaches its year or its total, it steps aside so a
 payment still goes through, and it is linked again with the next setup.
 
 After each payment on a deal, the seller's earnings move from their selling
