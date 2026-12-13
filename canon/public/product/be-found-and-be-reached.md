@@ -115,3 +115,10 @@ For work done face to face, how far someone is now reads by road when it can:
 Karwan asks Google Maps from its own server, with both positions kept to about
 400 m, and keeps each answer for 7 days. When the road answer is not
 available, the straight distance is used, as before.
+
+Once an in-person deal is agreed, both people see Where you meet on the deal
+page: the other person's place, its landmark, about how long it takes by road
+and a button that opens Google Maps for directions. It shows only to the two of
+them, from the moment the seller accepts until the deal is finished or
+cancelled. In Telegram, sending your location after setup moves the place
+people find you at to that spot, and the reply names the area.
