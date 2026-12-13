@@ -4,7 +4,7 @@ title: A link for every deal
 status: shipping
 visibility: public
 audience: all
-updated: 2026-12-07
+updated: 2026-12-13
 capability: true
 tags:
   - escrow
@@ -15,6 +15,8 @@ sources:
     date: 2026-12-02
   - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/138-what-stopped-the-first-testers.md
     date: 2026-12-06
+  - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/162-a-deal-link-in-a-chat-shows-the-deal.md
+    date: 2026-12-13
 check:
   kind: manual
   note: Built, not deployed yet. Making a deal as either side, a link for anyone or a named person, who can read it and when it turns private read against their tests, which passed on 2 December 2026.
@@ -47,3 +49,9 @@ Once someone has taken the deal or the two of you have agreed, it is private.
 The link then says only that, and the two people in it are taken to the deal.
 A cancelled deal, or one nobody agreed to in time, shows as closed. Built for
 testnet and not live yet.
+
+A deal link in a message shows the deal under the words: what it is, the
+amount, who sent it and where it stands, with Open deal. Each reader sees only
+what opening the link would show them, so a private deal stays private in a
+chat too. Telegram adds the same line under the message, and Aman reads a
+pasted deal link the same way. Built for testnet and not live yet.
