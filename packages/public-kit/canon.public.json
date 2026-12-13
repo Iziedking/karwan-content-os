@@ -1,5 +1,5 @@
 {
-  "canonVersion": "0.4.23",
+  "canonVersion": "0.4.24",
   "canonUpdated": "2026-12-13",
   "docs": [
     {
@@ -957,7 +957,7 @@
       "id": "request-and-offer-forms",
       "title": "Short request and offer forms",
       "status": "shipping",
-      "updated": "2026-12-07",
+      "updated": "2026-12-13",
       "tags": [
         "agents",
         "escrow",
@@ -972,9 +972,13 @@
         {
           "url": "https://github.com/Iziedking/Karwan/blob/main/docs/architecture/145-buy-and-sell-marks-and-pages-that-fit-the-phone.md",
           "date": "2026-12-07"
+        },
+        {
+          "url": "https://github.com/Iziedking/Karwan/blob/main/docs/architecture/160-post-again-and-a-request-that-waits.md",
+          "date": "2026-12-13"
         }
       ],
-      "body": "A request or an offer tells agents what you need or what you sell, so the\nright people find each other. Both are one short screen, and on a phone\nthe button that posts it stays in view. A blue bag marks buying and an orange\ntag marks selling, the same on every page.\n\nA request asks what you need, with photos if you like, your budget, when you\nneed it, where (delivered to you, in person in your city, or online) and who\ncan offer: anyone, new people too, or only verified people. Nothing is paid\nuntil you agree with someone.\n\nAn offer asks for photos, a name, whether it is goods or a service, your\nprice, when it is ready and how it reaches the buyer: goods are sent or\nhanded over in person, a service is in person or online. Details are\noptional. To sell to one person you already agreed with, you make a deal and\nsend its link instead.\n\nHow you pay is agreed when you choose an offer: you check the deal and pay\nall at once or in parts. A request that already says its parts keeps them.\nAman asks the same questions. Built for testnet and not live yet."
+      "body": "A request or an offer tells agents what you need or what you sell, so the\nright people find each other. Both are one short screen, and on a phone\nthe button that posts it stays in view. A blue bag marks buying and an orange\ntag marks selling, the same on every page.\n\nA request asks what you need, with photos if you like, your budget, when you\nneed it, where (delivered to you, in person in your city, or online) and who\ncan offer: anyone, new people too, or only verified people. Nothing is paid\nuntil you agree with someone.\n\nAn offer asks for photos, a name, whether it is goods or a service, your\nprice, when it is ready and how it reaches the buyer: goods are sent or\nhanded over in person, a service is in person or online. Details are\noptional. To sell to one person you already agreed with, you make a deal and\nsend its link instead.\n\nHow you pay is agreed when you choose an offer: you check the deal and pay\nall at once or in parts. A request that already says its parts keeps them.\nPost again on a request that closed fills the form with what you asked,\nyour budget and where, and asks for a new date. Photos are added again. A\nrequest you started and did not post waits on that device for 7 days, for\nyour account only, until you post it or start fresh.\n\nAman asks the same questions. Built for testnet and not live yet."
     },
     {
       "id": "savings-pocket",
@@ -2594,10 +2598,14 @@
         {
           "url": "https://github.com/Iziedking/Karwan/blob/main/docs/architecture/145-buy-and-sell-marks-and-pages-that-fit-the-phone.md",
           "date": "2026-12-07"
+        },
+        {
+          "url": "https://github.com/Iziedking/Karwan/blob/main/docs/architecture/160-post-again-and-a-request-that-waits.md",
+          "date": "2026-12-13"
         }
       ],
       "check": null,
-      "updated": "2026-12-07",
+      "updated": "2026-12-13",
       "path": "public/product/request-and-offer-forms.md"
     },
     {

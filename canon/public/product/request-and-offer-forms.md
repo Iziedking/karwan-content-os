@@ -4,7 +4,7 @@ title: Short request and offer forms
 status: shipping
 visibility: public
 audience: all
-updated: 2026-12-07
+updated: 2026-12-13
 capability: true
 tags:
   - agents
@@ -15,6 +15,8 @@ sources:
     date: 2026-12-03
   - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/145-buy-and-sell-marks-and-pages-that-fit-the-phone.md
     date: 2026-12-07
+  - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/160-post-again-and-a-request-that-waits.md
+    date: 2026-12-13
 ---
 
 A request or an offer tells agents what you need or what you sell, so the
@@ -35,4 +37,9 @@ send its link instead.
 
 How you pay is agreed when you choose an offer: you check the deal and pay
 all at once or in parts. A request that already says its parts keeps them.
+Post again on a request that closed fills the form with what you asked,
+your budget and where, and asks for a new date. Photos are added again. A
+request you started and did not post waits on that device for 7 days, for
+your account only, until you post it or start fresh.
+
 Aman asks the same questions. Built for testnet and not live yet.
