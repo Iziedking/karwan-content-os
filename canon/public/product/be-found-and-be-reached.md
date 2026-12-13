@@ -118,7 +118,8 @@ only its area and how far it is, never the spot or the landmark. With no place
 saved, a request can still be posted and is matched on your country, while
 Near me asks for your area first. The assistant can post a request met at
 another of your places, or search near one, and names only the place and its
-area.
+area. A standing order for work done in person can also work from one of your
+saved places, read again each day.
 
 For work done face to face, how far someone is now reads by road when it can:
 "About 15 min away · 4 km", minutes rounded to five and kilometres to one.

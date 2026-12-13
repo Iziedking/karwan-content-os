@@ -4,7 +4,7 @@ title: What your agent may do, and its morning brief
 status: shipping
 visibility: public
 audience: all
-updated: 2026-11-29
+updated: 2026-12-13
 capability: true
 tags:
   - agents
@@ -96,6 +96,13 @@ told once after three days with nobody new. Pause keeps the order; Stop
 removes it. Orders rest while your agent is off or Find people is switched
 off. You find them on Your agent, and you can start, pause or stop one from
 the assistant or Telegram.
+
+A buying order for work done in person can work from another of your saved
+places, such as a tailor near your home. Each day it searches from that place
+as it is that day, so moving its pin moves the order. If the place is
+removed, the order goes back to the place people find you at, and the
+assistant says so when it lists your orders. Where you are right now is not
+used for an order; add it as a place first.
 
 Once a day, at 8:00 Lagos time unless you change it, your agent sends a short
 brief built from your own data, with no model: new offers on your requests,
