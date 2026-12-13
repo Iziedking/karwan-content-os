@@ -4,7 +4,7 @@ title: Be found and be reached
 status: shipping
 visibility: public
 audience: all
-updated: 2026-12-10
+updated: 2026-12-13
 capability: true
 tags:
   - agents
@@ -98,3 +98,20 @@ town saved before 10 Dec 2026 may have come from the connection, so the
 assistant checks it once, the first time you ask for people near you. You can
 change it any time in Profile, Where you are. Only your country is ever shown
 to others.
+
+You can keep up to five places, such as your shop and your home, in Profile,
+Where you are. Type your area and pick it, then drag the map so the pin sits on
+your door, or tap Use my location. A place with a pin or a phone position is
+marked Exact spot; a typed area is marked Area only until you add a pin. Each
+place can have a landmark, such as "opposite the gate, beside the blue kiosk",
+seen only by someone you agreed to meet in person. One place is the one people
+find you at, shown on Be found as Found at; while it has no exact spot, Be
+found asks once for the phone. The assistant can list your places and pick
+the one people find you at. Others still see only your area and how far you
+are.
+
+For work done face to face, how far someone is now reads by road when it can:
+"About 15 min away · 4 km", minutes rounded to five and kilometres to one.
+Karwan asks Google Maps from its own server, with both positions kept to about
+400 m, and keeps each answer for 7 days. When the road answer is not
+available, the straight distance is used, as before.
