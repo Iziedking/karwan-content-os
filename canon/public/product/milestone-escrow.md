@@ -4,7 +4,7 @@ title: Milestone escrow
 status: live
 visibility: public
 audience: all
-updated: 2026-11-08
+updated: 2026-12-13
 capability: true
 tags:
   - escrow
@@ -30,7 +30,13 @@ terms once more before anything is sent, and the parts can be changed there. A n
 During that time the buyer can release the payment, ask once for more time
 to check, or raise a problem. Karwan reminds them a day before the time runs
 out. If it ends with no release and no problem raised, that payment goes to
-the seller. The final payment works the same way. A deposit is the one
+the seller. The final payment works the same way.
+
+On deals opened from 8 Dec 2026, the end of the review does not pay by
+itself. The seller's agent asks to be paid for them at once, and both sides
+are told the date the money moves: 72 hours later. Until then the buyer can
+pay or report a problem, and is reminded 12 hours before. The seller can also
+ask from the deal page or the assistant, on the site or in Telegram. A deposit is the one
 exception: it goes back to the buyer.
 
 Once either side raises a problem, the payment stays held and each side has
