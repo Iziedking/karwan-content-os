@@ -4,7 +4,7 @@ title: Be found and be reached
 status: shipping
 visibility: public
 audience: all
-updated: 2026-12-13
+updated: 2026-12-15
 capability: true
 tags:
   - agents
@@ -102,7 +102,11 @@ to others.
 You can keep up to five places, such as your shop and your home, in Profile,
 Where you are. Type your area and pick it, then drag the map so the pin sits on
 your door, or tap Use my location. A place with a pin or a phone position is
-marked Exact spot; a typed area is marked Area only until you add a pin. Each
+marked Exact spot; a typed area is marked Area only until you add a pin, and
+its map opens on its town so you can drag the pin to your door. A request done
+in person or a search near you, starting from a place with no pin, asks once
+for one so you see how far people are by road; Not now hides it for 30 days.
+After a search near you with no pin, the assistant asks once too. Each
 place can have a landmark, such as "opposite the gate, beside the blue kiosk",
 seen only by someone you agreed to meet in person. One place is the one people
 find you at, shown on Be found as Found at; while it has no exact spot, Be
