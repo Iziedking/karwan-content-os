@@ -4,7 +4,7 @@ title: Your agent negotiates while you sleep
 status: roadmap
 visibility: public
 audience: all
-updated: 2026-12-07
+updated: 2026-12-14
 capability: true
 tags:
   - market
@@ -151,7 +151,8 @@ delivery date. Each step reaches the person it is for, in the app, on
 Telegram and by email: the seller hears they were chosen or that you chose
 someone else, and you hear their answer and when to pay in. If they decline or do not answer in time, your request is open again with
 its other offers and you are told. When they accept and your agent does not
-hold the price and deal fee yet, their yes stands for a day: you are told to
+hold the price and deal fee yet, their yes stands for a day, or until your
+request closes if that is sooner: you are told to
 fund the deal, and the request page shows the total, what your agent holds and
 what is short, with one button to add the gap and fund. Not funded in time, the
 choice lapses and nothing was held. Buying a posted offer as listed follows the
