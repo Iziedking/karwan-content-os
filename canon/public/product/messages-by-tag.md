@@ -45,7 +45,7 @@ message, and a message with a link Karwan flags is not sent. Messages are kept
 14 days.
 
 Messages is one list: you can search it by name or tag, narrow it to
-Waiting for you, and see a green dot on a conversation with something new.
+Waiting for you, and see a small dark dot on a conversation with something new.
 The round green button starts a new message from a Karwan tag. On a computer
 the list stays beside the open conversation.
 
