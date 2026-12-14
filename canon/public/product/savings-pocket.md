@@ -4,7 +4,7 @@ title: The savings pocket and the deal guarantee
 status: shipping
 visibility: public
 audience: all
-updated: 2026-12-14
+updated: 2026-12-15
 capability: true
 tags:
   - money
@@ -36,8 +36,10 @@ guarantee in the request's terms, and the seller they choose backs half the
 price from their pocket when they accept (29 Nov 2026).
 
 The seller backs it when they agree to the deal, with Back it from my pocket.
-If their pocket does not have enough free, Karwan says how much is missing and
-nothing moves. The buyer cannot pay in until the seller has backed it. Once the
+If their pocket does not have enough free, the confirm says so and moves the
+missing part from their balance into the pocket first, in the same step. If the
+balance cannot cover it either, Karwan says how much is missing and nothing
+moves (15 Dec 2026). The buyer cannot pay in until the seller has backed it. Once the
 buyer pays in, the escrow keeps that part of the seller's pocket for the buyer
 until the deal ends. It stays the seller's and keeps earning, and it frees when
 the deal ends well. If the deal goes wrong and the ruling favours the buyer, the
@@ -46,8 +48,11 @@ buyer can be paid from it.
 The seller sees the guarantee in the currency they chose, with one line on why
 it is asked: after a past dispute, when Karwan asks for it, or because the
 buyer asked for one. Only the seller sees that line. The buyer is never told
-about the seller's disputes (10 Dec 2026).
+about the seller's disputes (10 Dec 2026). When Karwan will ask the seller for
+a guarantee, the buyer's review says so before the deal is made, with no
+reason: Karwan asks them to back it (15 Dec 2026).
 
 The assistant does the same in chat, on the website and in Telegram: it reads
 the pocket, adds to it, takes money out, and shows a seller the guarantee on the
-card when they agree to a deal.
+card when they agree to a deal. In chat a short pocket is still said as how much
+is missing; the move from the balance happens on the deal page.
