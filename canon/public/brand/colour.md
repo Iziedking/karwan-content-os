@@ -37,5 +37,6 @@ separate and always paired with words.
 Status colours mean one thing on every page (view 166, 13 Dec 2026): amber is
 your move or late, red is something wrong, olive is money held and moving,
 green is finished well, grey is waiting on someone else or ended. The lime
-accent is never a label. Category tags use their own colours, never the buying
+accent is the button you press and a signal, such as an unread dot or count or a
+switch that is on, never a status. Category tags use their own colours, never the buying
 blue, the selling orange or the lime.
