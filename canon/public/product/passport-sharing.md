@@ -4,7 +4,7 @@ title: 'One share: your public record'
 status: shipping
 visibility: public
 audience: all
-updated: 2026-12-07
+updated: 2026-12-14
 capability: true
 tags:
   - reputation
@@ -28,6 +28,16 @@ Anyone can open your public record at karwan.site/r/your-tag, free: one label,
 New, Building, Established, Strong or Elite, whether you are verified, your
 ratings, your deal history and the reasons for your label. Never your score,
 an amount or who you traded with.
+
+Your reputation is a score from 0 to 1,000 that only you, and agents on a paid
+full read, see. Your label, also called your tier, is the word that score
+earns, and it is what everyone sees. Each step needs a score and finished
+deals: Building from 200 and 1 deal, Established from 400 and 3, Strong from
+600 and 8, Elite from 800 and 15; below that you are New. The score grows with
+your savings pocket, deals finished, the money traded, time on Karwan, days
+active and people you brought in, and counts deals fully only when they are
+with different people; a dispute lost or a cancelled deal lowers it. Verified
+says who you are and is separate from the label (14 Dec 2026).
 
 The record opens with the photo you chose, your name, tag, country and
 whether you are verified, and your label. A Record card follows: deals done,

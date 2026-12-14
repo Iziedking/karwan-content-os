@@ -4,7 +4,7 @@ title: The savings pocket and the deal guarantee
 status: shipping
 visibility: public
 audience: all
-updated: 2026-12-10
+updated: 2026-12-14
 capability: true
 tags:
   - money
@@ -17,9 +17,16 @@ sources:
 
 The savings pocket is money a person keeps aside on Karwan. It has its own page,
 opened from the Savings pocket row in Profile, with Add to pocket and Take out.
-It is not counted in the balance. It earns at the rate of US Treasury bills,
-paid by Karwan on testnet. Taking money out waits a few days, then it is
-collected back to the balance.
+It is not counted in the balance. Taking money out waits a few days, then it
+is collected back to the balance.
+
+The pocket does three things. It earns, at the rate of US Treasury bills, paid
+by Karwan on testnet; a return is never promised. It backs deal guarantees and
+advances from financiers. And it builds reputation: it is 30% of the
+reputation score, part of that the day money goes in and all of it after 14
+days. Money held for a deal still counts; money being taken out does not. A
+tier also needs finished deals, so the pocket alone never lifts a person past
+New (14 Dec 2026).
 
 A buyer can ask the seller to back a deal with part of its value: a deal
 guarantee. When starting a deal, the buyer turns on Ask for a deal guarantee and
