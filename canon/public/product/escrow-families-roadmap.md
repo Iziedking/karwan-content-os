@@ -4,7 +4,7 @@ title: Escrow families for every kind of trade
 status: shipping
 visibility: public
 audience: all
-updated: 2026-11-19
+updated: 2026-12-14
 capability: true
 tags:
   - escrow
@@ -20,10 +20,11 @@ sources:
 Karwan's next escrow contracts are deployed on Arc Testnet and not on mainnet.
 A timelock owns them, so every rule change waits a day in public, queued by a
 multi-signature owner. On Arc Testnet, new deals have opened on the Agreement
-family since 24 October 2026. A deal that opened before keeps the escrow it
-started on and finishes there; all of them are listed together on the legacy
-page so they can be reconciled. The other families are not used by the app
-yet.
+family since 24 October 2026. Contracts deployed on 8 December 2026 take new
+work once Karwan switches to them. A deal keeps the escrow it started on and
+finishes there, on its own deal page with its usual steps; a deal on an earlier
+set is listed under Earlier deals instead of the Deals list. The other families
+are not used by the app yet.
 
 Arc limits each contract to 24,576 bytes, so escrow is split into families,
 each holding only its own deals' money, so a fault in one cannot reach another
@@ -43,6 +44,14 @@ can still run. It frees one left locked after its deal ended once its
 reservation runs out, which anyone may do. A ruling's payment to the buyer
 from the guarantee that did not go through cannot be retried by the contract,
 so it goes to a person from the team, with the deal and the ruling.
+
+A deal opened on the 8 Dec contracts never stays stuck. If it is still open
+210 days after the last date it can run to, with money still in it and nothing
+holding it, Karwan sends the contract's last-resort call, which anyone may send.
+The seller gets the share the deal named for that case and the buyer the rest,
+and both are told on every channel they use. Karwan checks once a day.
+
+Money owed on the 8 Dec contracts moves by itself. When a payout cannot reach a wallet at the moment it is due, the contract keeps it as money owed, and anyone may send it on, only to that same wallet. Karwan sends it within about 10 minutes of finding it and pays the fee, and the person is told on every channel they use. Money shows it as on its way, with no button. If the send fails, Karwan tries again after a day; after 3 failed tries the team looks at it and Collect shows again. Money owed on the 23 Oct contracts is still collected on Money.
 
 Three Chainlink CRE workflows run on Chainlink's hosted network: one checks a
 delivery against the agreed tests, one records verified GitHub work, and one

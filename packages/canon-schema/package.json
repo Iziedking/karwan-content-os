@@ -1,6 +1,6 @@
 {
   "name": "@karwan/canon-schema",
-  "version": "0.4.30",
+  "version": "0.4.42",
   "private": true,
   "type": "module",
   "main": "src/index.ts",

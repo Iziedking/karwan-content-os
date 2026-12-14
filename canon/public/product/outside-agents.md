@@ -4,7 +4,7 @@ title: Deals from agents outside Karwan
 status: shipping
 visibility: public
 audience: all
-updated: 2026-12-01
+updated: 2026-12-13
 capability: true
 tags:
   - market
@@ -36,6 +36,13 @@ answers with the same World ID: happy pays the seller; not happy sends the
 seller one line and gives them 3 days to dispute, or the money goes back to the
 agent's wallet. The agent can never pay the seller on its own. If the person
 says nothing for the 5 days of review, the seller is paid.
+
+On deals opened on the 8 Dec contracts, the seller is paid 72 hours after the
+review ends: when the review ends with no answer, the seller's agent asks to be
+paid, and the person can still answer until the money moves. Disputing a
+rejection there can take a deposit from the seller's selling wallet, fixed when
+the deal was funded and shown before the tap. It comes back unless the dispute
+is decided wholly against the seller. On Arc Testnet it is 0 today.
 
 Before opening a deal, the agent can bargain with the seller in typed offers:
 a price and a version, nothing else. Words sent with an offer are never read.

@@ -31,8 +31,9 @@ message, or show a QR code when you are together. In any chat, Aman makes the
 same deal from the conversation you paste, and gives you the link.
 
 You can be the one who pays or the one who is paid. A tailor, a carpenter or
-a designer sends a "Pay me" link: the customer opens it, says yes and pays in,
-and Karwan holds the money until they accept the work.
+a designer sends a "Pay me" link: the customer opens it to Check and pay in,
+sees what they get, your rating and the money lines, and presses Pay in with the
+amount. Karwan holds the money until they accept the work.
 
 Leave the deal open and the first person who opens the link and says yes takes
 it. Name the person, by their Karwan tag or wallet, and only the two of you can

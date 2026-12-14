@@ -36,7 +36,12 @@ On deals opened from 8 Dec 2026, the end of the review does not pay by
 itself. The seller's agent asks to be paid for them at once, and both sides
 are told the date the money moves: 72 hours later. Until then the buyer can
 pay or report a problem, and is reminded 12 hours before. The seller can also
-ask from the deal page or the assistant, on the site or in Telegram. A deposit is the one
+ask from the deal page or the assistant, on the site or in Telegram.
+
+On those deals, raising a problem can take a deposit from the wallet of the
+side that raises it. The amount is fixed when the deal is paid in, and the
+deal page and the assistant say it before the tap. It comes back unless the
+problem is decided wholly against that side. On Arc Testnet it is 0 today. A deposit is the one
 exception: it goes back to the buyer.
 
 Once either side raises a problem, the payment stays held and each side has

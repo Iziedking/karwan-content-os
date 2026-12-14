@@ -4,7 +4,7 @@ title: Confirming it is you, with a passkey or a Karwan PIN
 status: roadmap
 visibility: public
 audience: all
-updated: 2026-12-12
+updated: 2026-12-13
 capability: true
 tags:
   - money
@@ -40,7 +40,10 @@ Five wrong PINs lock the PIN for 15 minutes, and a passkey still works in
 the meantime. A forgotten PIN is reset with a code sent to the person's
 email, and the new PIN works at once. For 48 hours after a reset no money
 leaves the account and none goes into a new deal, and the email and the chat
-say so; the PIN or a passkey from before the reset cancels it. Your email is
+say so; the PIN or a passkey from before the reset cancels it. Adding a passkey asks for your PIN or a
+passkey first, or a code sent to your email if you have neither, and the phone
+asks for your face or fingerprint. Cancelling a reset also removes every
+passkey added since it. Your email is
 your account: Karwan holds the wallet for you, with no key or phrase to keep. A PIN is never typed into a chat: the agent sends a one-time Karwan
 link and the person confirms on that page. Someone who signs in with their
 own wallet confirms by signing in that wallet.

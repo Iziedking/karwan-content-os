@@ -152,8 +152,7 @@ Telegram and by email: the seller hears they were chosen or that you chose
 someone else, and you hear their answer and when to pay in. If they decline or do not answer in time, your request is open again with
 its other offers and you are told. When they accept and your agent does not
 hold the price and deal fee yet, their yes stands for a day, or until your
-request closes if that is sooner: you are told to
-fund the deal, and the request page shows the total, what your agent holds and
+request closes if that is sooner: you are told to fund the deal, and the request page shows the total, what your agent holds and
 what is short, with one button to add the gap and fund. Not funded in time, the
 choice lapses and nothing was held. Buying a posted offer as listed follows the
 same switch: a seller who chose Ask me first, or turned their agent off, is

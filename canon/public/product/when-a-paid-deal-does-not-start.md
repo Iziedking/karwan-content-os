@@ -4,7 +4,7 @@ title: When a paid deal does not start
 status: shipping
 visibility: public
 audience: all
-updated: 2026-10-26
+updated: 2026-12-13
 capability: true
 tags:
   - escrow
@@ -22,7 +22,12 @@ If the accept does not go through, for example because the seller has not set
 up their Karwan record yet, the money stays in the escrow and the buyer is
 protected. Nobody pays twice. Karwan keeps trying the accept, and the deal
 page tells the buyer the date by which the money comes back if the deal has
-not started.
+not started. Once the money is back, the deal page says how much is in the buyer's
+balance and that the seller did not accept by that date. If the deal came from
+a request, the buyer can press Post it again, which opens the request form
+filled in from it. If other offers on that request still stand, Karwan opens
+a new request with them, and the buyer can press Choose another offer. Nothing
+is paid until they choose, and those sellers are told their offer still stands.
 
 The buyer can take the money back at any time before the deal starts, from
 Something is wrong on the deal page or by asking the assistant. If they do

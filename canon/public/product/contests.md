@@ -61,8 +61,8 @@ me about contests, beside the agent's other settings, turns it off, and the
 assistant can change it after you confirm (29 Nov 2026, built, not deployed
 yet).
 
-In the market, contests are under Sell. All shows at most three open contests,
-those that fit your work first and marked Fits your work, with See all. The
+In the market, contests are under Sell. All shows up to four open contests,
+each a card like a request, those that fit your work first and marked Fits your work, with See all. The
 Contests type lists every open contest, then the ones being judged: a contest
 stays there after its entries close until the winners are picked. Buy never
 mixes contests into the offers; one row says how many are open and leads to

@@ -4,7 +4,7 @@ title: Pay someone by the hour, or monthly
 status: shipping
 visibility: public
 audience: all
-updated: 2026-11-12
+updated: 2026-12-13
 capability: true
 tags:
   - market
@@ -83,3 +83,9 @@ step that is next. On posted work the offers sit in one card, best fit first.
 Hourly work runs from the website, the assistant and Telegram. The hirer's
 money steps are confirmed on Karwan itself. It runs on Arc Testnet, up to about
 1,000 USDC held at once for now.
+
+Work offered on the 8 Dec contracts works the same way, with one change: when
+the hirer objects to hours, Karwan takes a deposit from the hirer's balance in the
+same step, and the hirer sees the amount before the tap. It comes back unless the
+objection is decided wholly against the hirer. Work offered earlier finishes as it
+began, with no deposit.
