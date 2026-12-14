@@ -4,7 +4,7 @@ title: When moving money is paused for everyone
 status: shipping
 visibility: public
 audience: all
-updated: 2026-12-13
+updated: 2026-12-14
 capability: true
 tags:
   - money
@@ -33,3 +33,12 @@ when it is.
 
 Your agent cannot lift the pause or say why or for how long. Two people on the
 Karwan team release it.
+
+The team can also pause three other things for everyone, each released by two
+of them. Starting new deals: posting a request, making or accepting an offer
+and starting a direct deal wait, with "Starting new deals on Karwan is paused
+for everyone for now. Deals already paid in still finish." Your agent: nothing
+it does alone happens, and it tells you once: "Agents on Karwan are paused for
+now. Nothing your agent agreed is lost, and you can still act yourself."
+Deposits from other networks: Add money keeps your address and says "Deposits
+sent now wait before reaching your balance. They move by themselves soon."
