@@ -4,7 +4,7 @@ title: What counts as delivery
 status: shipping
 visibility: public
 audience: all
-updated: 2026-12-05
+updated: 2026-12-15
 capability: true
 tags:
   - delivery
@@ -97,8 +97,10 @@ starts their review. Confirming arrival does not pay the seller.
 
 Goods handed over in person end with a handover code. The buyer opens the deal
 and shows a six-digit code only once they hold the item, and the seller enters
-it. The code works once, counts as the item arriving, and starts the buyer's
-review, so the buyer can still raise a problem they find later. Five wrong
+it. The code works once, counts as the item arriving, and pays the seller for
+it at once, so the buyer shows it only when they are happy with what they hold.
+Before the code shows, the deal page and the assistant say who it pays and how
+much. If the payment cannot go through, the review time pays it as usual. Five wrong
 tries lock the code for 15 minutes, and asking for a new code cancels the old
 one. While the seller still has to deliver, the deal page opens the buyer's
 code by itself. The code appears only once the money is in. An order from a
@@ -108,9 +110,9 @@ under the price.
 
 Work done in person, such as tailoring, cleaning, repairs or lessons, ends
 with the same handover code, never a link. The buyer shows the code only once
-the work is done and they are happy with it, and the seller enters it. Work in
-stages takes a new code for each stage, so each payout follows work the buyer
-saw. Work done in person worth more than 50 USDC is delivered with a photo of
+the work is done and they are happy with it, and the seller enters it, which
+pays that stage at once. Work in stages takes a new code for each stage, so
+each payout follows work the buyer saw. Work done in person worth more than 50 USDC is delivered with a photo of
 it.
 
 Goods worth more than 50 USDC are delivered with a photo of the item. Any
