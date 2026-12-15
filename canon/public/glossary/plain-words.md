@@ -26,8 +26,8 @@ the person's name, such as Ada agreed your price.
 **Spending budget.** The money you set aside for Aman to spend on your behalf.
 Add to spending budget moves money into it.
 
-**Total balance.** Your main balance and your spending budget together. Money
-held in a deal is not counted.
+**Total balance.** Your main balance, your spending budget and your deal
+earnings together. Money held in a deal is not counted.
 
 **Deal earnings.** What finished deals paid you, before it reaches your main
 balance.

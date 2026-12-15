@@ -4,7 +4,7 @@ title: Deposit and withdraw
 status: live
 visibility: public
 audience: all
-updated: 2026-12-07
+updated: 2026-12-15
 capability: true
 tags:
   - money
@@ -123,9 +123,9 @@ Money reads like a bank. It is one page: Total balance, the four moves, then
 Your money, which lists where the money sits. Main balance is ready to spend or
 send. Spending budget is money Aman may spend for you: record checks and
 finding sellers up to your weekly limit, and deals only after you say yes. It
-counts in your total and comes back with Move to main. Earnings an older deal
-left on their own wallet have no row; they count in your total and come back
-with Bring it here. Held in deals is kept safe until delivery and is not part of
+counts in your total and comes back with Move to main. Deal earnings is what
+deals paid you that has not reached your main balance yet; it has its own row
+and counts in your total, so the rows add up to it. Held in deals is kept safe until delivery and is not part of
 the total. Under a naira figure there is no USDC line; the exact USDC stays on
 each receipt.
 
