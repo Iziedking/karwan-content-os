@@ -50,9 +50,11 @@ it is asked: after a past dispute, when Karwan asks for it, or because the
 buyer asked for one. Only the seller sees that line. The buyer is never told
 about the seller's disputes (10 Dec 2026). When Karwan will ask the seller for
 a guarantee, the buyer's review says so before the deal is made, with no
-reason: Karwan asks them to back it (15 Dec 2026).
+reason: Karwan asks them to back it (15 Dec 2026). A buyer sees this for up to
+ten sellers a day; past that, the deal page shows it once the deal is made.
 
 The assistant does the same in chat, on the website and in Telegram: it reads
 the pocket, adds to it, takes money out, and shows a seller the guarantee on the
-card when they agree to a deal. In chat a short pocket is still said as how much
-is missing; the move from the balance happens on the deal page.
+card when they agree to a deal. In chat too, a short pocket is filled from the
+balance: the card says how much moves first, and a seller whose own wallet
+signs makes that move on the deal page.
