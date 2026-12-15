@@ -29,9 +29,12 @@ tier also needs finished deals, so the pocket alone never lifts a person past
 New (14 Dec 2026).
 
 A buyer can ask the seller to back a deal with part of its value: a deal
-guarantee. When starting a deal, the buyer turns on Ask for a deal guarantee and
-picks 50, 75 or 100 percent. A deal guarantee comes only from the seller's
-savings pocket. A request can ask for one too: the buyer turns on Deal
+guarantee. It covers parts already paid out if the deal then fails, so it is
+offered only on a deal paid in parts; a deal paid all at once keeps the money
+held until the buyer is happy. When starting a deal paid in parts, the buyer
+asks for a deal guarantee and picks 50, 75 or 100 percent. For a seller who has
+lost disputes before, it starts on at 50 percent and the buyer can switch it
+off. A deal guarantee comes only from the seller's savings pocket. A request can ask for one too: the buyer turns on Deal
 guarantee in the request's terms, and the seller they choose backs half the
 price from their pocket when they accept (29 Nov 2026).
 
