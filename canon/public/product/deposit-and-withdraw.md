@@ -140,6 +140,10 @@ itself on every deal, and you get one notice when it lands: the amount, the
 deal it came from, and that it is in your main balance or came back to it.
 There is nothing to bring in from a deal.
 
+On testnet, Get USDC sends free test USDC to your main balance, the one place
+money comes in. The Wallets page shows that wallet alone; the spending budget is
+on Money.
+
 The word for this is Deposit and Withdraw. Not top up, not add money, not cash
 out, and never the name of the transfer protocol underneath: which rail carries a
 move is not something a person sending money needs to hold in their head.
