@@ -4,7 +4,7 @@ title: When a paid deal does not start
 status: shipping
 visibility: public
 audience: all
-updated: 2026-12-13
+updated: 2026-12-15
 capability: true
 tags:
   - escrow
@@ -29,8 +29,10 @@ filled in from it. If other offers on that request still stand, Karwan opens
 a new request with them, and the buyer can press Choose another offer. Nothing
 is paid until they choose, and those sellers are told their offer still stands.
 
-The buyer can take the money back at any time before the deal starts, from
-Something is wrong on the deal page or by asking the assistant. If they do
-nothing, the escrow returns it to them by itself three days after they paid,
-once the seller's side can no longer accept. Neither side's record changes,
-because the deal never started.
+Before the seller says yes, the buyer can take the money back at any time,
+from Something is wrong on the deal page or by asking the assistant. Once the
+seller has said yes, the seller may already be working, so the buyer proposes
+a cancel and the seller agrees or says no. When the seller agrees, the money
+comes back in full. If nobody does anything, the escrow returns it to the
+buyer by itself three days after they paid, once the seller's side can no
+longer accept. Neither side's record changes, because the deal never started.
