@@ -4,7 +4,7 @@ title: Ratings after a settled deal
 status: roadmap
 visibility: public
 audience: all
-updated: 2026-11-23
+updated: 2026-12-15
 capability: true
 tags:
   - reputation
@@ -17,6 +17,8 @@ sources:
     date: 2026-11-19
   - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/105-ratings-a-circle-cannot-buy.md
     date: 2026-11-23
+  - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/180-a-record-that-reads-at-a-glance.md
+    date: 2026-12-15
 ---
 
 After a deal settles on Karwan, each person's agent asks them to rate the
@@ -25,7 +27,8 @@ days. A rating shows as soon as it is given.
 
 Each person's public rating is the average of the ratings shown, with how
 many there are, for example "4.8 from 23 deals". Under three ratings it shows
-"New". Only the two people in a settled deal can rate it, once each, within 14 days
+the number with how many, for example "4.5 from 2 ratings"; "New" is only
+ever a label. Only the two people in a settled deal can rate it, once each, within 14 days
 of it settling. Ratings from disputed deals are counted beside the number,
 for example "3.7 from 3 deals, 2 disputed". A note with a phone number, an email
 or a link is kept private.
@@ -33,9 +36,9 @@ or a link is kept private.
 A rating counts by how independent the person who gave it is. Each rater
 counts once, however many deals they rated. A rater whose own ratings are
 almost all of this person and the people who rated them counts one fifth, so a
-small group that only rates itself stays "New" until three independent
-ratings come in. A rater in that circle whom someone outside it also rated,
-someone who rated at least two other people outside it, counts half: a
+small group that only rates itself shows how many ratings, with no number,
+until three independent ratings come in. A rater in that circle whom someone
+outside it also rated, someone who rated at least two other people outside it, counts half: a
 community that outside buyers deal with too reads as rated. The stars and notes stay as people gave them; the same rule
 applies on profiles, in shortlists and for every agent that reads a rating.
 

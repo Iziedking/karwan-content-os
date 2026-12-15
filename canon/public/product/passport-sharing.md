@@ -4,7 +4,7 @@ title: 'One share: your public record'
 status: shipping
 visibility: public
 audience: all
-updated: 2026-12-14
+updated: 2026-12-15
 capability: true
 tags:
   - reputation
@@ -18,10 +18,12 @@ sources:
     date: 2026-12-01
   - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/148-your-offer-your-record-and-your-tag.md
     date: 2026-12-07
+  - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/180-a-record-that-reads-at-a-glance.md
+    date: 2026-12-15
 check:
   kind: manual
-  note: Built, not deployed yet (views 127 and 148).
-  lastVerified: 2026-12-07
+  note: Built, not deployed yet (views 127, 148 and 180).
+  lastVerified: 2026-12-15
 ---
 
 Anyone can open your public record at karwan.site/r/your-tag, free: one label,
@@ -40,10 +42,13 @@ with different people; a dispute lost or a cancelled deal lowers it. Verified
 says who you are and is separate from the label (14 Dec 2026).
 
 The record opens with the photo you chose, your name, tag, country and
-whether you are verified, and your label. A Record card follows: deals done,
-then three rows, each a figure with a plain note, for example 4.6 out of 5
-from 7 buyer ratings, 94% on time (delivered by the agreed day) and 0
-disputes lost (no dispute ruled against you). Then the deal history: each
+whether you are verified, and your label. A Record card follows with three figures in one
+row, as on Profile: deals done, the rating with how many ratings back it, and
+the share on time, for example 67 deals done, 4.6 from 7 ratings and 94% on
+time. The rating's colour says how many ratings back it: red under 10, amber
+from 10, green from 30. Under it, since when you have been on Karwan, counted
+from your first finished deal, then disputes lost (no dispute ruled against
+you). A finished deal is not listed again under what Karwan checked. Then the deal history: each
 deal's kind of work, month, how it ended (on time, late by how many days,
 ruled for one side, or done for a deal you bought) and its rating, ten first,
 then Show all; and up to three notes customers wrote, each with its stars and
