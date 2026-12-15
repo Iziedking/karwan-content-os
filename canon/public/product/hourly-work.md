@@ -28,6 +28,8 @@ ratings. Skill fit counts first, and reputation only breaks a tie. Nobody has
 to upload samples to prove themselves. The hirer sees up to five people, the
 best fit recommended, and hiring one pays for the first week; the worker
 already offered those terms, so it starts as planned.
+The first week is paid from the spending budget. When it holds too little,
+the hire says how much to add and has a button to add it from the balance.
 
 A seller can save an hourly rate or a monthly price in their ways of dealing:
 the lowest they take, their usual rate and the most hours a week. When work

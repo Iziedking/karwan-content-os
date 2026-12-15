@@ -51,6 +51,8 @@ through: a withdrawal, a send, its fee, its total and your balance. USDC is
 named only where you have to pick it somewhere else, on the exchange or wallet
 you add money from, and in one line under the address when you withdraw: the
 wallet must take USDC on that network, or the money is lost.
+Naira amounts read at the price you can sell 1 USDC for today, held for the
+day.
 Karwan keeps one balance. There is no separate Transfer balance to add to or
 spend from. If a wallet account still has USDC there from before, Money shows
 it as To bring back, not counted in the balance, and Move to balance brings it

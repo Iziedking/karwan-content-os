@@ -22,8 +22,9 @@ A timelock owns them, so every rule change waits a day in public, queued by a
 multi-signature owner. On Arc Testnet, new deals have opened on the Agreement
 family since 24 October 2026. Contracts deployed on 8 December 2026 take new
 work once Karwan switches to them. A deal keeps the escrow it started on and
-finishes there, on its own deal page with its usual steps; a deal on an earlier
-set is listed under Earlier deals instead of the Deals list. The other families
+finishes there, on its own deal page with its usual steps; a deal with money on an earlier
+set is listed under Earlier deals instead of the Deals list. A deal nobody has
+paid into yet always stays in Deals, because it opens on the current set. The other families
 are not used by the app yet.
 
 Arc limits each contract to 24,576 bytes, so escrow is split into families,
