@@ -4,7 +4,7 @@ title: When moving money is paused for everyone
 status: shipping
 visibility: public
 audience: all
-updated: 2026-12-14
+updated: 2026-12-15
 capability: true
 tags:
   - money
@@ -42,3 +42,10 @@ it does alone happens, and it tells you once: "Agents on Karwan are paused for
 now. Nothing your agent agreed is lost, and you can still act yourself."
 Deposits from other networks: Add money keeps your address and says "Deposits
 sent now wait before reaching your balance. They move by themselves soon."
+
+The team can also make Karwan read-only for everyone, released by two of them.
+You can still look at everything, sign in and talk to support, deposits keep
+arriving, and releases and refunds that fall due are paid on time. Every change
+you start waits, on the website and from your agent: "Karwan is read-only for
+now. You can look at everything, and money already promised still moves on
+time." A change that was refused is not queued.
