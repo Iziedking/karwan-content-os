@@ -96,34 +96,39 @@ because mobile data often comes out in another city. If you once allowed Use
 my location, it refreshes from the phone at most once a day without asking. A
 town saved before 10 Dec 2026 may have come from the connection, so the
 assistant checks it once, the first time you ask for people near you. You can
-change it any time in Profile, Where you are. Only your country is ever shown
+change it any time in Profile, Where I work. Only your country is ever shown
 to others.
 
-You can keep up to five places, such as your shop and your home, in Profile,
-Where you are. Type your area and pick it, then drag the map so the pin sits on
-your door, or tap Use my location. A place with a pin or a phone position is
-marked Exact spot; a typed area is marked Area only until you add a pin, and
-its map opens on its town so you can drag the pin to your door. A request done
-in person or a search near you, starting from a place with no pin, asks once
-for one so you see how far people are by road; Not now hides it for 30 days.
-After a search near you with no pin, the assistant asks once too. Each
-place can have a landmark, such as "opposite the gate, beside the blue kiosk",
-seen only by someone you agreed to meet in person. One place is the one people
-find you at, shown on Be found as Found at; while it has no exact spot, Be
-found asks once for the phone. The assistant can list your places and pick
-the one people find you at. Others still see only your area and how far you
-are.
+Where I work, in Profile, is one place: the one buyers near you find you at on
+the map. Type your area and pick it, or tap Use my location, then drag the map
+so the pin sits on your door, and Save. A place with a pin or a phone position
+is marked Exact spot; a typed area is marked Area only, and its map opens on its
+town so you can drag the pin to your door. Take me off the map removes it, and
+buyers can still find you in your country. While it has no exact spot, Be found
+asks once for the phone, and after a search near you with no pin the assistant
+asks once too. The assistant can say where you work and set a new area; the pin
+is put on the page, or in Telegram by sharing your location. Others see only
+your area and how far you are, never your door. If you kept several places
+before, the one people found you at became where you work.
 
-A request done in person, and a search on Someone near me, start from the place
-people find you at, shown with Change. Change picks another of your places, or
-where you are right now, for that one request or search; the place people find
-you at stays the same. People near that place are asked first, and they see
-only its area and how far it is, never the spot or the landmark. With no place
-saved, a request can still be posted and is matched on your country, while
-Near me asks for your area first. The assistant can post a request met at
-another of your places, or search near one, and names only the place and its
-area. A standing order for work done in person can also work from one of your
-saved places, read again each day.
+Someone near me offers Around me, your country by name, and Everywhere. Around
+me, and a request done in person, start from where you work; the assistant can
+also search from where you are right now. With no place set, a request can
+still be posted and is matched on your country, while Around me asks for your
+phone or your area first.
+
+A search for work done in person opens on a map of faces, each at a point kept
+to about 400 m; a tap opens the person, and anyone without a point is listed
+under the map. Ask Aman for the best fit says its price first, in your money,
+paid from your spending budget: the assistant reads the record of each person
+who has finished a deal, at most five, and nothing is paid if no record can be
+read. A record read in the last 7 days is free again, and a read that fails is
+not paid. The best fit is lifted on the map with why, how many records were
+checked and the price, Start a deal with them, and See the other people. Asking
+again on the same search costs nothing. Past your weekly limit the assistant
+still picks, from the search alone, and says so. In Telegram the pick comes
+with a pin on Telegram's own map at that rounded point, never a picture from
+Google.
 
 For work done face to face, how far someone is now reads by road when it can:
 "About 15 min away · 4 km", minutes rounded to five and kilometres to one.
@@ -132,11 +137,11 @@ Karwan asks Google Maps from its own server, with both positions kept to about
 available, the straight distance is used, as before.
 
 Once an in-person deal is agreed, both people see Where you meet on the deal
-page: the other person's place, its landmark, about how long it takes by road
+page: the other person's place, a landmark if one was saved before, about how long it takes by road
 and a button that opens Google Maps for directions. It shows only to the two of
 them, from the moment the seller accepts until the deal is finished or
-cancelled. In Telegram, sending your location after setup moves the place
-people find you at to that spot, and the reply names the area.
+cancelled. In Telegram, sending your location after setup moves where you work
+to that spot, and the reply names the area.
 
 When they set off to meet, the person going can tap I'm on my way. The other person
 then sees them on a map, with about how many minutes are left, until they

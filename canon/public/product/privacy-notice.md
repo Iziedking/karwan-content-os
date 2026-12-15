@@ -4,7 +4,7 @@ title: What Karwan keeps about you
 status: roadmap
 visibility: public
 audience: all
-updated: 2026-12-13
+updated: 2026-12-15
 capability: false
 tags:
   - privacy
@@ -38,10 +38,11 @@ distance; only the typed place and your country leave Karwan's server, never
 your name, your account or your phone's position. The notice lists that
 public map service among the providers that help run Karwan.
 
-You can keep up to five places, such as your shop and your home, each with a
-name and, if you add one, a landmark such as a gate or a shop beside you. Only
-you see your places; a landmark is shown only to the other side of a deal you
-agreed to meet in person, and removing a place deletes it with its landmark.
+You keep one place, where you work. Only you see its point; others see its
+area and how far it is, and a search shows you on a map at a point kept to
+about 400 m, never your door. A landmark saved before 15 Dec 2026 is shown only
+to the other side of a deal you agreed to meet in person, and Take me off the
+map deletes the place with it.
 When you type an area, Karwan keeps the area's name and Google's reference for
 it, never a point from Google. Google Maps names the area under a pin, suggests
 areas as you type, shows the map and works out distance by road. It receives a
