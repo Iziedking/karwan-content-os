@@ -1,5 +1,5 @@
 {
-  "canonVersion": "0.4.49",
+  "canonVersion": "0.4.53",
   "canonUpdated": "2026-12-15",
   "docs": [
     {
@@ -587,7 +587,7 @@
       "id": "invoice-factoring",
       "title": "Invoice factoring",
       "status": "live",
-      "updated": "2026-11-03",
+      "updated": "2026-12-15",
       "tags": [
         "financing"
       ],
@@ -602,7 +602,7 @@
           "date": "2026-10-25"
         }
       ],
-      "body": "The supplier asks to be paid early, naming a floor if they want one. Financiers\nthen bid a discount against the supplier's reputation tier, and the supplier\naccepts one or ignores them all.\n\nA supplier who holds their own wallet gets their Karwan record with that first\nask: the website sends the record setup with their wallet signature before the\nrequest goes out. From Telegram the assistant says to open the deal on the\nwebsite for that one step.\n\nNothing reaches a financier until that request exists. An invoice is never listed\nfor funding on the strength of the supplier having opened a deal, because that\nwould publish their counterparty, amount and timing to every approved financier\nwithout anybody asking to be funded.\n\nOffers are priced against what the escrow can still pay, not the invoice face.\nFace includes the platform fee and every tranche already released, and the\nfinancier is only ever repaid out of what is left. On settlement the escrow pays\nthe financier ahead of the supplier, so repayment is not something anyone chases.\n\nAll of it can also be done by asking the Karwan assistant, on the website or in\nTelegram: the supplier asks to be paid early, reads the offers ranked as the deal\npage ranks them, and takes or turns one down; a financier sees the requests they\nmay fund and makes an offer, which is refused before anything moves if their\nwallet does not hold the advance. Taking an offer and making one are confirmed on\nKarwan, where every figure is shown before money moves.\n\nOn the financier desk each part is one card of rows and amounts carry no\ncolour; the one green button is Pay the seller, when a seller is waiting.\n\nBeing paid early is not yet open on deals made on Karwan's new escrow. Deals made\nbefore it can use it now."
+      "body": "The supplier asks to be paid early, naming a floor if they want one. Financiers\nthen bid a discount against the supplier's reputation tier, and the supplier\naccepts one or ignores them all.\n\nA supplier who holds their own wallet gets their Karwan record with that first\nask: the website sends the record setup with their wallet signature before the\nrequest goes out. From Telegram the assistant says to open the deal on the\nwebsite for that one step. Taking an offer needs the guarantee signed by the\nwallet that holds their record, so a supplier who holds their own wallet cannot\ntake one yet; the deal page says so when they try.\n\nNothing reaches a financier until that request exists. An invoice is never listed\nfor funding on the strength of the supplier having opened a deal, because that\nwould publish their counterparty, amount and timing to every approved financier\nwithout anybody asking to be funded.\n\nOffers are priced against what the escrow can still pay, not the invoice face.\nFace includes the platform fee and every tranche already released, and the\nfinancier is only ever repaid out of what is left. On settlement the escrow pays\nthe financier ahead of the supplier, so repayment is not something anyone chases.\n\nAll of it can also be done by asking the Karwan assistant, on the website or in\nTelegram: the supplier asks to be paid early, reads the offers ranked as the deal\npage ranks them, and takes or turns one down; a financier sees the requests they\nmay fund and makes an offer, which is refused before anything moves if their\nwallet does not hold the advance. Taking an offer and making one are confirmed on\nKarwan, where every figure is shown before money moves.\n\nOn the financier desk each part is one card of rows and amounts carry no\ncolour; the one green button is Pay the seller, when a seller is waiting.\n\nBeing paid early is not yet open on deals made on Karwan's new escrow. Deals made\nbefore it can use it now."
     },
     {
       "id": "local-payout-roadmap",
@@ -1030,7 +1030,7 @@
           "date": "2026-11-15"
         }
       ],
-      "body": "The savings pocket is money a person keeps aside on Karwan. It has its own page,\nopened from the Savings pocket row in Profile, with Add to pocket and Take out.\nIt is not counted in the balance. Taking money out waits a few days, then it\nis collected back to the balance.\n\nThe pocket does three things. It earns, at the rate of US Treasury bills, paid\nby Karwan on testnet; a return is never promised. It backs deal guarantees and\nadvances from financiers. And it builds reputation: it is 30% of the\nreputation score, part of that the day money goes in and all of it after 14\ndays. Money held for a deal still counts; money being taken out does not. A\ntier also needs finished deals, so the pocket alone never lifts a person past\nNew (14 Dec 2026).\n\nA buyer can ask the seller to back a deal with part of its value: a deal\nguarantee. When starting a deal, the buyer turns on Ask for a deal guarantee and\npicks 50, 75 or 100 percent. A deal guarantee comes only from the seller's\nsavings pocket. A request can ask for one too: the buyer turns on Deal\nguarantee in the request's terms, and the seller they choose backs half the\nprice from their pocket when they accept (29 Nov 2026).\n\nThe seller backs it when they agree to the deal, with Back it from my pocket.\nIf their pocket does not have enough free, the confirm says so and moves the\nmissing part from their balance into the pocket first, in the same step. If the\nbalance cannot cover it either, Karwan says how much is missing and nothing\nmoves (15 Dec 2026). The buyer cannot pay in until the seller has backed it. Once the\nbuyer pays in, the escrow keeps that part of the seller's pocket for the buyer\nuntil the deal ends. It stays the seller's and keeps earning, and it frees when\nthe deal ends well. If the deal goes wrong and the ruling favours the buyer, the\nbuyer can be paid from it.\n\nThe seller sees the guarantee in the currency they chose, with one line on why\nit is asked: after a past dispute, when Karwan asks for it, or because the\nbuyer asked for one. Only the seller sees that line. The buyer is never told\nabout the seller's disputes (10 Dec 2026). When Karwan will ask the seller for\na guarantee, the buyer's review says so before the deal is made, with no\nreason: Karwan asks them to back it (15 Dec 2026). A buyer sees this for up to\nten sellers a day; past that, the deal page shows it once the deal is made.\n\nThe assistant does the same in chat, on the website and in Telegram: it reads\nthe pocket, adds to it, takes money out, and shows a seller the guarantee on the\ncard when they agree to a deal. In chat too, a short pocket is filled from the\nbalance: the card says how much moves first, and a seller whose own wallet\nsigns makes that move on the deal page."
+      "body": "The savings pocket is money a person keeps aside on Karwan. It has its own page,\nopened from the Savings pocket row in Profile, with Add to pocket and Take out.\nIt is not counted in the balance. Taking money out waits a few days, then it\nis collected back to the balance.\n\nThe pocket does three things. It earns, at the rate of US Treasury bills, paid\nby Karwan on testnet; a return is never promised. It backs deal guarantees and\nadvances from financiers. And it builds reputation: it is 30% of the\nreputation score, part of that the day money goes in and all of it after 14\ndays. Money held for a deal still counts; money being taken out does not. A\ntier also needs finished deals, so the pocket alone never lifts a person past\nNew (14 Dec 2026).\n\nA buyer can ask the seller to back a deal with part of its value: a deal\nguarantee. It covers parts already paid out if the deal then fails, so it is\noffered only on a deal paid in parts; a deal paid all at once keeps the money\nheld until the buyer is happy. When starting a deal paid in parts, the buyer\nasks for a deal guarantee and picks 50, 75 or 100 percent. For a seller who has\nlost disputes before, it starts on at 50 percent and the buyer can switch it\noff. A deal guarantee comes only from the seller's savings pocket. A request can ask for one too: the buyer turns on Deal\nguarantee in the request's terms, and the seller they choose backs half the\nprice from their pocket when they accept (29 Nov 2026).\n\nThe seller backs it when they agree to the deal, with Back it from my pocket.\nIf their pocket does not have enough free, the confirm says so and moves the\nmissing part from their balance into the pocket first, in the same step. If the\nbalance cannot cover it either, Karwan says how much is missing and nothing\nmoves (15 Dec 2026). The buyer cannot pay in until the seller has backed it. Once the\nbuyer pays in, the escrow keeps that part of the seller's pocket for the buyer\nuntil the deal ends. It stays the seller's and keeps earning, and it frees when\nthe deal ends well. If the deal goes wrong and the ruling favours the buyer, the\nbuyer can be paid from it.\n\nThe seller sees the guarantee in the currency they chose, with one line on why\nit is asked: after a past dispute, when Karwan asks for it, or because the\nbuyer asked for one. Only the seller sees that line. The buyer is never told\nabout the seller's disputes (10 Dec 2026). When Karwan will ask the seller for\na guarantee, the buyer's review says so before the deal is made, with no\nreason: Karwan asks them to back it (15 Dec 2026). A buyer sees this for up to\nten sellers a day; past that, the deal page shows it once the deal is made.\n\nThe assistant does the same in chat, on the website and in Telegram: it reads\nthe pocket, adds to it, takes money out, and shows a seller the guarantee on the\ncard when they agree to a deal. In chat too, a short pocket is filled from the\nbalance: the card says how much moves first, and a seller whose own wallet\nsigns makes that move on the deal page."
     },
     {
       "id": "setup-and-agent-choices",
@@ -1249,7 +1249,7 @@
       "id": "when-a-paid-deal-does-not-start",
       "title": "When a paid deal does not start",
       "status": "shipping",
-      "updated": "2026-12-13",
+      "updated": "2026-12-15",
       "tags": [
         "escrow",
         "refunds",
@@ -1262,7 +1262,7 @@
           "date": "2026-10-26"
         }
       ],
-      "body": "A deal starts when the buyer's money is in the escrow and the seller's side\naccepts it. Karwan does that accept for the seller right after the buyer pays.\n\nIf the accept does not go through, for example because the seller has not set\nup their Karwan record yet, the money stays in the escrow and the buyer is\nprotected. Nobody pays twice. Karwan keeps trying the accept, and the deal\npage tells the buyer the date by which the money comes back if the deal has\nnot started. Once the money is back, the deal page says how much is in the buyer's\nbalance and that the seller did not accept by that date. If the deal came from\na request, the buyer can press Post it again, which opens the request form\nfilled in from it. If other offers on that request still stand, Karwan opens\na new request with them, and the buyer can press Choose another offer. Nothing\nis paid until they choose, and those sellers are told their offer still stands.\n\nThe buyer can take the money back at any time before the deal starts, from\nSomething is wrong on the deal page or by asking the assistant. If they do\nnothing, the escrow returns it to them by itself three days after they paid,\nonce the seller's side can no longer accept. Neither side's record changes,\nbecause the deal never started."
+      "body": "A deal starts when the buyer's money is in the escrow and the seller's side\naccepts it. Karwan does that accept for the seller right after the buyer pays.\n\nIf the accept does not go through, for example because the seller has not set\nup their Karwan record yet, the money stays in the escrow and the buyer is\nprotected. Nobody pays twice. Karwan keeps trying the accept, and the deal\npage tells the buyer the date by which the money comes back if the deal has\nnot started. Once the money is back, the deal page says how much is in the buyer's\nbalance and that the seller did not accept by that date. If the deal came from\na request, the buyer can press Post it again, which opens the request form\nfilled in from it. If other offers on that request still stand, Karwan opens\na new request with them, and the buyer can press Choose another offer. Nothing\nis paid until they choose, and those sellers are told their offer still stands.\n\nBefore the seller says yes, the buyer can take the money back at any time,\nfrom Something is wrong on the deal page or by asking the assistant. Once the\nseller has said yes, the seller may already be working, so the buyer proposes\na cancel and the seller agrees or says no. When the seller agrees, the money\ncomes back in full. If nobody does anything, the escrow returns it to the\nbuyer by itself three days after they paid, once the seller's side can no\nlonger accept. Neither side's record changes, because the deal never started."
     },
     {
       "id": "when-the-buyer-is-silent",
@@ -2181,7 +2181,7 @@
         "note": "An invoice reaches no financier until the seller has asked.",
         "lastVerified": ""
       },
-      "updated": "2026-11-03",
+      "updated": "2026-12-15",
       "path": "public/product/invoice-factoring.md"
     },
     {
@@ -3022,7 +3022,7 @@
         }
       ],
       "check": null,
-      "updated": "2026-12-13",
+      "updated": "2026-12-15",
       "path": "public/product/when-a-paid-deal-does-not-start.md"
     },
     {

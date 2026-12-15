@@ -4,7 +4,7 @@ title: Invoice factoring
 status: live
 visibility: public
 audience: all
-updated: 2026-11-03
+updated: 2026-12-15
 capability: true
 tags:
   - financing
@@ -26,7 +26,9 @@ accepts one or ignores them all.
 A supplier who holds their own wallet gets their Karwan record with that first
 ask: the website sends the record setup with their wallet signature before the
 request goes out. From Telegram the assistant says to open the deal on the
-website for that one step.
+website for that one step. Taking an offer needs the guarantee signed by the
+wallet that holds their record, so a supplier who holds their own wallet cannot
+take one yet; the deal page says so when they try.
 
 Nothing reaches a financier until that request exists. An invoice is never listed
 for funding on the strength of the supplier having opened a deal, because that
