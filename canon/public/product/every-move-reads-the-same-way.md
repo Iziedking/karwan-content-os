@@ -4,7 +4,7 @@ title: Every deal reads the same way
 status: shipping
 visibility: public
 audience: all
-updated: 2026-12-07
+updated: 2026-12-16
 capability: true
 tags:
   - escrow
@@ -16,6 +16,8 @@ sources:
     date: 2026-12-05
   - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/138-what-stopped-the-first-testers.md
     date: 2026-12-06
+  - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/184-the-item-leads-new-things-arrive-quietly.md
+    date: 2026-12-16
 ---
 
 Every deal says where it stands in one of seven words: Needs you, Waiting for
@@ -75,3 +77,14 @@ Telegram message about a deal or a request starts with the same word, in
 your language, and names the other person. Adding money, the bridge and pay
 links show what is sent and what arrives, with a fee only when one was
 quoted.
+
+The item leads its page. The card at the top carries every word about where
+a request or a deal stands: the status word with a small round signal in its
+colour, the time it counts to as a bar that fills, and the one button.
+Anything new, such as a cheaper offer after you chose one or a message from
+the other person, arrives as a quiet card under it, never above it. After you
+pay, send a delivery or report a problem, the steps move in place on the
+card, and if it takes longer than half a minute a calm line says it is still
+going through and will not be sent twice. Accepting an offer shows what you
+pay, your share of the fee and the offer, and the money is paid by itself
+when the check time ends unless you raise a problem first.
