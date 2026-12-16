@@ -80,6 +80,6 @@ selling. Money still on the selling side pays only when the spending budget is
 empty. When both are empty, a selling Aman holds its offer and asks the seller
 once a day: Add to spending budget sends the offer with the check, and Offer
 without checking, or no answer in 15 minutes, sends it without one. The
-seller's offer list then says "The buyer was not checked", with one line of
-why. The buyer is told nothing. Further checks that cannot be paid that day go
+seller's offer list, and the deal page once the offer wins, then say "The
+buyer was not checked", with one line of why. The buyer is told nothing. Further checks that cannot be paid that day go
 out unchecked without asking (view 183, 16 Dec 2026).

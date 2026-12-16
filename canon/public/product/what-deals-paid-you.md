@@ -29,11 +29,11 @@ Aman reads the same figures in any chat (get_my_earnings), with the latest
 payouts, the deal each came from and who paid. Earnings are not the balance:
 money earned may since have been spent or sent.
 
-Once a deal has paid the person, Money shows Earned on deals with this week's
-figure. It is a record of payouts, not a place money sits, so it is not
+Once a deal has paid the person, Money shows a What you earned row with
+this week's figure. It is a record of payouts, not a place money sits, so it is not
 counted in Total balance.
 
-The row opens What you earned. This week sits on the hero card, with this
+The row opens the What you earned page. This week sits on the hero card, with this
 month and lifetime earnings under it, each with how many payouts and each in
 its own colour wherever it shows: this week lime, this month teal, lifetime
 earnings violet. Under them every payout is listed newest first, grouped as
