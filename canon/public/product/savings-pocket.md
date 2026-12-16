@@ -18,8 +18,8 @@ sources:
 ---
 
 The savings pocket is money a person keeps aside on Karwan. It has its own page,
-opened from the Savings pocket row in Profile, with Add to pocket and Take out.
-It is not counted in the balance. Taking money out waits a few days, then it
+opened from the Savings pocket row in Profile, with Add to pocket and Withdraw.
+It is not counted in the balance. A withdrawal waits a few days, then it
 is collected back to the balance.
 
 The pocket does three things. It earns, at the rate of US Treasury bills, paid
