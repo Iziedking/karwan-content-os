@@ -4,7 +4,7 @@ title: The savings pocket and the deal guarantee
 status: shipping
 visibility: public
 audience: all
-updated: 2026-12-15
+updated: 2026-12-16
 capability: true
 tags:
   - money
@@ -13,6 +13,8 @@ tags:
 sources:
   - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/82-savings-pocket.md
     date: 2026-11-15
+  - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/182-your-wallet-signs-the-guarantee-once.md
+    date: 2026-12-16
 ---
 
 The savings pocket is money a person keeps aside on Karwan. It has its own page,
@@ -47,6 +49,15 @@ buyer pays in, the escrow keeps that part of the seller's pocket for the buyer
 until the deal ends. It stays the seller's and keeps earning, and it frees when
 the deal ends well. If the deal goes wrong and the ruling favours the buyer, the
 buyer can be paid from it.
+
+A seller who signs in with their own wallet signs the hold once, right after
+they agree. The wallet asks for one signature, which costs nothing and sends no
+transaction. Their delivery date is then set when they agree: three days for the
+buyer to pay in, plus the agreed time. If the buyer pays in later than that, or
+the terms change, the deal page asks once more, and the deal starts the moment
+they sign. Until then the buyer's money stays held, and it comes back if the
+seller does not sign and accept in time. In Telegram, the agree reply sends the
+seller to the deal page to sign (16 Dec 2026).
 
 The seller sees the guarantee in the currency they chose, with one line on why
 it is asked: after a past dispute, when Karwan asks for it, or because the
