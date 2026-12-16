@@ -4,7 +4,7 @@ title: What counts as delivery
 status: shipping
 visibility: public
 audience: all
-updated: 2026-12-15
+updated: 2026-12-16
 capability: true
 tags:
   - delivery
@@ -74,6 +74,11 @@ from the assistant's release card; the release records that they checked the
 work themselves. A person at Karwan can clear the gap too, with a written
 reason; that pays nothing, and the buyer's review starts then. Either way it
 counts for that one delivery, and a new delivery is checked again.
+
+When the buyer says a delivery needs changes, Karwan first adds their one
+extra check time, so the seller is not paid while they fix it, and then opens
+the deal chat with a started note. Once that time is used, the page says the
+seller is paid when the check time ends unless the buyer reports a problem.
 
 Separately from links, the security agent screens each match when it is funded.
 A match it holds shows Held for a look inside the deal card, and one it only
