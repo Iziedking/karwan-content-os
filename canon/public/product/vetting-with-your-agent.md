@@ -4,7 +4,7 @@ title: Vetting with your agent before a deal
 status: shipping
 visibility: public
 audience: all
-updated: 2026-12-02
+updated: 2026-12-16
 capability: true
 tags:
   - verification
@@ -27,9 +27,13 @@ website and in Telegram, and you finish it there.
 
 The buyer sees your offer at once, marked as being vetted, and can accept it
 once the vetting is finished. Until the GitHub connection opens, the vetting
-asks for the one-real-person check, the same for every kind of work. If you
-cannot do it now, tell Aman: your offer goes on, and the buyer sees that you
-are new here, with a small paid first job as the way to start. A result that
+asks for the one-real-person check, the same for every kind of work. On the
+website the check comes with two buttons: Check with World ID, and Go on
+without it. If you cannot do it now, go on without it or tell Aman: your offer
+goes on, and the buyer sees that you are new here, with a small paid first job
+as the way to start. While a buyer waits, your notification and your own offer
+card say so, each with a way into your chat with Aman; from the offer card it
+opens a new chat that starts with the check. A result that
 did not pass is never shown to anyone else. Someone with finished jobs in that
 kind of work goes straight through.
 
