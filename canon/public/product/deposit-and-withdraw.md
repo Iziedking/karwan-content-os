@@ -4,7 +4,7 @@ title: Deposit and withdraw
 status: live
 visibility: public
 audience: all
-updated: 2026-12-15
+updated: 2026-12-16
 capability: true
 tags:
   - money
@@ -57,6 +57,8 @@ Karwan keeps one balance. There is no separate Transfer balance to add to or
 spend from. If a wallet account still has USDC there from before, Money shows
 it as To bring back, not counted in the balance, and Move to balance brings it
 all in with one confirmation.
+When what is left is less than Circle's fee to move it, Move to balance says
+so and Money stops showing the line until the amount changes.
 
 Adding money and withdrawing each have their own page, the same from Home
 and from Money, on a phone and on a computer. A withdrawal starts with where it
