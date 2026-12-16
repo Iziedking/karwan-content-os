@@ -4,7 +4,7 @@ title: Confirming it is you, with a passkey or a Karwan PIN
 status: roadmap
 visibility: public
 audience: all
-updated: 2026-12-13
+updated: 2026-12-16
 capability: true
 tags:
   - money
@@ -29,7 +29,8 @@ leaving Karwan for an address that is not one of their own Karwan wallets.
 Putting money into a deal covers funding a deal, choosing or accepting an
 offer, putting the money in after a seller said yes, paying hired work in,
 posting a contest prize, and a financier's advance from a wallet Karwan
-holds. A seller's yes never moves the buyer's money: the seller agrees, and
+holds. A buyer confirms the amount that leaves their wallet, the price and
+their half of the fee, the same as You pay. A seller's yes never moves the buyer's money: the seller agrees, and
 the buyer then confirms and puts the money in. The one exception is a
 person's agent locking money alone with Lock money on, inside the limits
 they confirmed with a passkey or PIN when they turned it on. Adding to the savings pocket is
