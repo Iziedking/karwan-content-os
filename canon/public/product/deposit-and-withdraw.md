@@ -129,7 +129,9 @@ send. Spending budget is money Aman may spend for you: record checks and
 finding sellers up to your weekly limit, and deals only after you say yes. It
 counts in your total and comes back with Move to main. Deal earnings is what
 deals paid you that has not reached your main balance yet; it has its own row
-and counts in your total, so the rows add up to it. Held in deals is kept safe until delivery and is not part of
+and counts in your total, so the rows add up to it. Earned on deals shows what
+deals paid you this week once a deal has paid you; it is a record and is not
+counted. Held in deals is kept safe until delivery and is not part of
 the total. Under a naira figure there is no USDC line; the exact USDC stays on
 each receipt.
 

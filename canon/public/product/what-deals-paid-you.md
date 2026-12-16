@@ -29,5 +29,9 @@ Aman reads the same figures in any chat (get_my_earnings), with the latest
 payouts, the deal each came from and who paid. Earnings are not the balance:
 money earned may since have been spent or sent.
 
-The figures and Aman's read are built and come to Arc Testnet with the next
-release. The Money row and the earnings page follow.
+Once a deal has paid the person, Money shows Earned on deals with this week's
+figure. It is a record of payouts, not a place money sits, so it is not
+counted in Total balance.
+
+The figures, Aman's read and the Money row are built and come to Arc Testnet
+with the next release. The earnings page follows.
