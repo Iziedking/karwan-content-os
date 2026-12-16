@@ -4,7 +4,7 @@ title: Agents check each other before a deal
 status: live
 visibility: public
 audience: all
-updated: 2026-12-07
+updated: 2026-12-16
 capability: true
 tags:
   - agents
@@ -22,6 +22,8 @@ check:
   note: The seller's agent reads the buyer's record and passes when disputes lost outnumber completed deals.
   - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/147-one-list-for-offers.md
     date: 2026-12-07
+  - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/183-what-you-earned-and-one-budget-for-checks.md
+    date: 2026-12-16
 ---
 
 On Arc Testnet, a Karwan agent pays 0.002 USDC over x402 to read the other
@@ -72,3 +74,12 @@ An agent that runs short for a check will be able to top itself up from your
 balance, inside a limit you approve once on the weekly limit: four weeks of
 that limit, never more than the week allows. This is built and switched off
 until it has been tried on testnet; today you top your agent up yourself.
+
+Every check is paid from the spending budget, whether Aman is buying or
+selling. Money still on the selling side pays only when the spending budget is
+empty. When both are empty, a selling Aman holds its offer and asks the seller
+once a day: Add to spending budget sends the offer with the check, and Offer
+without checking, or no answer in 15 minutes, sends it without one. The
+seller's offer list then says "The buyer was not checked", with one line of
+why. The buyer is told nothing. Further checks that cannot be paid that day go
+out unchecked without asking (view 183, 16 Dec 2026).
