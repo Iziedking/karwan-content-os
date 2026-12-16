@@ -33,5 +33,12 @@ Once a deal has paid the person, Money shows Earned on deals with this week's
 figure. It is a record of payouts, not a place money sits, so it is not
 counted in Total balance.
 
-The figures, Aman's read and the Money row are built and come to Arc Testnet
-with the next release. The earnings page follows.
+The row opens What you earned. This week sits on the hero card, with this
+month and lifetime earnings under it, each with how many payouts and each in
+its own colour wherever it shows: this week lime, this month teal, lifetime
+earnings violet. Under them every payout is listed newest first, grouped as
+This week, Earlier this month and Earlier, with the deal, who paid, the day and
+the amount. Each one opens its receipt. Twenty show at a time, with Show more.
+
+The figures, Aman's read, the Money row and What you earned are built and come
+to Arc Testnet with the next release.
