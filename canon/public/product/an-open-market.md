@@ -4,7 +4,7 @@ title: An open market, where every offer is public unless you post privately
 status: shipping
 visibility: public
 audience: all
-updated: 2026-12-01
+updated: 2026-12-16
 capability: true
 tags:
   - market
@@ -16,6 +16,8 @@ sources:
     date: 2026-11-05
   - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/125-one-request-one-story.md
     date: 2026-11-30
+  - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/181-deals-shows-deals-only.md
+    date: 2026-12-16
 check:
   kind: manual
   note: Built, not deployed yet. The request states, the public offer list and the request page read against their tests, which passed on 5 November 2026.
@@ -130,4 +132,7 @@ People are named by their Karwan name, never a wallet. An offer a seller
 makes themselves is theirs, never their agent's. An offer due after the
 buyer's date shows the day and the gap, such as 5 Dec, 2 days after
 your date. Money in a deal is held for it. A posted request links to its
-page, and Your requests sits at the top of the Buy side.
+page. What you posted lives on Market, never on Deals: Your requests at
+the top of Buy holds the requests, contests and work you posted, and Your
+offers at the top of Sell holds your live offers, the contests you entered
+and the work you offered on. Deals lists deals only.
