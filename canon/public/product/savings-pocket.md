@@ -4,7 +4,7 @@ title: The savings pocket and the deal guarantee
 status: shipping
 visibility: public
 audience: all
-updated: 2026-12-16
+updated: 2026-12-17
 capability: true
 tags:
   - money
@@ -15,12 +15,16 @@ sources:
     date: 2026-11-15
   - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/182-your-wallet-signs-the-guarantee-once.md
     date: 2026-12-16
+  - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/185-pocket-money-comes-back-by-itself.md
+    date: 2026-12-17
 ---
 
 The savings pocket is money a person keeps aside on Karwan. It has its own page,
 opened from the Savings pocket row in Profile, with Add to pocket and Withdraw.
-It is not counted in the balance. A withdrawal waits a few days, then it
-is collected back to the balance.
+It is not counted in the balance. A withdrawal waits 7 days, then it goes
+back to the balance by itself, with one notice that it is back. Until then the
+pocket shows the day it returns, and Cancel withdrawal keeps it in the pocket.
+Money on an older Karwan contract still needs Collect (17 Dec 2026).
 
 The pocket does three things. It earns, at the rate of US Treasury bills, paid
 by Karwan on testnet; a return is never promised. It backs deal guarantees and

@@ -4,7 +4,7 @@ title: Assistant mode and Help
 status: roadmap
 visibility: public
 audience: all
-updated: 2026-12-10
+updated: 2026-12-17
 capability: true
 tags:
   - agents
@@ -115,8 +115,9 @@ alerts, and the money moves only when you confirm it.
 Your savings pocket works the same way. It is money you set aside to protect
 your buyers, and on testnet it earns at the USYC rate, paid by Karwan. Ask to
 deposit or withdraw and the card shows the amount, the 7-day wait
-and the day you can collect it; while it waits it no longer protects your
-deals. You can ask to keep it instead, and to collect it once the wait ends.
+and the day it returns to your balance; while it waits it no longer protects
+your deals. You can ask to keep it instead. When the wait ends it goes back to
+your balance by itself.
 Money still on an earlier Karwan deal is listed under Earlier deals, and
 the assistant can take each step there too.
 
