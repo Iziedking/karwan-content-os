@@ -1,10 +1,10 @@
 ---
 id: po-financing
-title: Getting paid early on a business order
+title: Getting paid early on an order of goods
 status: shipping
 visibility: public
 audience: all
-updated: 2026-11-19
+updated: 2026-12-17
 capability: true
 tags:
   - financing
@@ -12,10 +12,14 @@ tags:
 sources:
   - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/18-trade-finance.md
     date: 2026-10-29
+  - url: https://github.com/Iziedking/Karwan/blob/main/docs/architecture/186-get-paid-now-without-a-business-account.md
+    date: 2026-12-17
 ---
 
-A seller on a business order made on Karwan's newer escrow can be paid before
-the buyer releases. Purchase-order financing and invoice factoring are the
+A seller on an order of goods of 100 USDC or more, made on Karwan's newer
+escrow, can be paid before the buyer releases. No business account is needed.
+On Arc Testnet the seller needs one finished deal and no dispute ruled against
+them; on mainnet it is not open yet. Purchase-order financing and invoice factoring are the
 same action, Get paid now, from the moment the order is accepted and paid in:
 before delivery, or after it while the buyer reviews. The order must already be
 paid into escrow in full, so an invoice the buyer has not yet paid, such as one

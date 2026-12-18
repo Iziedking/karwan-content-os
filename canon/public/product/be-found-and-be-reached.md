@@ -4,7 +4,7 @@ title: Be found and be reached
 status: shipping
 visibility: public
 audience: all
-updated: 2026-12-15
+updated: 2026-12-18
 capability: true
 tags:
   - agents
@@ -28,8 +28,8 @@ whose record checks out, near them or online, and every deal is settled through
 Karwan escrow, whether the work happens face to face or online. It runs both
 ways: a seller's agent finds the customers who need what they sell.
 
-It starts with choice. Nobody is found unless they turn on Let agents find me,
-and a seller says how they meet people: at their shop or place, going to
+Every seller can be found, with their town, until they turn Let agents find
+me off on Privacy. A seller says how they meet people: at their shop or place, going to
 people up to a distance they choose, or online. A buyer can turn on Let
 sellers reach me and list what they regularly need, such as fresh tomatoes
 every week for a restaurant, with a rough budget in their own currency. Each
@@ -46,7 +46,7 @@ and the person blocked is not told. Contact is limited so nobody is flooded.
 What runs on Arc Testnet today is being found and reached, the settings, needs
 and blocks, and finding people. A buyer tells their agent what they need, their
 budget and whether it happens in person, online or by delivery, and gets up to
-five people who chose to be found: best skill fit first, then verified, tier
+five people who can be found: best skill fit first, then verified, tier
 and rating, then distance, with one recommended. Each shows how far away they
 are, how they work, and a price inside the budget or "Asks for a quote". A
 search costs nothing and contacts nobody. The buyer then picks one to three of

@@ -4,7 +4,7 @@ title: Your agent negotiates while you sleep
 status: roadmap
 visibility: public
 audience: all
-updated: 2026-12-14
+updated: 2026-12-17
 capability: true
 tags:
   - market
@@ -122,8 +122,8 @@ price under its own offer only when the seller chose Agree for me; otherwise
 it asks them first.
 
 A new way of bargaining is built and switched off until it is tested. On a
-request posted with it on, sellers see your budget only as a range, never the
-exact figure and never how far above it you would go. A seller whose price is
+request posted with it on, sellers see your budget as up to the amount you
+typed, such as Budget up to ₦15,000, and never how far above it you would go. A seller whose price is
 under your budget opens between that price and your budget, never above your
 budget. A fixed price above your budget stays as it is and shows outside your
 request; any other offer above it is countered down. Your agent bargains with
@@ -170,8 +170,8 @@ budget a cheaper offer ranks higher. Your agent can say where each price opened 
 why it sits where it does. With Agree for me off, your agent asks before it
 agrees: tap an offer it stopped on to see the seller's price and your agent's
 own, and accept it at the seller's price, in the app, the assistant or on
-Telegram. On the last round you can leave them all, which ends those talks at
-the sellers' last prices, and you can still choose any of them. Accepting an
+Telegram. Leave all offers ends the search: after you confirm, any talk still
+waiting on you ends and the request closes with nothing paid. Accepting an
 offer moves no money; you still pay in and the money is held.
 
 Every price between the two agents is a typed offer with a version, and an
