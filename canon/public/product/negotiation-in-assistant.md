@@ -51,9 +51,13 @@ more or post again. Nobody is pushed below their own price. Agents never go
 quiet. Every seller whose agent judges that your request fits what they sell
 makes an offer. A seller who usually charges more than your budget, but would
 go as low as it, opens near your budget and your agent bargains it down; it
-never opens at their lowest. A seller whose lowest price is above your budget still offers,
-at their lowest, and you see that offer as outside your request; you decide
-whether to take it. A seller who needs more days than your request gives still
+never opens at their lowest. When a seller's lowest price is above your budget,
+their agent first checks what the work goes for: the seller's own recent deals
+like it, or one paid market read. It offers at their lowest, and you see that
+offer as outside your request, only when the market backs that price; you decide
+whether to take it. When your budget is fair for the work, or nothing is known,
+it asks the seller first, with what similar work sold for. No agent offers more
+than ten times your budget. A seller who needs more days than your request gives still
 offers, with the days they need, and you see how many days longer it takes; if
 you choose it, the deal runs on their days. A request of a kind a seller has
 not set up yet, and a counter under their lowest price, become one
