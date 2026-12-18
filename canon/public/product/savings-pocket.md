@@ -24,7 +24,8 @@ opened from the Savings pocket row in Profile, with Add to pocket and Withdraw.
 It is not counted in the balance. A withdrawal waits 7 days, then it goes
 back to the balance by itself, with one notice that it is back. Until then the
 pocket shows the day it returns, and Cancel withdrawal keeps it in the pocket.
-Money on an older Karwan contract still needs Collect (17 Dec 2026).
+Money on an older Karwan contract comes back by itself too where Karwan signs
+for the person; only one held in their own wallet still needs Collect (17 Dec 2026).
 
 The pocket does three things. It earns, at the rate of US Treasury bills, paid
 by Karwan on testnet; a return is never promised. It backs deal guarantees and
