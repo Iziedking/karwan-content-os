@@ -27,9 +27,12 @@ how long it takes to arrive. Other kinds of escrow are added as they go live.
 Your selling agent offers on every request that fits the way of its kind. A
 budget above your usual price is a bigger deal. Until you give a usual price,
 your agent opens from the request's budget, never under your lowest. A budget
-under your lowest
-still gets an offer, at your lowest, and the buyer sees it is above what they
-asked. A request due sooner than you take still gets an offer, with the days
+under your lowest makes your agent check what the work goes for first, from
+your own recent deals like it or one paid market read. It offers at your lowest,
+and the buyer sees it is above what they asked, only when the market backs your
+price. Otherwise it asks you, with what similar work sold for, and you decide.
+It never offers more than ten times the budget, and if talks on such an offer
+end with no deal, it tells you once. A request due sooner than you take still gets an offer, with the days
 you need, and if the buyer chooses it the deal runs on your days. When a buyer
 asks for a kind of deal you have not listed, the agent does not offer on its
 own and never goes quiet: it asks you, with a suggested answer, and you decide.
@@ -61,6 +64,10 @@ Karwan works out the USDC behind it again whenever its rate of the day changes,
 so a lowest price of ₦30,000 stays ₦30,000. A price given in USDC stays in
 USDC. A weekly limit you tell your agent in your own currency follows the same
 rule.
+
+A deal agreed in your own currency keeps that figure once you pay in. The deal,
+your Deals list and Money read what you paid, the price and your half of the
+fee, at the figure you agreed, and it does not move with the day's rate.
 
 Setup starts you with one way, from how your clients usually pay you. You
 add, change or remove ways on your profile or by telling your agent, and
