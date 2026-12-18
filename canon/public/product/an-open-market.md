@@ -26,10 +26,10 @@ check:
 
 Everything on the Karwan market can be read by anyone, signed in or not:
 requests, offers for sale, and every offer made on a request. Each offer on a
-request shows the seller by name, with their verified mark and rating, the
-price, the delivery date, the note, and whether the seller or their agent made
-it. Offers you make on a request are public in the same way. Sellers are shown
-by name, never by wallet address.
+request shows the seller by their Karwan tag, which opens their record, with
+their verified mark and rating, the price, the delivery date, the note, and
+whether the seller or their agent made it. Offers you make on a request are
+public in the same way. Sellers are shown by tag, never by wallet address.
 
 Before you sign in, prices read in the money of the country you are in, with
 the dollar figure small beside them. Once you sign in they read in the
